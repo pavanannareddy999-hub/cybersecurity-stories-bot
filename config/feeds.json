@@ -1,0 +1,100 @@
+[
+ {
+  "name": "CISA Advisories",
+  "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+  "weight": 3.0
+ },
+ {
+  "name": "Microsoft Security Response Center",
+  "url": "https://msrc.microsoft.com/blog/feed",
+  "weight": 2.5
+ },
+ {
+  "name": "Google Cloud Threat Intelligence",
+  "url": "https://cloud.google.com/blog/topics/threat-intelligence/rss/",
+  "weight": 2.5
+ },
+ {
+  "name": "Krebs on Security",
+  "url": "https://krebsonsecurity.com/feed/",
+  "weight": 2.5
+ },
+ {
+  "name": "BleepingComputer",
+  "url": "https://www.bleepingcomputer.com/feed/",
+  "weight": 2.0
+ },
+ {
+  "name": "The Hacker News",
+  "url": "https://feeds.feedburner.com/TheHackersNews",
+  "weight": 2.0
+ },
+ {
+  "name": "The Record",
+  "url": "https://therecord.media/feed",
+  "weight": 2.0
+ },
+ {
+  "name": "Troy Hunt",
+  "url": "https://www.troyhunt.com/rss/",
+  "weight": 2.0
+ },
+ {
+  "name": "SecurityWeek",
+  "url": "https://feeds.feedburner.com/securityweek",
+  "weight": 1.5
+ },
+ {
+  "name": "SANS Internet Storm Center",
+  "url": "https://isc.sans.edu/rssfeed.xml",
+  "weight": 1.5
+ },
+ {
+  "name": "Sophos News",
+  "url": "https://news.sophos.com/en-us/feed/",
+  "weight": 1.5
+ },
+ {
+  "name": "Malwarebytes Labs",
+  "url": "https://www.malwarebytes.com/blog/feed/index.xml",
+  "weight": 1.5
+ },
+ {
+  "name": "Cloudflare Blog",
+  "url": "https://blog.cloudflare.com/rss/",
+  "weight": 1.5
+ },
+ {
+  "name": "Dark Reading",
+  "url": "https://www.darkreading.com/rss.xml",
+  "weight": 1.2
+ },
+ {
+  "name": "Help Net Security",
+  "url": "https://www.helpnetsecurity.com/feed/",
+  "weight": 1.2
+ },
+ {
+  "name": "The Cyber Express",
+  "url": "https://thecyberexpress.com/feed/",
+  "weight": 1.2
+ },
+ {
+  "name": "RBI Press Releases",
+  "url": "https://rbi.org.in/pressreleases_rss.xml",
+  "weight": 2.0,
+  "india": true
+ },
+ {
+  "name": "The420.in",
+  "url": "https://the420.in/feed/",
+  "weight": 1.2,
+  "india": true
+ },
+ {
+  "name": "MediaNama",
+  "url": "https://www.medianama.com/feed/",
+  "weight": 1.2,
+  "india": true
+ }
+]

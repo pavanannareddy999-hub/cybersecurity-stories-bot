@@ -1,0 +1,77 @@
+name: Post
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Force ONE post now: news | term | quiz | roundup | monthly (blank = follow today's schedule)"
+        required: false
+        default: ""
+      mode:
+        description: "staging or live (blank = repo variable POST_MODE, default staging)"
+        required: false
+        default: ""
+  # Backup trigger only. cron-job.org is the main trigger (GitHub's own schedule is unreliable).
+  # Extra runs are harmless: the daily plan guarantees each slot posts once.
+  schedule:
+    - cron: "11,41 * * * *"
+
+concurrency:
+  group: cyberstories-post
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Ensure ffmpeg (needed for the weekly video)
+        run: command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+
+      - name: Run bot
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+          STAGING_CHAT_ID: ${{ secrets.STAGING_CHAT_ID }}
+          ADMIN_CHAT_ID: ${{ secrets.ADMIN_CHAT_ID }}
+          POST_MODE: ${{ inputs.mode || vars.POST_MODE || 'staging' }}
+          FORCE: ${{ inputs.force }}
+        run: python -m bot.main
+
+      - name: Build archive website
+        if: always()
+        run: python -m bot.site
+
+      - name: Keep the weekly video (download it to upload to Reels / Shorts)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: weekly-video
+          path: out/weekly.mp4
+          retention-days: 14
+          if-no-files-found: ignore
+
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "cyberstories-bot"
+          git config user.email "cyberstories-bot@users.noreply.github.com"
+          git add state archive docs
+          if ! git diff --cached --quiet; then
+            git commit -m "state update"
+            git pull --rebase --autostash
+            git push
+          fi
