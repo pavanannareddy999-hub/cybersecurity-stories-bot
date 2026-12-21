@@ -17,7 +17,6 @@ MAX_SLOT_TRIES = 3
 FEED_MAX_AGE_HOURS = 72
 CANDIDATES_PER_RUN = 6
 
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
 
 
 def env(name: str, default: str = "") -> str:
