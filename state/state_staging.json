@@ -1,0 +1,84 @@
+{
+ "history": [
+  {
+   "category": "Breach",
+   "date": "2026-12-21T17:58:41.177600+05:30",
+   "emoji": "🔓",
+   "headline": "Konami Data Breach May Affect Millions of User Records",
+   "resolution": "Konami blocked external access, suspended the online store, launched an investigation, and notified privacy regulators.",
+   "score": 16.83,
+   "simple": "Gaming giant Konami suffered a data breach affecting millions of user records from its online store. Hackers gained unauthorized access and stole customer registration and transaction details.",
+   "source": "SecurityWeek",
+   "status": "Contained",
+   "type": "news",
+   "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/"
+  }
+ ],
+ "incidents": {
+  "konami|breach": {
+   "has_resolution": true,
+   "headline": "Konami Data Breach May Affect Millions of User Records",
+   "message_id": 29,
+   "posted_at": "2026-12-21T17:58:41.177600+05:30",
+   "status": "Contained"
+  }
+ },
+ "plan": {
+  "date": "2026-12-21",
+  "slots": [
+   {
+    "at": "2026-12-21T07:30:00+05:30",
+    "status": "pending",
+    "tries": 0,
+    "type": "tip"
+   },
+   {
+    "at": "2026-12-21T09:13:19.650960+05:30",
+    "status": "pending",
+    "tries": 0,
+    "type": "news"
+   },
+   {
+    "at": "2026-12-21T11:38:15.123300+05:30",
+    "status": "pending",
+    "tries": 0,
+    "type": "news"
+   },
+   {
+    "at": "2026-12-21T12:07:48.184362+05:30",
+    "status": "pending",
+    "tries": 0,
+    "type": "alert"
+   },
+   {
+    "at": "2026-12-21T15:46:24.158728+05:30",
+    "status": "pending",
+    "tries": 0,
+    "type": "news"
+   },
+   {
+    "at": "2026-12-21T16:50:00.886742+05:30",
+    "status": "pending",
+    "tries": 0,
+    "type": "alert"
+   },
+   {
+    "at": "2026-12-21T19:01:25.984632+05:30",
+    "status": "pending",
+    "tries": 0,
+    "type": "news"
+   },
+   {
+    "at": "2026-12-21T21:40:22.960894+05:30",
+    "status": "pending",
+    "tries": 0,
+    "type": "news"
+   }
+  ]
+ },
+ "seen": {
+  "t:9275cf4bc73b2083": "2026-12-21T18:00:14.552732+05:30",
+  "u:5327d68d4c93fefa": "2026-12-21T18:00:14.552732+05:30"
+ },
+ "used": {}
+}
