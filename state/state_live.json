@@ -27,9 +27,29 @@
    "status_label": "Actively exploited",
    "type": "alert",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
+  },
+  {
+   "category": "Breach",
+   "date": "2026-12-21T19:01:20.570673+05:30",
+   "emoji": "🔓",
+   "headline": "British tax agency HMRC confirms data breach of 8.5 million records",
+   "resolution": "HMRC accepted a formal reprimand from the UK's data protection agency, the ICO.",
+   "score": 14.38,
+   "simple": "The British tax agency, HMRC, suffered a data breach where hackers stole contact details for 8.5 million people. The agency failed to fix a known security flaw in their server software for months, allowing attackers to access and download the data.",
+   "source": "SecurityWeek",
+   "status": "Contained",
+   "type": "news",
+   "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/"
   }
  ],
  "incidents": {
+  "hmrc|breach": {
+   "has_resolution": true,
+   "headline": "British tax agency HMRC confirms data breach of 8.5 million records",
+   "message_id": 5,
+   "posted_at": "2026-12-21T19:01:20.570673+05:30",
+   "status": "Contained"
+  },
   "konami|breach": {
    "has_resolution": true,
    "headline": "Konami Data Breach Exposes Millions of User Records",
@@ -79,8 +99,8 @@
    },
    {
     "at": "2026-12-21T18:31:55.462761+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -92,8 +112,10 @@
   ]
  },
  "seen": {
+  "t:2570854c877a51ec": "2026-12-21T19:04:05.255483+05:30",
   "t:9275cf4bc73b2083": "2026-12-21T18:13:32.400572+05:30",
   "t:f9687f1cd56a5621": "2026-12-21T18:38:36.979061+05:30",
+  "u:4fe92e6368c5cf41": "2026-12-21T19:04:05.255483+05:30",
   "u:5327d68d4c93fefa": "2026-12-21T18:13:32.400572+05:30",
   "u:8eebb84131886928": "2026-12-21T18:38:36.979061+05:30"
  },
