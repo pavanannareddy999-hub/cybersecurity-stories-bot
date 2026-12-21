@@ -1,0 +1,16 @@
+[
+ {
+  "type": "news",
+  "date": "2026-12-21T18:11:52.468381+05:30",
+  "headline": "Konami Data Breach Exposes Millions of User Records",
+  "simple": "Game maker Konami suffered a data breach affecting millions of user records on its online store. Hackers stole customer registration and transaction details, including names, addresses, and phone numbers.",
+  "how": "A threat actor gained unauthorized access to data associated with the Konami Style online store.",
+  "resolution": "Konami blocked external access, suspended the online store, launched an investigation, and notified authorities.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+  "source": "SecurityWeek"
+ }
+]
