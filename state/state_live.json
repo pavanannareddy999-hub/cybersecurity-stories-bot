@@ -40,9 +40,29 @@
    "status": "Contained",
    "type": "news",
    "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/"
+  },
+  {
+   "category": "Breach",
+   "date": "2026-12-21T22:01:18.184165+05:30",
+   "emoji": "🔓",
+   "headline": "Coinbase customer ID data exposed in third-party vendor hack",
+   "resolution": "AU10TIX discovered the incident, evaluated the impact, and notified Coinbase, which then sent data breach notification letters to affected individuals.",
+   "score": 13.96,
+   "simple": "Attackers hacked a third-party identity verification service used by Coinbase and stole customer verification data. Coinbase says its own systems were not breached.",
+   "source": "BleepingComputer",
+   "status": "Contained",
+   "type": "news",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/"
   }
  ],
  "incidents": {
+  "coinbase|breach": {
+   "has_resolution": true,
+   "headline": "Coinbase customer ID data exposed in third-party vendor hack",
+   "message_id": 6,
+   "posted_at": "2026-12-21T22:01:18.184165+05:30",
+   "status": "Contained"
+  },
   "hmrc|breach": {
    "has_resolution": true,
    "headline": "British tax agency HMRC confirms data breach of 8.5 million records",
@@ -105,16 +125,18 @@
    },
    {
     "at": "2026-12-21T21:33:36.180324+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    }
   ]
  },
  "seen": {
   "t:2570854c877a51ec": "2026-12-21T19:04:05.255483+05:30",
+  "t:556102b2aed7a665": "2026-12-21T22:02:36.730700+05:30",
   "t:9275cf4bc73b2083": "2026-12-21T18:13:32.400572+05:30",
   "t:f9687f1cd56a5621": "2026-12-21T18:38:36.979061+05:30",
+  "u:4fb8420d92d564a8": "2026-12-21T22:02:36.730700+05:30",
   "u:4fe92e6368c5cf41": "2026-12-21T19:04:05.255483+05:30",
   "u:5327d68d4c93fefa": "2026-12-21T18:13:32.400572+05:30",
   "u:8eebb84131886928": "2026-12-21T18:38:36.979061+05:30"
