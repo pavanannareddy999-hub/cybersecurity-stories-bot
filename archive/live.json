@@ -110,5 +110,19 @@
   "emoji": "🐞",
   "url": "https://en.wikipedia.org/wiki/Heartbleed",
   "source": "Wikipedia"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-22T15:32:08.504085+05:30",
+  "headline": "Eurostar discloses data breach linked to third-party software",
+  "simple": "European train operator Eurostar suffered a data breach involving an external software vendor. The exposed information includes names, emails, and travel booking details. Eurostar confirmed that no passwords, passports, or payment details were stolen.",
+  "how": "Unauthorized activity was detected on December 17 involving a third-party application used by Eurostar operational teams.",
+  "resolution": "Eurostar contained the incident, launched an investigation, and notified affected passengers.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+  "source": "The Record"
  }
 ]
