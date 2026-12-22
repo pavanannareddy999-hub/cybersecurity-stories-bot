@@ -120,6 +120,19 @@
    "status": "Contained",
    "type": "news",
    "url": "https://the420.in/us-charges-two-shinyhunters-members-over-cyberattacks-on-60-companies/"
+  },
+  {
+   "category": "Breach",
+   "date": "2026-12-22T22:01:27.077971+05:30",
+   "emoji": "🔓",
+   "headline": "USPS confirms cyberattack after extortion group claims data theft",
+   "resolution": "USPS launched incident response procedures, contained the activity, and implemented remediation measures.",
+   "score": 11.96,
+   "simple": "The U.S. Postal Service confirmed a security incident after an extortion group claimed to have stolen customer, employee, and financial data. USPS stated the incident has been contained and systems are still working normally.",
+   "source": "BleepingComputer",
+   "status": "Contained",
+   "type": "news",
+   "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
   }
  ],
  "incidents": {
@@ -170,6 +183,13 @@
    "headline": "US charges two ShinyHunters members over corporate cyberattacks",
    "message_id": 14,
    "posted_at": "2026-12-22T17:31:55.886030+05:30",
+   "status": "Contained"
+  },
+  "usps|breach": {
+   "has_resolution": true,
+   "headline": "USPS confirms cyberattack after extortion group claims data theft",
+   "message_id": 15,
+   "posted_at": "2026-12-22T22:01:27.077971+05:30",
    "status": "Contained"
   }
  },
@@ -226,13 +246,14 @@
    },
    {
     "at": "2026-12-22T21:28:48.754661+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    }
   ]
  },
  "seen": {
+  "t:2157ef1d41222077": "2026-12-22T22:05:35.695131+05:30",
   "t:2570854c877a51ec": "2026-12-21T19:04:05.255483+05:30",
   "t:34edd57d0e7deedb": "2026-12-22T12:33:28.557974+05:30",
   "t:556102b2aed7a665": "2026-12-21T22:02:36.730700+05:30",
@@ -243,6 +264,8 @@
   "t:eba2a7bac916da01": "2026-12-22T17:34:17.493600+05:30",
   "t:f9687f1cd56a5621": "2026-12-21T18:38:36.979061+05:30",
   "t:fd3308c1fb7458a0": "2026-12-22T12:01:48.946489+05:30",
+  "t:fea749c89486e474": "2026-12-22T22:04:10.438961+05:30",
+  "u:18ad2b21c164a4b1": "2026-12-22T22:05:35.695131+05:30",
   "u:1b78592eec24db81": "2026-12-22T12:35:13.338219+05:30",
   "u:498dbc4c6fefaca2": "2026-12-22T12:01:48.946489+05:30",
   "u:4fb8420d92d564a8": "2026-12-21T22:02:36.730700+05:30",
@@ -252,6 +275,7 @@
   "u:bd2b840853938621": "2026-12-22T12:33:28.557974+05:30",
   "u:c3ce35964ece8d28": "2026-12-22T17:34:17.493600+05:30",
   "u:c52efbc345c7144e": "2026-12-22T15:34:08.230935+05:30",
+  "u:c6f9ec4120bbfc69": "2026-12-22T22:04:10.438961+05:30",
   "u:ebe397d0e74181c0": "2026-12-22T09:05:31.505724+05:30"
  },
  "used": {

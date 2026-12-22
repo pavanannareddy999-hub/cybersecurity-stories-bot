@@ -152,5 +152,19 @@
   "emoji": "🚔",
   "url": "https://the420.in/us-charges-two-shinyhunters-members-over-cyberattacks-on-60-companies/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-22T22:01:27.077971+05:30",
+  "headline": "USPS confirms cyberattack after extortion group claims data theft",
+  "simple": "The U.S. Postal Service confirmed a security incident after an extortion group claimed to have stolen customer, employee, and financial data. USPS stated the incident has been contained and systems are still working normally.",
+  "how": null,
+  "resolution": "USPS launched incident response procedures, contained the activity, and implemented remediation measures.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+  "source": "BleepingComputer"
  }
 ]
