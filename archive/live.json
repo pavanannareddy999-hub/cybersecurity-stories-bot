@@ -68,5 +68,19 @@
   "emoji": "🔓",
   "url": "https://the420.in/pune-police-detain-six-in-rs-92-54-crore-bank-of-maharashtra-cyber-fraud/",
   "source": "The420.in"
+ },
+ {
+  "type": "alert",
+  "date": "2026-12-22T12:01:46.765715+05:30",
+  "headline": "Update Microsoft Windows now",
+  "simple": "Microsoft Windows Out-of-bounds Read Vulnerability (CVE-2026-145705) is being exploited in real attacks.",
+  "how": null,
+  "resolution": null,
+  "status": "Ongoing",
+  "status_label": "Actively exploited",
+  "category": "Vulnerability",
+  "emoji": "🚨",
+  "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+  "source": "CISA KEV"
  }
 ]
