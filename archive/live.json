@@ -96,5 +96,19 @@
   "emoji": "🔓",
   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
   "source": "BleepingComputer"
+ },
+ {
+  "type": "case",
+  "date": "2026-12-22T15:01:20.622351+05:30",
+  "headline": "Heartbleed: A major security flaw in OpenSSL software",
+  "simple": "Heartbleed was a critical bug in OpenSSL, a tool used to secure internet traffic. It allowed attackers to read data from a server's memory, potentially exposing private keys, passwords, and session cookies.",
+  "how": "A missing bounds check in the TLS heartbeat extension allowed more data to be read from a server's memory than should have been permitted.",
+  "resolution": "A fixed version of OpenSSL (1.0.1g) was released on April 7, 2014. Administrators were required to update their software and reissue security certificates.",
+  "status": "Patched",
+  "status_label": "Historical",
+  "category": "Vulnerability",
+  "emoji": "🐞",
+  "url": "https://en.wikipedia.org/wiki/Heartbleed",
+  "source": "Wikipedia"
  }
 ]
