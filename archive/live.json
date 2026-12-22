@@ -112,6 +112,20 @@
   "source": "Wikipedia"
  },
  {
+  "type": "case",
+  "date": "2026-12-22T15:09:00+05:30",
+  "headline": "Ransomware attack shuts down major US fuel pipeline",
+  "simple": "Colonial Pipeline suffered a ransomware attack that locked computerized equipment managing the pipeline. The company halted operations and paid a ransom, while the government declared a state of emergency.",
+  "how": "Attackers accessed an inactive VPN account using a compromised employee password without multi-factor authentication.",
+  "resolution": "The company paid a $4.4 million ransom for a slow decryption tool and used backups to restore systems, while the DOJ later recovered part of the bitcoin.",
+  "status": "Contained",
+  "status_label": "Historical",
+  "category": "Ransomware",
+  "emoji": "🔒",
+  "url": "https://en.wikipedia.org/wiki/Colonial_Pipeline_ransomware_attack",
+  "source": "Wikipedia"
+ },
+ {
   "type": "news",
   "date": "2026-12-22T15:32:08.504085+05:30",
   "headline": "Eurostar discloses data breach linked to third-party software",
