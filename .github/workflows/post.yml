@@ -39,8 +39,14 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - name: Ensure ffmpeg (needed for the weekly video)
-        run: command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Ensure ffmpeg (Sundays only, for the weekly video)
+        timeout-minutes: 6
+        continue-on-error: true   # a slow download must never cost a post
+        env:
+          FORCE: ${{ inputs.force }}
+        run: |
+          if [ "$(TZ=Asia/Kolkata date +%u)" != "7" ] && [ "$FORCE" != "video" ]; then echo "Not needed today"; exit 0; fi
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
 
       - name: Run bot
         env:
