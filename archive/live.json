@@ -82,5 +82,19 @@
   "emoji": "🚨",
   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
   "source": "CISA KEV"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-22T12:31:51.537195+05:30",
+  "headline": "Nestlé data breach exposes 1 million accounts",
+  "simple": "Attackers broke into Nestlé systems and stole data for over 1 million accounts, including email addresses and personal details of employees and partners.",
+  "how": "Hackers gained unauthorized access to company systems and stole directory records and other corporate data.",
+  "resolution": "Nestlé confirmed the breach, notified authorities and affected individuals, and hired outside experts to investigate.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+  "source": "BleepingComputer"
  }
 ]

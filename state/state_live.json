@@ -81,6 +81,19 @@
    "status_label": "Actively exploited",
    "type": "alert",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
+  },
+  {
+   "category": "Breach",
+   "date": "2026-12-22T12:31:51.537195+05:30",
+   "emoji": "🔓",
+   "headline": "Nestlé data breach exposes 1 million accounts",
+   "resolution": "Nestlé confirmed the breach, notified authorities and affected individuals, and hired outside experts to investigate.",
+   "score": 12.75,
+   "simple": "Attackers broke into Nestlé systems and stole data for over 1 million accounts, including email addresses and personal details of employees and partners.",
+   "source": "BleepingComputer",
+   "status": "Contained",
+   "type": "news",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
   }
  ],
  "incidents": {
@@ -111,6 +124,13 @@
    "message_id": 2,
    "posted_at": "2026-12-21T18:11:52.468381+05:30",
    "status": "Contained"
+  },
+  "nestle|breach": {
+   "has_resolution": true,
+   "headline": "Nestlé data breach exposes 1 million accounts",
+   "message_id": 10,
+   "posted_at": "2026-12-22T12:31:51.537195+05:30",
+   "status": "Contained"
   }
  },
  "plan": {
@@ -136,8 +156,8 @@
    },
    {
     "at": "2026-12-22T11:41:31.567344+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -174,16 +194,20 @@
  },
  "seen": {
   "t:2570854c877a51ec": "2026-12-21T19:04:05.255483+05:30",
+  "t:34edd57d0e7deedb": "2026-12-22T12:33:28.557974+05:30",
   "t:556102b2aed7a665": "2026-12-21T22:02:36.730700+05:30",
   "t:9275cf4bc73b2083": "2026-12-21T18:13:32.400572+05:30",
   "t:9956ac49f7d590f4": "2026-12-22T09:05:31.505724+05:30",
+  "t:d8675808d1ad0865": "2026-12-22T12:35:13.338219+05:30",
   "t:f9687f1cd56a5621": "2026-12-21T18:38:36.979061+05:30",
   "t:fd3308c1fb7458a0": "2026-12-22T12:01:48.946489+05:30",
+  "u:1b78592eec24db81": "2026-12-22T12:35:13.338219+05:30",
   "u:498dbc4c6fefaca2": "2026-12-22T12:01:48.946489+05:30",
   "u:4fb8420d92d564a8": "2026-12-21T22:02:36.730700+05:30",
   "u:4fe92e6368c5cf41": "2026-12-21T19:04:05.255483+05:30",
   "u:5327d68d4c93fefa": "2026-12-21T18:13:32.400572+05:30",
   "u:8eebb84131886928": "2026-12-21T18:38:36.979061+05:30",
+  "u:bd2b840853938621": "2026-12-22T12:33:28.557974+05:30",
   "u:ebe397d0e74181c0": "2026-12-22T09:05:31.505724+05:30"
  },
  "used": {
