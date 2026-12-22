@@ -36,6 +36,7 @@ a{color:#93c5fd}.foot{color:var(--mut);font-size:13px;margin-top:30px}
 <div class="chips" id="chips"></div>
 <div id="list"></div>
 <p class="foot">Educational awareness only. Every story links to its original source.</p>
+<p class="foot">More from us: <a href="https://pavanannareddy999-hub.github.io/ai-pulse-daily-bot/">🤖 AI Drop</a> · <a href="https://pavanannareddy999-hub.github.io/wartech-daily-bot/">🛡 WarTech Daily</a></p>
 </div>
 <script id="data" type="application/json">__DATA__</script>
 <script>
