@@ -53,9 +53,29 @@
    "status": "Contained",
    "type": "news",
    "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/"
+  },
+  {
+   "category": "Breach",
+   "date": "2026-12-22T09:01:15.109108+05:30",
+   "emoji": "🔓",
+   "headline": "Bank of Maharashtra suffers cyber fraud involving Rs 92.54 crore",
+   "resolution": "Police froze Rs 14 to 15 crore, detained six suspects, and coordinated with 57 banks to halt transactions in suspicious accounts.",
+   "score": 13.6,
+   "simple": "Hackers stole Rs 92.54 crore from corporate accounts at the Bank of Maharashtra by bypassing security controls. Police detained six people and froze up to Rs 15 crore.",
+   "source": "The420.in",
+   "status": "Contained",
+   "type": "news",
+   "url": "https://the420.in/pune-police-detain-six-in-rs-92-54-crore-bank-of-maharashtra-cyber-fraud/"
   }
  ],
  "incidents": {
+  "bank-of-maharashtra|breach": {
+   "has_resolution": true,
+   "headline": "Bank of Maharashtra suffers cyber fraud involving Rs 92.54 crore",
+   "message_id": 8,
+   "posted_at": "2026-12-22T09:01:15.109108+05:30",
+   "status": "Contained"
+  },
   "coinbase|breach": {
    "has_resolution": true,
    "headline": "Coinbase customer ID data exposed in third-party vendor hack",
@@ -89,8 +109,8 @@
    },
    {
     "at": "2026-12-22T08:42:22.865969+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -141,11 +161,13 @@
   "t:2570854c877a51ec": "2026-12-21T19:04:05.255483+05:30",
   "t:556102b2aed7a665": "2026-12-21T22:02:36.730700+05:30",
   "t:9275cf4bc73b2083": "2026-12-21T18:13:32.400572+05:30",
+  "t:9956ac49f7d590f4": "2026-12-22T09:05:31.505724+05:30",
   "t:f9687f1cd56a5621": "2026-12-21T18:38:36.979061+05:30",
   "u:4fb8420d92d564a8": "2026-12-21T22:02:36.730700+05:30",
   "u:4fe92e6368c5cf41": "2026-12-21T19:04:05.255483+05:30",
   "u:5327d68d4c93fefa": "2026-12-21T18:13:32.400572+05:30",
-  "u:8eebb84131886928": "2026-12-21T18:38:36.979061+05:30"
+  "u:8eebb84131886928": "2026-12-21T18:38:36.979061+05:30",
+  "u:ebe397d0e74181c0": "2026-12-22T09:05:31.505724+05:30"
  },
  "used": {
   "tips": [

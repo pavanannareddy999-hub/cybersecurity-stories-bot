@@ -54,5 +54,19 @@
   "emoji": "🔓",
   "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
   "source": "BleepingComputer"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-22T09:01:15.109108+05:30",
+  "headline": "Bank of Maharashtra suffers cyber fraud involving Rs 92.54 crore",
+  "simple": "Hackers stole Rs 92.54 crore from corporate accounts at the Bank of Maharashtra by bypassing security controls. Police detained six people and froze up to Rs 15 crore.",
+  "how": "Attackers manipulated the online banking system's maker-checker framework and one-time password facility to carry out 1,113 unauthorized transactions.",
+  "resolution": "Police froze Rs 14 to 15 crore, detained six suspects, and coordinated with 57 banks to halt transactions in suspicious accounts.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://the420.in/pune-police-detain-six-in-rs-92-54-crore-bank-of-maharashtra-cyber-fraud/",
+  "source": "The420.in"
  }
 ]
