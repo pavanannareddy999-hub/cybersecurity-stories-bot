@@ -256,8 +256,8 @@
    },
    {
     "at": "2026-12-23T12:30:00+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "term"
    },
    {
@@ -338,6 +338,9 @@
     "title": "Colonial Pipeline ransomware attack",
     "url": "https://en.wikipedia.org/wiki/Colonial_Pipeline_ransomware_attack"
    }
+  ],
+  "terms": [
+   "Supply chain attack"
   ],
   "tips": [
    "Turn on two-factor authentication (2FA) for your email first. If someone controls your email, they can reset every other password.",
