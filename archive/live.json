@@ -194,5 +194,19 @@
   "emoji": "🔓",
   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
   "source": "BleepingComputer"
+ },
+ {
+  "type": "alert",
+  "date": "2026-12-23T13:31:20.620802+05:30",
+  "headline": "Update iPhone (iOS) now",
+  "simple": "Apple iOS and iPadOS SQL Injection Vulnerability (CVE-2026-145459) is being exploited in real attacks.",
+  "how": null,
+  "resolution": null,
+  "status": "Ongoing",
+  "status_label": "Actively exploited",
+  "category": "Vulnerability",
+  "emoji": "🚨",
+  "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+  "source": "CISA KEV"
  }
 ]
