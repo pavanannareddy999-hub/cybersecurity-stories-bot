@@ -236,5 +236,19 @@
   "emoji": "🔓",
   "url": "https://thecyberexpress.com/ikea-data-breach-customer-reviews/",
   "source": "The Cyber Express"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-23T22:31:23.277993+05:30",
+  "headline": "ServiceNow patches AI Platform security flaw exploited in attacks",
+  "simple": "ServiceNow patched a critical security flaw in its AI Platform that attackers exploited in real-world attacks. The bug allowed unauthenticated hackers to bypass security controls and run code. ServiceNow updated cloud systems and urged self-hosted users to patch.",
+  "how": "Attackers exploited an unauthenticated sandbox escape flaw (CVE-2026-138442) in the ServiceNow AI Platform before patches were available.",
+  "resolution": "ServiceNow updated hosted instances, released patches for self-hosted customers, and directly notified affected users.",
+  "status": "Patched",
+  "status_label": null,
+  "category": "Vulnerability",
+  "emoji": "🐞",
+  "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+  "source": "BleepingComputer"
  }
 ]
