@@ -166,5 +166,19 @@
   "emoji": "🔓",
   "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
   "source": "BleepingComputer"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-23T09:31:15.973300+05:30",
+  "headline": "Japan extradites alleged crypto scam boss to US",
+  "simple": "Japan extradited a Chinese national to the US for allegedly running cryptocurrency scam centers in Myanmar. Prosecutors say the network used trafficked workers forced under threat of violence to trick victims using fake investment platforms.",
+  "how": "Scammers created fake websites and mobile apps that looked like real investment platforms. They displayed fake profits to trick victims into depositing larger sums.",
+  "resolution": "Japan arrested and extradited the suspect to the US to face charges of conspiracy to commit wire fraud and money laundering.",
+  "status": "Unknown",
+  "status_label": null,
+  "category": "Arrest",
+  "emoji": "🚔",
+  "url": "https://the420.in/chinese-crypto-scam-boss-extradited-to-us-accused-of-forcing-thousands-into-cyber-fraud-in-myanmar/",
+  "source": "The420.in"
  }
 ]

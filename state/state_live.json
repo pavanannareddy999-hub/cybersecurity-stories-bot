@@ -133,6 +133,19 @@
    "status": "Contained",
    "type": "news",
    "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+  },
+  {
+   "category": "Arrest",
+   "date": "2026-12-23T09:31:15.973300+05:30",
+   "emoji": "🚔",
+   "headline": "Japan extradites alleged crypto scam boss to US",
+   "resolution": "Japan arrested and extradited the suspect to the US to face charges of conspiracy to commit wire fraud and money laundering.",
+   "score": 11.64,
+   "simple": "Japan extradited a Chinese national to the US for allegedly running cryptocurrency scam centers in Myanmar. Prosecutors say the network used trafficked workers forced under threat of violence to trick victims using fake investment platforms.",
+   "source": "The420.in",
+   "status": "Unknown",
+   "type": "news",
+   "url": "https://the420.in/chinese-crypto-scam-boss-extradited-to-us-accused-of-forcing-thousands-into-cyber-fraud-in-myanmar/"
   }
  ],
  "incidents": {
@@ -185,6 +198,13 @@
    "posted_at": "2026-12-22T17:31:55.886030+05:30",
    "status": "Contained"
   },
+  "su-yuanmiao|arrest": {
+   "has_resolution": true,
+   "headline": "Japan extradites alleged crypto scam boss to US",
+   "message_id": 17,
+   "posted_at": "2026-12-23T09:31:15.973300+05:30",
+   "status": "Unknown"
+  },
   "usps|breach": {
    "has_resolution": true,
    "headline": "USPS confirms cyberattack after extortion group claims data theft",
@@ -204,8 +224,8 @@
    },
    {
     "at": "2026-12-23T09:21:03.443692+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -256,15 +276,18 @@
   "t:2157ef1d41222077": "2026-12-22T22:05:35.695131+05:30",
   "t:2570854c877a51ec": "2026-12-21T19:04:05.255483+05:30",
   "t:34edd57d0e7deedb": "2026-12-22T12:33:28.557974+05:30",
+  "t:4a49c875ab21b07d": "2026-12-23T09:33:12.765519+05:30",
   "t:556102b2aed7a665": "2026-12-21T22:02:36.730700+05:30",
   "t:6ed03af7ed711604": "2026-12-22T15:34:08.230935+05:30",
   "t:9275cf4bc73b2083": "2026-12-21T18:13:32.400572+05:30",
   "t:9956ac49f7d590f4": "2026-12-22T09:05:31.505724+05:30",
+  "t:a6ebc506ef5e6c25": "2026-12-23T09:34:48.470991+05:30",
   "t:d8675808d1ad0865": "2026-12-22T12:35:13.338219+05:30",
   "t:eba2a7bac916da01": "2026-12-22T17:34:17.493600+05:30",
   "t:f9687f1cd56a5621": "2026-12-21T18:38:36.979061+05:30",
   "t:fd3308c1fb7458a0": "2026-12-22T12:01:48.946489+05:30",
   "t:fea749c89486e474": "2026-12-22T22:04:10.438961+05:30",
+  "u:0b26df75a678c5dc": "2026-12-23T09:34:48.470991+05:30",
   "u:18ad2b21c164a4b1": "2026-12-22T22:05:35.695131+05:30",
   "u:1b78592eec24db81": "2026-12-22T12:35:13.338219+05:30",
   "u:498dbc4c6fefaca2": "2026-12-22T12:01:48.946489+05:30",
@@ -273,6 +296,7 @@
   "u:5327d68d4c93fefa": "2026-12-21T18:13:32.400572+05:30",
   "u:8eebb84131886928": "2026-12-21T18:38:36.979061+05:30",
   "u:bd2b840853938621": "2026-12-22T12:33:28.557974+05:30",
+  "u:bee8841d11eb4411": "2026-12-23T09:33:12.765519+05:30",
   "u:c3ce35964ece8d28": "2026-12-22T17:34:17.493600+05:30",
   "u:c52efbc345c7144e": "2026-12-22T15:34:08.230935+05:30",
   "u:c6f9ec4120bbfc69": "2026-12-22T22:04:10.438961+05:30",
