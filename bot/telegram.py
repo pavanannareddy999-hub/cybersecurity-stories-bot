@@ -52,6 +52,9 @@ class Telegram:
                 "link_preview_options": json.dumps({"is_disabled": True}), **self._reply(reply_to)}
         return self._call("sendMessage", data)["message_id"]
 
+    def pin(self, chat_id, message_id: int) -> None:
+        self._call("pinChatMessage", {"chat_id": chat_id, "message_id": message_id, "disable_notification": "true"})
+
     def send_photo(self, chat_id, png: bytes, caption: str, reply_to: int | None = None) -> int:
         data = {"chat_id": chat_id, "caption": caption, "parse_mode": "HTML", **self._reply(reply_to)}
         return self._call("sendPhoto", data, files={"photo": ("card.png", png, "image/png")})["message_id"]
@@ -86,6 +89,9 @@ class DryRunTelegram:
         (self.out / f"{i}_message.html").write_text(text, encoding="utf-8")
         self.sent.append({"kind": "message", "id": i, "text": text, "reply_to": reply_to})
         return i
+
+    def pin(self, chat_id, message_id) -> None:
+        self.sent.append({"kind": "pin", "id": message_id})
 
     def send_photo(self, chat_id, png, caption, reply_to=None) -> int:
         i = self._next()

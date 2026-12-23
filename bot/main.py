@@ -104,6 +104,8 @@ def post_news(state: State, tg, chat, admin_chat, now: datetime) -> bool:
 def dispatch(kind: str, state, tg, chat, admin_chat, now) -> bool:
     if kind == "news":
         return post_news(state, tg, chat, admin_chat, now)
+    if kind == "whatsapp_announce":
+        return whatsapp.announce(tg, chat)
     if kind == "whatsapp":
         return whatsapp.resend_latest(state, tg, admin_chat)
     if kind == "term":

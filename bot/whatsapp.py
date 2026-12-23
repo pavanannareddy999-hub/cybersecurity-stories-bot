@@ -7,7 +7,7 @@ import re
 from datetime import datetime
 
 from . import format as fmt, imagecard
-from .config import HANDLE
+from .config import HANDLE, WHATSAPP_URL
 
 DAYPARTS = (13, 18)      # hours IST: before 13:00 / 13:00-18:00 / after 18:00, one story from each
 
@@ -85,4 +85,17 @@ def resend_latest(state, tg, admin_chat) -> bool:
     h = max(news, key=lambda h: h["date"])
     story = {**h, "how_it_happened": None, "technical": None, "advice": [], "chain_steps": None, "key_facts": []}
     send(tg, admin_chat, build_text(story, h["source"], h["url"]), imagecard.render(story))
+    return True
+
+
+def announce(tg, chat) -> bool:
+    """FORCE=whatsapp_announce: post the WhatsApp channel link once in the Telegram channel and pin it."""
+    mid = tg.send_message(chat, "💬 <b>Cyber Security Stories is now on WhatsApp!</b>\nReal attacks and scams in simple "
+                                "English, up to 3 a day. Share it with family who don't use Telegram.\n"
+                                f"👉 {WHATSAPP_URL}")
+    try:
+        tg.pin(chat, mid)
+        print(f"announcement posted and pinned: message {mid}")
+    except Exception as ex:  # noqa: BLE001 - it is already posted; pinning can be done by hand
+        print(f"announcement posted (message {mid}) but NOT pinned (give the bot 'Pin messages'): {ex}")
     return True

@@ -60,6 +60,10 @@ class WhatsAppTests(unittest.TestCase):
         self.assertFalse(self.offer(9))
         self.assertEqual(self.state.whatsapp, {})
 
+    def test_announce_posts_and_pins(self):
+        self.assertTrue(whatsapp.announce(self.tg, "c"))
+        self.assertEqual([s["kind"] for s in self.tg.sent], ["message", "pin"])
+
     def test_resend_latest(self):
         self.assertFalse(whatsapp.resend_latest(self.state, self.tg, "42"))
         self.state.add_history({"type": "news", "date": at(9).isoformat(), "headline": "H", "simple": "S.",

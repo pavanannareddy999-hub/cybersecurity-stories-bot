@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       force:
-        description: "Force ONE post now: news | term | quiz | roundup | monthly | whatsapp (private test copy) (blank = follow today's schedule)"
+        description: "Force ONE post now: news | term | quiz | roundup | monthly | whatsapp (private test copy) | whatsapp_announce (public, pinned, use once) (blank = follow today's schedule)"
         required: false
         default: ""
       mode:
