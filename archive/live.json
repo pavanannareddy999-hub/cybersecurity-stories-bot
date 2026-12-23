@@ -208,5 +208,19 @@
   "emoji": "🚨",
   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
   "source": "CISA KEV"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-23T15:25:25.964220+05:30",
+  "headline": "Indian Bank internet banking services down for four days",
+  "simple": "Indian Bank's internet banking services have been unavailable for four days, affecting about 12 million users. The bank stated the interruption is due to urgent maintenance activities.",
+  "how": null,
+  "resolution": "The bank's technical team is working to restore services, and customers are advised to use alternative channels like mobile apps and ATMs.",
+  "status": "Ongoing",
+  "status_label": null,
+  "category": "Outage",
+  "emoji": "⚡",
+  "url": "https://the420.in/indian-bank-internet-banking-outage/",
+  "source": "The420.in"
  }
 ]

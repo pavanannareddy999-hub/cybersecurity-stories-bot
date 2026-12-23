@@ -174,6 +174,19 @@
    "status_label": "Actively exploited",
    "type": "alert",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+  },
+  {
+   "category": "Outage",
+   "date": "2026-12-23T15:25:25.964220+05:30",
+   "emoji": "⚡",
+   "headline": "Indian Bank internet banking services down for four days",
+   "resolution": "The bank's technical team is working to restore services, and customers are advised to use alternative channels like mobile apps and ATMs.",
+   "score": 12.16,
+   "simple": "Indian Bank's internet banking services have been unavailable for four days, affecting about 12 million users. The bank stated the interruption is due to urgent maintenance activities.",
+   "source": "The420.in",
+   "status": "Ongoing",
+   "type": "news",
+   "url": "https://the420.in/indian-bank-internet-banking-outage/"
   }
  ],
  "incidents": {
@@ -204,6 +217,13 @@
    "message_id": 5,
    "posted_at": "2026-12-21T19:01:20.570673+05:30",
    "status": "Contained"
+  },
+  "indian-bank|outage": {
+   "has_resolution": true,
+   "headline": "Indian Bank internet banking services down for four days",
+   "message_id": 23,
+   "posted_at": "2026-12-23T15:25:25.964220+05:30",
+   "status": "Ongoing"
   },
   "konami|breach": {
    "has_resolution": true,
@@ -283,8 +303,8 @@
    },
    {
     "at": "2026-12-23T15:22:47.501679+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -312,8 +332,10 @@
   "t:2157ef1d41222077": "2026-12-22T22:05:35.695131+05:30",
   "t:2570854c877a51ec": "2026-12-21T19:04:05.255483+05:30",
   "t:34edd57d0e7deedb": "2026-12-22T12:33:28.557974+05:30",
+  "t:422a023f72e29a86": "2026-12-23T15:28:44.009715+05:30",
   "t:4a49c875ab21b07d": "2026-12-23T09:33:12.765519+05:30",
   "t:5219a49e2dae13f3": "2026-12-23T12:33:05.093208+05:30",
+  "t:5232687f6f4b1f0b": "2026-12-23T15:26:10.834378+05:30",
   "t:556102b2aed7a665": "2026-12-21T22:02:36.730700+05:30",
   "t:6ed03af7ed711604": "2026-12-22T15:34:08.230935+05:30",
   "t:9275cf4bc73b2083": "2026-12-21T18:13:32.400572+05:30",
@@ -335,6 +357,8 @@
   "u:4fb8420d92d564a8": "2026-12-21T22:02:36.730700+05:30",
   "u:4fe92e6368c5cf41": "2026-12-21T19:04:05.255483+05:30",
   "u:5327d68d4c93fefa": "2026-12-21T18:13:32.400572+05:30",
+  "u:54b69be4604413b1": "2026-12-23T15:28:44.009715+05:30",
+  "u:7c2b40ead5c15218": "2026-12-23T15:26:10.834378+05:30",
   "u:7fa03dfe2e5f7c45": "2026-12-23T12:35:05.872533+05:30",
   "u:8eebb84131886928": "2026-12-21T18:38:36.979061+05:30",
   "u:ac11d2e0bffb956d": "2026-12-23T12:33:05.093208+05:30",
