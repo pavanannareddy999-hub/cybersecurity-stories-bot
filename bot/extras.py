@@ -84,7 +84,7 @@ def _item_line(h: dict) -> str:
 
 
 def _promo() -> str:
-    return "More from us: " + " · ".join(PROMO_HANDLES)
+    return "More from us: " + " · ".join(PROMO_HANDLES) + "\n" + fmt.WHATSAPP_LINE
 
 
 def post_roundup(state, tg, chat, now: datetime) -> bool:
@@ -95,7 +95,7 @@ def post_roundup(state, tg, chat, now: datetime) -> bool:
     lines = "\n".join(f"• {_item_line(h)}" for h in items)
     text = (f"📰 <b>Week in review</b> — {len(items)} stories\n\n{lines}\n\n"
             f"<i>Educational awareness only.</i>\n{_promo()}\n#CyberSecurityStories #WeeklyRoundup")
-    tg.send_message(chat, text[:4000])
+    tg.send_message(chat, text)  # at most 20 short lines; link addresses do not count towards the limit
     return True
 
 
@@ -112,7 +112,7 @@ def post_monthly(state, tg, chat, now: datetime) -> bool:
     text = (f"🏆 <b>Biggest cyber stories of {last_month_start.strftime('%B %Y')}</b>\n\n{lines}\n\n"
             f"<i>Ranked by impact and coverage. Educational awareness only.</i>\n{_promo()}\n"
             f"#CyberSecurityStories #MonthlyRoundup")
-    tg.send_message(chat, text[:4000])
+    tg.send_message(chat, text)  # at most 20 short lines; link addresses do not count towards the limit
     return True
 
 

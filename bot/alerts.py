@@ -81,7 +81,7 @@ def build(sel: dict) -> tuple[str, dict, str]:
             f"<b>Why it matters:</b> CISA, the US cyber agency, lists this flaw as exploited by attackers in real attacks."
             f"{ransom}\n\n<b>What to do:</b> {fmt.esc(sel['how'])}\n"
             + (f"\n<b>CISA guidance:</b> {fmt.esc(action)}\n" if action else "") +
-            f"\n🔗 <a href=\"{nvd_url(cve)}\">Details: {fmt.esc(cve)}</a>\n<i>Educational awareness only.</i>\n"
+            f"\n🔗 <a href=\"{nvd_url(cve)}\">Details: {fmt.esc(cve)}</a>\n<i>Educational awareness only.</i>\n{fmt.WHATSAPP_LINE}\n"
             "#CyberSecurityStories #UpdateNow")
     story = {"headline": f"Update {label} now", "category": "Vulnerability", "emoji": "🚨", "status": "Ongoing",
              "status_label": "Actively exploited", "simple": f"{name} ({cve}) is being exploited in real attacks.",

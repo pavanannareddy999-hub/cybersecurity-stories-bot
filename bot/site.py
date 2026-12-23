@@ -31,6 +31,7 @@ a{color:#93c5fd}.foot{color:var(--mut);font-size:13px;margin-top:30px}
 <h1>Cyber Security Stories</h1>
 <p class="sub">What happened, how it happened, how it was handled. In plain English.</p>
 <a class="btn" href="https://t.me/cybersecuritystories">Join on Telegram</a>
+<a class="btn" href="https://whatsapp.com/channel/0029Vb9Zf0eJENy7RM9gWN1O">Follow on WhatsApp</a>
 <div class="stats" id="stats"></div>
 <input id="q" type="search" placeholder="Search stories (e.g. ransomware, UPI, Chrome)">
 <div class="chips" id="chips"></div>

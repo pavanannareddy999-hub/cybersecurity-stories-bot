@@ -67,6 +67,16 @@ class WhatsAppTests(unittest.TestCase):
                                 "url": "https://x.example/1", "source": "Src", "score": 1})
         self.assertTrue(whatsapp.resend_latest(self.state, self.tg, "42"))
 
+    def test_long_roundup_keeps_every_link_whole(self):
+        from bot import extras
+        for i in range(25):
+            self.state.add_history({"type": "news", "date": at(9).isoformat(), "headline": "Long headline here " * 4,
+                                    "status": "Ongoing", "emoji": "🔓", "url": "https://x.example/" + "a" * 200})
+        extras.post_roundup(self.state, self.tg, "c", at(20))
+        text = self.tg.sent[-1]["text"]
+        self.assertEqual(text.count("<a "), text.count("</a>"))
+        self.assertIn("Follow on WhatsApp", text)
+
 
 if __name__ == "__main__":
     unittest.main()

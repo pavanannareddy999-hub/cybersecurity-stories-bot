@@ -7,6 +7,7 @@ IST = ZoneInfo("Asia/Kolkata")
 
 BRAND = "Cyber Security Stories"
 HANDLE = "@cybersecuritystories"
+WHATSAPP_URL = "https://whatsapp.com/channel/0029Vb9Zf0eJENy7RM9gWN1O"
 PROMO_HANDLES = ["@aidrop_daily", "@wartechdaily"]
 
 NEWS_POSTS_PER_DAY = int(os.getenv("NEWS_POSTS_PER_DAY", "5"))

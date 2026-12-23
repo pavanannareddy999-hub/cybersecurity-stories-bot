@@ -2,6 +2,8 @@
 import html
 import re
 
+from .config import WHATSAPP_URL
+
 CAPTION_LIMIT = 1000  # Telegram photo captions allow 1024 visible chars; keep a margin
 
 
@@ -15,6 +17,9 @@ def vis_len(s: str) -> int:
 
 HIBP = ('🔎 <b>Check if your email was exposed:</b> '
         '<a href="https://haveibeenpwned.com">haveibeenpwned.com</a> (free, no password needed)')
+
+
+WHATSAPP_LINE = f'💬 <a href="{WHATSAPP_URL}">Follow on WhatsApp</a>'
 
 
 def status_label(story: dict) -> str:
@@ -47,6 +52,7 @@ def _assemble(story: dict, source: str, url: str, update: bool, badge: str | Non
         parts.append("\n" + HIBP)
     parts.append(f"\n🔗 <a href=\"{html.escape(url, quote=True)}\">Source: {esc(source)}</a>")
     parts.append("<i>Educational awareness only.</i>")
+    parts.append(WHATSAPP_LINE)
     if "tags" not in drop:
         parts.append(f"#CyberSecurityStories #{re.sub(r'[^A-Za-z]', '', story['category'])}")
     return "\n".join(parts)
