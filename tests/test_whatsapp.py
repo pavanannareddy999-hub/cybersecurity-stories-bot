@@ -1,0 +1,72 @@
+import os
+import sys
+import tempfile
+import unittest
+from datetime import datetime, timedelta
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from bot import whatsapp
+from bot.config import IST
+from bot.state import State
+from bot.telegram import DryRunTelegram
+from test_offline import good_story as _story
+
+
+def good_story(**over):
+    return _story(**{"emoji": "🔓", **over})
+
+
+def at(h):
+    return datetime(2026, 12, 21, h, 0, tzinfo=IST)
+
+
+class WhatsAppTests(unittest.TestCase):
+    def setUp(self):
+        os.environ.pop("WHATSAPP_PER_DAY", None)
+        self.tg = DryRunTelegram(Path(tempfile.mkdtemp()))
+        self.state = State("live")
+
+    def offer(self, h, **over):
+        return whatsapp.offer(self.state, self.tg, "42", good_story(**over), "Src", "https://x.example/a_b?c=1&d=2",
+                              False, b"png", at(h))
+
+    def test_text(self):
+        t = whatsapp.build_text(good_story(headline="Acme *breach* & more", resolution=None, personal_data_exposed=True),
+                                "Src", "https://x.example/a_b", True)
+        for want in ("UPDATE", "*Acme breach & more*", "Not disclosed yet.", "haveibeenpwned.com",
+                     "https://x.example/a_b", "https://t.me/cybersecuritystories"):
+            self.assertIn(want, t)
+
+    def test_one_per_part_of_day_and_reset(self):
+        self.assertEqual([self.offer(h) for h in (9, 10, 14, 15, 19, 20)], [True, False, True, False, True, False])
+        self.assertTrue(whatsapp.wanted(self.state, at(9) + timedelta(days=1)))
+
+    def test_off_and_staging(self):
+        os.environ["WHATSAPP_PER_DAY"] = "0"
+        self.assertFalse(self.offer(9))
+        os.environ.pop("WHATSAPP_PER_DAY")
+        self.state = State("staging")
+        self.assertFalse(self.offer(9))
+        self.assertEqual(self.tg.sent, [])
+
+    def test_long_text_is_separate(self):
+        self.assertTrue(self.offer(9, simple="x" * 1500))
+        self.assertEqual([s["kind"] for s in self.tg.sent], ["photo", "message"])
+
+    def test_failure_is_swallowed(self):
+        self.tg.send_photo = lambda *a, **k: 1 / 0
+        self.assertFalse(self.offer(9))
+        self.assertEqual(self.state.whatsapp, {})
+
+    def test_resend_latest(self):
+        self.assertFalse(whatsapp.resend_latest(self.state, self.tg, "42"))
+        self.state.add_history({"type": "news", "date": at(9).isoformat(), "headline": "H", "simple": "S.",
+                                "resolution": None, "status": "Unknown", "category": "Breach", "emoji": "🔓",
+                                "url": "https://x.example/1", "source": "Src", "score": 1})
+        self.assertTrue(whatsapp.resend_latest(self.state, self.tg, "42"))
+
+
+if __name__ == "__main__":
+    unittest.main()

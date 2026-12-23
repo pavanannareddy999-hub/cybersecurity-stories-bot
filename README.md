@@ -121,3 +121,10 @@ python -m unittest discover -s tests         # offline tests, no keys needed
 - Update-now steps are written by hand per product (`bot/alerts.py` RULES). CISA does not say a patch exists for every entry, so the post says to install the vendor's latest update and quotes CISA's own guidance.
 - Case files rely on Wikipedia pages. A dead link or failed fact-check just skips to another case.
 - The fact-check is strong but not perfect. Keep staging on for a few days and read the posts before going live.
+
+## WhatsApp channel (`bot/whatsapp.py`)
+WhatsApp has no official API for posting to Channels, so the last step is manual. After a news story goes live, the bot also sends `ADMIN_CHAT_ID` the image card with WhatsApp-formatted text. Tap the text to copy it, share the image to your WhatsApp channel and paste the text as its caption.
+- Up to 3 a day: one story each from the morning, afternoon and evening. Change it with the variable `WHATSAPP_PER_DAY` (`0` turns it off).
+- No extra Gemini calls, nothing in staging mode, and a failed copy never affects the Telegram post.
+- If `ADMIN_CHAT_ID` is not set, the copy goes to the staging chat, like the failure alerts.
+- Test: run the workflow with `force` = `whatsapp`.

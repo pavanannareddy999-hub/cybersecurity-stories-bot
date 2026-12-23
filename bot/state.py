@@ -34,6 +34,7 @@ class State:
         self.history: list = d.get("history", [])      # posted news items
         self.plan: dict = d.get("plan", {})
         self.used: dict = d.get("used", {})            # name -> list of already-used items
+        self.whatsapp: dict = d.get("whatsapp", {})    # {"date", "sent"}: WhatsApp-ready copies made today
         if d.get("terms_used"):                        # migrate older state files
             self.used.setdefault("terms", list(d["terms_used"]))
 
@@ -57,6 +58,7 @@ class State:
             "history": self.history,
             "plan": self.plan,
             "used": self.used,
+            "whatsapp": self.whatsapp,
         }
         self.path.write_text(json.dumps(data, indent=1, sort_keys=True, ensure_ascii=False), encoding="utf-8")
 

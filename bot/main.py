@@ -7,7 +7,7 @@ import random
 import sys
 from datetime import datetime, timezone
 
-from . import alerts, archive, article, extras, feeds, format as fmt, imagecard, schedule, scoring
+from . import alerts, archive, article, extras, feeds, format as fmt, imagecard, schedule, scoring, whatsapp
 from . import story as story_mod
 from .config import CANDIDATES_PER_RUN, IST, MAX_SLOT_TRIES, ROOT, env
 from .state import State
@@ -95,6 +95,7 @@ def post_news(state: State, tg, chat, admin_chat, now: datetime) -> bool:
             "resolution": story["resolution"], "status": story["status"], "category": story["category"],
             "emoji": story["emoji"], "url": used["url"], "source": used["source"], "score": c["score"],
         })
+        whatsapp.offer(state, tg, admin_chat, story, used["source"], used["url"], update, png, now)
         log(f"  POSTED{' (update)' if update else ''}: {story['headline']}")
         return True
     return False
@@ -103,6 +104,8 @@ def post_news(state: State, tg, chat, admin_chat, now: datetime) -> bool:
 def dispatch(kind: str, state, tg, chat, admin_chat, now) -> bool:
     if kind == "news":
         return post_news(state, tg, chat, admin_chat, now)
+    if kind == "whatsapp":
+        return whatsapp.resend_latest(state, tg, admin_chat)
     if kind == "term":
         return extras.post_term(state, tg, chat)
     if kind == "quiz":

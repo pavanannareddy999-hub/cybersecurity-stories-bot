@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       force:
-        description: "Force ONE post now: news | term | quiz | roundup | monthly (blank = follow today's schedule)"
+        description: "Force ONE post now: news | term | quiz | roundup | monthly | whatsapp (private test copy) (blank = follow today's schedule)"
         required: false
         default: ""
       mode:
@@ -58,6 +58,7 @@ jobs:
           ADMIN_CHAT_ID: ${{ secrets.ADMIN_CHAT_ID }}
           POST_MODE: ${{ inputs.mode || vars.POST_MODE || 'staging' }}
           FORCE: ${{ inputs.force }}
+          WHATSAPP_PER_DAY: ${{ vars.WHATSAPP_PER_DAY }}   # default 3, 0 = off
         run: python -m bot.main
 
       - name: Build archive website
