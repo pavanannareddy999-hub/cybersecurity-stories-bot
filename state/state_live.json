@@ -146,6 +146,19 @@
    "status": "Unknown",
    "type": "news",
    "url": "https://the420.in/chinese-crypto-scam-boss-extradited-to-us-accused-of-forcing-thousands-into-cyber-fraud-in-myanmar/"
+  },
+  {
+   "category": "Breach",
+   "date": "2026-12-23T12:31:21.287262+05:30",
+   "emoji": "🔓",
+   "headline": "Yazio data breach exposes personal info of 26.5 million users",
+   "resolution": "Yazio blocked unauthorized access, replaced keys and credentials, revoked Polar tokens, and hired cybersecurity experts.",
+   "score": 11.17,
+   "simple": "The calorie-tracking app Yazio suffered a data breach in an internal analytics environment. The incident exposed the personal information of over 26.5 million users.",
+   "source": "BleepingComputer",
+   "status": "Contained",
+   "type": "news",
+   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
   }
  ],
  "incidents": {
@@ -211,6 +224,13 @@
    "message_id": 15,
    "posted_at": "2026-12-22T22:01:27.077971+05:30",
    "status": "Contained"
+  },
+  "yazio|breach": {
+   "has_resolution": true,
+   "headline": "Yazio data breach exposes personal info of 26.5 million users",
+   "message_id": 18,
+   "posted_at": "2026-12-23T12:31:21.287262+05:30",
+   "status": "Contained"
   }
  },
  "plan": {
@@ -230,8 +250,8 @@
    },
    {
     "at": "2026-12-23T12:12:43.704453+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -273,10 +293,12 @@
   ]
  },
  "seen": {
+  "t:00bf3715798f3b81": "2026-12-23T12:35:05.872586+05:30",
   "t:2157ef1d41222077": "2026-12-22T22:05:35.695131+05:30",
   "t:2570854c877a51ec": "2026-12-21T19:04:05.255483+05:30",
   "t:34edd57d0e7deedb": "2026-12-22T12:33:28.557974+05:30",
   "t:4a49c875ab21b07d": "2026-12-23T09:33:12.765519+05:30",
+  "t:5219a49e2dae13f3": "2026-12-23T12:33:05.093208+05:30",
   "t:556102b2aed7a665": "2026-12-21T22:02:36.730700+05:30",
   "t:6ed03af7ed711604": "2026-12-22T15:34:08.230935+05:30",
   "t:9275cf4bc73b2083": "2026-12-21T18:13:32.400572+05:30",
@@ -284,17 +306,21 @@
   "t:a6ebc506ef5e6c25": "2026-12-23T09:34:48.470991+05:30",
   "t:d8675808d1ad0865": "2026-12-22T12:35:13.338219+05:30",
   "t:eba2a7bac916da01": "2026-12-22T17:34:17.493600+05:30",
+  "t:eff80c9f54c4a027": "2026-12-23T12:35:05.872533+05:30",
   "t:f9687f1cd56a5621": "2026-12-21T18:38:36.979061+05:30",
   "t:fd3308c1fb7458a0": "2026-12-22T12:01:48.946489+05:30",
   "t:fea749c89486e474": "2026-12-22T22:04:10.438961+05:30",
   "u:0b26df75a678c5dc": "2026-12-23T09:34:48.470991+05:30",
+  "u:18188120ea97e272": "2026-12-23T12:35:05.872586+05:30",
   "u:18ad2b21c164a4b1": "2026-12-22T22:05:35.695131+05:30",
   "u:1b78592eec24db81": "2026-12-22T12:35:13.338219+05:30",
   "u:498dbc4c6fefaca2": "2026-12-22T12:01:48.946489+05:30",
   "u:4fb8420d92d564a8": "2026-12-21T22:02:36.730700+05:30",
   "u:4fe92e6368c5cf41": "2026-12-21T19:04:05.255483+05:30",
   "u:5327d68d4c93fefa": "2026-12-21T18:13:32.400572+05:30",
+  "u:7fa03dfe2e5f7c45": "2026-12-23T12:35:05.872533+05:30",
   "u:8eebb84131886928": "2026-12-21T18:38:36.979061+05:30",
+  "u:ac11d2e0bffb956d": "2026-12-23T12:33:05.093208+05:30",
   "u:bd2b840853938621": "2026-12-22T12:33:28.557974+05:30",
   "u:bee8841d11eb4411": "2026-12-23T09:33:12.765519+05:30",
   "u:c3ce35964ece8d28": "2026-12-22T17:34:17.493600+05:30",

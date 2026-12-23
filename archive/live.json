@@ -180,5 +180,19 @@
   "emoji": "🚔",
   "url": "https://the420.in/chinese-crypto-scam-boss-extradited-to-us-accused-of-forcing-thousands-into-cyber-fraud-in-myanmar/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-23T12:31:21.287262+05:30",
+  "headline": "Yazio data breach exposes personal info of 26.5 million users",
+  "simple": "The calorie-tracking app Yazio suffered a data breach in an internal analytics environment. The incident exposed the personal information of over 26.5 million users.",
+  "how": "An internal data analytics environment was compromised.",
+  "resolution": "Yazio blocked unauthorized access, replaced keys and credentials, revoked Polar tokens, and hired cybersecurity experts.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+  "source": "BleepingComputer"
  }
 ]
