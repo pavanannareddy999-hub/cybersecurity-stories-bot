@@ -409,5 +409,6 @@
    "Turn on two-factor authentication (2FA) for your email first. If someone controls your email, they can reset every other password.",
    "Use a different password for every account. A password manager remembers them so you don't have to."
   ]
- }
+ },
+ "whatsapp": {}
 }
