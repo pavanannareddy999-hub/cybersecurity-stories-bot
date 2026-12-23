@@ -74,7 +74,9 @@ def build(sel: dict) -> tuple[str, dict, str]:
     cve = v["cveID"]
     ransom = ("\n⚠️ <i>CISA notes it has been used in ransomware campaigns.</i>"
               if v.get("knownRansomwareCampaignUse") == "Known" else "")
-    action = " ".join(str(v.get("requiredAction", "")).split())[:170]
+    action = " ".join(str(v.get("requiredAction", "")).split())
+    if len(action) > 170 or "URL in Notes" in action:   # long legal boilerplate for US agencies: no use to readers
+        action = ""
     name = " ".join(str(v.get("vulnerabilityName", "")).split())[:120]
     text = (f"🚨 <b>Update now: {fmt.esc(label)}</b>\n<i>Vulnerability · Actively exploited</i>\n\n"
             f"<b>What's wrong:</b> {fmt.esc(name)} ({fmt.esc(cve)})\n"

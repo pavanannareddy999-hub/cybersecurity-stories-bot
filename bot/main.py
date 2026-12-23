@@ -94,6 +94,7 @@ def post_news(state: State, tg, chat, admin_chat, now: datetime) -> bool:
             "type": "news", "date": now.isoformat(), "headline": story["headline"], "simple": story["simple"],
             "resolution": story["resolution"], "status": story["status"], "category": story["category"],
             "emoji": story["emoji"], "url": used["url"], "source": used["source"], "score": c["score"],
+            "advice": story["advice"], "personal_data_exposed": bool(story.get("personal_data_exposed")),
         })
         whatsapp.offer(state, tg, admin_chat, story, used["source"], used["url"], update, png, now)
         log(f"  POSTED{' (update)' if update else ''}: {story['headline']}")

@@ -83,7 +83,7 @@ def resend_latest(state, tg, admin_chat) -> bool:
         print("whatsapp: no news story in the history yet")
         return False
     h = max(news, key=lambda h: h["date"])
-    story = {**h, "how_it_happened": None, "technical": None, "advice": [], "chain_steps": None, "key_facts": []}
+    story = {**h, "how_it_happened": None, "technical": None, "advice": h.get("advice") or [], "chain_steps": None, "key_facts": []}
     send(tg, admin_chat, build_text(story, h["source"], h["url"]), imagecard.render(story))
     return True
 

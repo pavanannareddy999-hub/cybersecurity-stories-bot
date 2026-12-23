@@ -55,6 +55,15 @@ class Base(unittest.TestCase):
         st.save()
 
 
+class CisaGuidanceTests(unittest.TestCase):
+    def test_long_guidance_is_left_out_not_cut(self):
+        v = kev("CVE-2026-1", "Apple", "iOS", "2026-12-23")
+        sel = {"vuln": v, "label": "iPhone (iOS)", "how": "Update."}
+        self.assertIn("CISA guidance", alerts.build(sel)[0])
+        v["requiredAction"] = "Apply mitigations in accordance with vendor instructions " * 5
+        self.assertNotIn("CISA guidance", alerts.build(sel)[0])
+
+
 class ScheduleTests(unittest.TestCase):
     def types(self, y, m, d):
         import random
