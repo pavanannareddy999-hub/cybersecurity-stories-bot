@@ -222,5 +222,19 @@
   "emoji": "⚡",
   "url": "https://the420.in/indian-bank-internet-banking-outage/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-23T18:31:19.912014+05:30",
+  "headline": "IKEA customer review data exposed in third-party cyberattack",
+  "simple": "A cyberattack on an outside provider exposed customer review data for IKEA. People who submitted product reviews in 2024 or earlier may be affected.",
+  "how": "An outside provider that manages customer ratings and reviews suffered a cyberattack where data was accessed without authorization and copied.",
+  "resolution": "The provider contained the breach, added security measures, and reported the incident to authorities while experts investigate.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://thecyberexpress.com/ikea-data-breach-customer-reviews/",
+  "source": "The Cyber Express"
  }
 ]

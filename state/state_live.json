@@ -187,6 +187,19 @@
    "status": "Ongoing",
    "type": "news",
    "url": "https://the420.in/indian-bank-internet-banking-outage/"
+  },
+  {
+   "category": "Breach",
+   "date": "2026-12-23T18:31:19.912014+05:30",
+   "emoji": "🔓",
+   "headline": "IKEA customer review data exposed in third-party cyberattack",
+   "resolution": "The provider contained the breach, added security measures, and reported the incident to authorities while experts investigate.",
+   "score": 14.61,
+   "simple": "A cyberattack on an outside provider exposed customer review data for IKEA. People who submitted product reviews in 2024 or earlier may be affected.",
+   "source": "The Cyber Express",
+   "status": "Contained",
+   "type": "news",
+   "url": "https://thecyberexpress.com/ikea-data-breach-customer-reviews/"
   }
  ],
  "incidents": {
@@ -216,6 +229,13 @@
    "headline": "British tax agency HMRC confirms data breach of 8.5 million records",
    "message_id": 5,
    "posted_at": "2026-12-21T19:01:20.570673+05:30",
+   "status": "Contained"
+  },
+  "ikea|breach": {
+   "has_resolution": true,
+   "headline": "IKEA customer review data exposed in third-party cyberattack",
+   "message_id": 24,
+   "posted_at": "2026-12-23T18:31:19.912014+05:30",
    "status": "Contained"
   },
   "indian-bank|outage": {
@@ -315,8 +335,8 @@
    },
    {
     "at": "2026-12-23T18:20:29.352589+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -341,6 +361,7 @@
   "t:9275cf4bc73b2083": "2026-12-21T18:13:32.400572+05:30",
   "t:9956ac49f7d590f4": "2026-12-22T09:05:31.505724+05:30",
   "t:a6ebc506ef5e6c25": "2026-12-23T09:34:48.470991+05:30",
+  "t:b5d5f34c3cd77112": "2026-12-23T18:32:49.595155+05:30",
   "t:c91b71d3cb2c6a14": "2026-12-23T13:31:22.493093+05:30",
   "t:d8675808d1ad0865": "2026-12-22T12:35:13.338219+05:30",
   "t:eba2a7bac916da01": "2026-12-22T17:34:17.493600+05:30",
@@ -362,6 +383,7 @@
   "u:7fa03dfe2e5f7c45": "2026-12-23T12:35:05.872533+05:30",
   "u:8eebb84131886928": "2026-12-21T18:38:36.979061+05:30",
   "u:ac11d2e0bffb956d": "2026-12-23T12:33:05.093208+05:30",
+  "u:b4965a26e3408e67": "2026-12-23T18:32:49.595155+05:30",
   "u:bd2b840853938621": "2026-12-22T12:33:28.557974+05:30",
   "u:bee8841d11eb4411": "2026-12-23T09:33:12.765519+05:30",
   "u:c3ce35964ece8d28": "2026-12-22T17:34:17.493600+05:30",
