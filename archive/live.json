@@ -292,5 +292,19 @@
   "emoji": "🔓",
   "url": "https://the420.in/bank-maharashtra-cyber-fraud-china-ips/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-24T18:31:20.878441+05:30",
+  "headline": "Australia's financial regulator to pause online portals over cyber threats",
+  "simple": "Australia's financial regulator, ASIC, will temporarily shut down its online portals for over 10 days. The planned suspension is a precautionary move to protect systems against rising cyber threats. ASIC will not penalize businesses that miss deadlines during this period.",
+  "how": null,
+  "resolution": "ASIC plans to temporarily suspend online portals to reduce its attack surface and will waive late fees for missed deadlines caused by the downtime.",
+  "status": "Unknown",
+  "status_label": null,
+  "category": "Outage",
+  "emoji": "⚡",
+  "url": "https://www.medianama.com/2026/12/223-australia-financial-regulator-services-days-cyber-attacks/",
+  "source": "MediaNama"
  }
 ]
