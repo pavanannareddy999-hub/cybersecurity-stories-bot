@@ -278,5 +278,19 @@
   "emoji": "🎣",
   "url": "https://the420.in/nagpur-digital-arrest-cyber-fraud-cases/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-24T16:01:27.048593+05:30",
+  "headline": "Bank of Maharashtra Cyber Fraud Linked to Overseas IPs",
+  "simple": "Bank of Maharashtra lost about ₹92.5 crore in a cyber fraud attack involving 1,113 unauthorized transactions. Security agencies had flagged related IP addresses from China and Hong Kong weeks before. Police have detained six people and recovered or frozen about ₹17.5 crore.",
+  "how": "Attackers compromised the bank's maker-checker approval mechanism and OTP verification system to perform 1,113 unauthorized transfers.",
+  "resolution": "Police detained six suspects, frozen or recovered about ₹17.5 crore, and restored funds to major affected institutions.",
+  "status": "Ongoing",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://the420.in/bank-maharashtra-cyber-fraud-china-ips/",
+  "source": "The420.in"
  }
 ]
