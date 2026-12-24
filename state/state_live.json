@@ -386,8 +386,8 @@
    },
    {
     "at": "2026-12-24T13:00:42.644592+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "alert"
    },
    {
