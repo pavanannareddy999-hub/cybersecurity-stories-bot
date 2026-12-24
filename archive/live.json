@@ -264,5 +264,19 @@
   "emoji": "🔓",
   "url": "https://the420.in/scylla-cloud-zero-day-attack-customer-data-breach/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-24T13:01:07.125949+05:30",
+  "headline": "Nagpur Scammers Steal Over ₹20 Crore in Fake Police Arrest Fraud",
+  "simple": "Scammers in Nagpur impersonated police and government officials to trick victims into fake 'digital arrests.' Fraudsters threatened victims with fake charges and pressured them to transfer money. Over ₹20 crore was stolen across 44 reported cases.",
+  "how": "Fraudsters impersonated law enforcement officials, sent fake documents via social media, and threatened victims with arrest unless they transferred money for verification.",
+  "resolution": "Police registered criminal cases, traced beneficiary accounts to Amravati and Hyderabad, and arrested 12 suspects linked to the scams.",
+  "status": "Ongoing",
+  "status_label": null,
+  "category": "Scam",
+  "emoji": "🎣",
+  "url": "https://the420.in/nagpur-digital-arrest-cyber-fraud-cases/",
+  "source": "The420.in"
  }
 ]

@@ -235,6 +235,25 @@
    "status": "Contained",
    "type": "news",
    "url": "https://the420.in/scylla-cloud-zero-day-attack-customer-data-breach/"
+  },
+  {
+   "advice": [
+    "Never send money to clear legal charges over the phone",
+    "Verify official claims directly with local police",
+    "Be cautious if callers pretend to be law enforcement"
+   ],
+   "category": "Scam",
+   "date": "2026-12-24T13:01:07.125949+05:30",
+   "emoji": "🎣",
+   "headline": "Nagpur Scammers Steal Over ₹20 Crore in Fake Police Arrest Fraud",
+   "personal_data_exposed": false,
+   "resolution": "Police registered criminal cases, traced beneficiary accounts to Amravati and Hyderabad, and arrested 12 suspects linked to the scams.",
+   "score": 13.64,
+   "simple": "Scammers in Nagpur impersonated police and government officials to trick victims into fake 'digital arrests.' Fraudsters threatened victims with fake charges and pressured them to transfer money. Over ₹20 crore was stolen across 44 reported cases.",
+   "source": "The420.in",
+   "status": "Ongoing",
+   "type": "news",
+   "url": "https://the420.in/nagpur-digital-arrest-cyber-fraud-cases/"
   }
  ],
  "incidents": {
@@ -286,6 +305,13 @@
    "message_id": 2,
    "posted_at": "2026-12-21T18:11:52.468381+05:30",
    "status": "Contained"
+  },
+  "nagpur-digital-arrest|scam": {
+   "has_resolution": true,
+   "headline": "Nagpur Scammers Steal Over ₹20 Crore in Fake Police Arrest Fraud",
+   "message_id": 30,
+   "posted_at": "2026-12-24T13:01:07.125949+05:30",
+   "status": "Ongoing"
   },
   "nestle|breach": {
    "has_resolution": true,
@@ -354,8 +380,8 @@
    },
    {
     "at": "2026-12-24T12:40:52.001830+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -403,6 +429,7 @@
   "t:6ed03af7ed711604": "2026-12-22T15:34:08.230935+05:30",
   "t:9275cf4bc73b2083": "2026-12-21T18:13:32.400572+05:30",
   "t:9956ac49f7d590f4": "2026-12-22T09:05:31.505724+05:30",
+  "t:9f6186530b4cf37e": "2026-12-24T13:02:20.988205+05:30",
   "t:a6ebc506ef5e6c25": "2026-12-23T09:34:48.470991+05:30",
   "t:b5d5f34c3cd77112": "2026-12-23T18:32:49.595155+05:30",
   "t:c91b71d3cb2c6a14": "2026-12-23T13:31:22.493093+05:30",
@@ -415,6 +442,7 @@
   "t:fd3308c1fb7458a0": "2026-12-22T12:01:48.946489+05:30",
   "t:fea749c89486e474": "2026-12-22T22:04:10.438961+05:30",
   "u:0b26df75a678c5dc": "2026-12-23T09:34:48.470991+05:30",
+  "u:0ed86ecf8ca835af": "2026-12-24T13:02:20.988205+05:30",
   "u:18188120ea97e272": "2026-12-23T12:35:05.872586+05:30",
   "u:18ad2b21c164a4b1": "2026-12-22T22:05:35.695131+05:30",
   "u:1b78592eec24db81": "2026-12-22T12:35:13.338219+05:30",
@@ -461,7 +489,8 @@
  "whatsapp": {
   "date": "2026-12-24",
   "sent": [
-   0
+   0,
+   1
   ]
  }
 }
