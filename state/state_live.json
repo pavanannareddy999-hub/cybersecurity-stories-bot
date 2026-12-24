@@ -290,6 +290,25 @@
    "status": "Unknown",
    "type": "news",
    "url": "https://www.medianama.com/2026/12/223-australia-financial-regulator-services-days-cyber-attacks/"
+  },
+  {
+   "advice": [
+    "Watch out for suspicious emails or text messages claiming to be from KFC",
+    "Do not click links or open attachments in unexpected messages",
+    "Contact customer support if you notice unusual account or KFC Card activity"
+   ],
+   "category": "Breach",
+   "date": "2026-12-24T22:01:06.948107+05:30",
+   "emoji": "🔓",
+   "headline": "KFC Japan breach exposes personal data of up to 17.45 million users",
+   "personal_data_exposed": true,
+   "resolution": "KFC Japan blocked the unauthorized access route, paused certain prepaid card features, and reported the incident to privacy regulators.",
+   "score": 13.4,
+   "simple": "Hackers breached a cloud data analytics service used by KFC Japan, stealing customer and employee personal information. Up to 17.45 million app users may be affected. The company confirmed that no credit card details or account passwords were stolen.",
+   "source": "BleepingComputer",
+   "status": "Contained",
+   "type": "news",
+   "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
   }
  ],
  "incidents": {
@@ -341,6 +360,13 @@
    "message_id": 23,
    "posted_at": "2026-12-23T15:25:25.964220+05:30",
    "status": "Ongoing"
+  },
+  "kfc-japan|breach": {
+   "has_resolution": true,
+   "headline": "KFC Japan breach exposes personal data of up to 17.45 million users",
+   "message_id": 33,
+   "posted_at": "2026-12-24T22:01:06.948107+05:30",
+   "status": "Contained"
   },
   "konami|breach": {
    "has_resolution": true,
@@ -453,8 +479,8 @@
    },
    {
     "at": "2026-12-24T21:37:51.089111+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    }
   ]
@@ -477,6 +503,7 @@
   "t:a403ff192efe275a": "2026-12-24T18:33:16.044093+05:30",
   "t:a6ebc506ef5e6c25": "2026-12-23T09:34:48.470991+05:30",
   "t:b5d5f34c3cd77112": "2026-12-23T18:32:49.595155+05:30",
+  "t:c1d48053a9e51db4": "2026-12-24T22:02:06.869015+05:30",
   "t:c91b71d3cb2c6a14": "2026-12-23T13:31:22.493093+05:30",
   "t:cdcc0f92eac9042d": "2026-12-24T16:05:59.299937+05:30",
   "t:ce23428e47be3ca8": "2026-12-23T22:33:34.606595+05:30",
@@ -505,6 +532,7 @@
   "u:7fa03dfe2e5f7c45": "2026-12-23T12:35:05.872533+05:30",
   "u:8702da20e54e6992": "2026-12-24T08:29:08.844186+05:30",
   "u:8eebb84131886928": "2026-12-21T18:38:36.979061+05:30",
+  "u:a57fa4efc83b51a0": "2026-12-24T22:02:06.869015+05:30",
   "u:ac11d2e0bffb956d": "2026-12-23T12:33:05.093208+05:30",
   "u:b4965a26e3408e67": "2026-12-23T18:32:49.595155+05:30",
   "u:bd2b840853938621": "2026-12-22T12:33:28.557974+05:30",

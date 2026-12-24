@@ -306,5 +306,19 @@
   "emoji": "⚡",
   "url": "https://www.medianama.com/2026/12/223-australia-financial-regulator-services-days-cyber-attacks/",
   "source": "MediaNama"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-24T22:01:06.948107+05:30",
+  "headline": "KFC Japan breach exposes personal data of up to 17.45 million users",
+  "simple": "Hackers breached a cloud data analytics service used by KFC Japan, stealing customer and employee personal information. Up to 17.45 million app users may be affected. The company confirmed that no credit card details or account passwords were stolen.",
+  "how": "Hackers gained unauthorized access to a third-party cloud analytics service used by KFC Japan and extracted customer and employee data.",
+  "resolution": "KFC Japan blocked the unauthorized access route, paused certain prepaid card features, and reported the incident to privacy regulators.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+  "source": "BleepingComputer"
  }
 ]
