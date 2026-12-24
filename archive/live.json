@@ -250,5 +250,19 @@
   "emoji": "🐞",
   "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
   "source": "BleepingComputer"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-24T08:26:22.031089+05:30",
+  "headline": "ScyllaDB breach exposes data of 11 cloud database customers",
+  "simple": "Cloud database provider ScyllaDB suffered a breach exposing data from 11 customers. An attacker exploited a flaw in an internal tool and later regained access using deleted credentials. ScyllaDB has since revoked the compromised credentials and restricted system access.",
+  "how": "An attacker exploited a previously unknown SSRF flaw in a monitoring tool linked to Jenkins, then reused credentials that were deleted from Jenkins but still valid at their source.",
+  "resolution": "ScyllaDB revoked or replaced compromised credentials at their source, deleted unauthorized cloud security rules, and strengthened access restrictions in its AWS environment.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://the420.in/scylla-cloud-zero-day-attack-customer-data-breach/",
+  "source": "The420.in"
  }
 ]

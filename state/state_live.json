@@ -217,6 +217,24 @@
    "status": "Patched",
    "type": "news",
    "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+  },
+  {
+   "advice": [
+    "Revoke exposed credentials at the original issuing source",
+    "Regularly audit access permissions across connected cloud services"
+   ],
+   "category": "Breach",
+   "date": "2026-12-24T08:26:22.031089+05:30",
+   "emoji": "🔓",
+   "headline": "ScyllaDB breach exposes data of 11 cloud database customers",
+   "personal_data_exposed": false,
+   "resolution": "ScyllaDB revoked or replaced compromised credentials at their source, deleted unauthorized cloud security rules, and strengthened access restrictions in its AWS environment.",
+   "score": 13.84,
+   "simple": "Cloud database provider ScyllaDB suffered a breach exposing data from 11 customers. An attacker exploited a flaw in an internal tool and later regained access using deleted credentials. ScyllaDB has since revoked the compromised credentials and restricted system access.",
+   "source": "The420.in",
+   "status": "Contained",
+   "type": "news",
+   "url": "https://the420.in/scylla-cloud-zero-day-attack-customer-data-breach/"
   }
  ],
  "incidents": {
@@ -276,6 +294,13 @@
    "posted_at": "2026-12-22T12:31:51.537195+05:30",
    "status": "Contained"
   },
+  "scylladb|breach": {
+   "has_resolution": true,
+   "headline": "ScyllaDB breach exposes data of 11 cloud database customers",
+   "message_id": 29,
+   "posted_at": "2026-12-24T08:26:22.031089+05:30",
+   "status": "Contained"
+  },
   "servicenow|vulnerability": {
    "has_resolution": true,
    "headline": "ServiceNow patches AI Platform security flaw exploited in attacks",
@@ -323,8 +348,8 @@
    },
    {
     "at": "2026-12-24T08:25:08.742883+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -386,6 +411,7 @@
   "t:eba2a7bac916da01": "2026-12-22T17:34:17.493600+05:30",
   "t:eff80c9f54c4a027": "2026-12-23T12:35:05.872533+05:30",
   "t:f9687f1cd56a5621": "2026-12-21T18:38:36.979061+05:30",
+  "t:fb4c91985abc6b68": "2026-12-24T08:29:08.844186+05:30",
   "t:fd3308c1fb7458a0": "2026-12-22T12:01:48.946489+05:30",
   "t:fea749c89486e474": "2026-12-22T22:04:10.438961+05:30",
   "u:0b26df75a678c5dc": "2026-12-23T09:34:48.470991+05:30",
@@ -400,6 +426,7 @@
   "u:54b69be4604413b1": "2026-12-23T15:28:44.009715+05:30",
   "u:7c2b40ead5c15218": "2026-12-23T15:26:10.834378+05:30",
   "u:7fa03dfe2e5f7c45": "2026-12-23T12:35:05.872533+05:30",
+  "u:8702da20e54e6992": "2026-12-24T08:29:08.844186+05:30",
   "u:8eebb84131886928": "2026-12-21T18:38:36.979061+05:30",
   "u:ac11d2e0bffb956d": "2026-12-23T12:33:05.093208+05:30",
   "u:b4965a26e3408e67": "2026-12-23T18:32:49.595155+05:30",
@@ -432,9 +459,9 @@
   ]
  },
  "whatsapp": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "sent": [
-   2
+   0
   ]
  }
 }
