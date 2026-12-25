@@ -171,5 +171,76 @@
     ]
    ]
   ]
+ },
+ {
+  "type": "history",
+  "date": "2026-12-26T02:34:58.608956+05:30",
+  "headline": "Hackers try to steal close to US$1 billion from Bangladesh central bank",
+  "simple": "In February 2016, hackers used real banking codes to order transfers of close to US$1 billion from Bangladesh Bank, but a misspelled word helped stop most of the money.",
+  "how": "Attackers secretly installed harmful software inside the bank computers in January 2016. They observed the bank workers to learn how international money transfers were completed. Then they stole the secret bank passwords used for payment orders. The attackers waited for a weekend when the offices were closed to send thirty-five fake transfer requests. Because they used real bank approval codes, the payment messages looked authentic to the recipient banks.",
+  "resolution": "A typo in one transfer order spelling 'Foundation' as 'Fandation' raised suspicion at Deutsche Bank and stopped that payment. The Federal Reserve Bank of New York blocked the remaining thirty transactions worth US$850 million. A former manager at the Philippine bank was later convicted on eight counts of money laundering.",
+  "status": "Unknown",
+  "status_label": "Historical",
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://en.wikipedia.org/wiki/Bangladesh_Bank_robbery",
+  "source": "Wikipedia",
+  "when": "February 2016",
+  "sections": [
+   [
+    "🎬 The background",
+    [
+     "Bangladesh Bank is the central bank of Bangladesh. It keeps foreign currency in an account at the Federal Reserve Bank of New York. To send transfer orders, it uses a global financial network called SWIFT. Before this attack, another Bangladeshi bank named Sonali Bank had US$250,000 stolen in 2013 using similar fake money transfer orders."
+    ]
+   ],
+   [
+    "⏱ What happened",
+    [
+     "Sometime in January 2016, attackers broke into the network of Bangladesh Bank and installed harmful software.",
+     "Between 4–5 February 2016, the attackers issued 35 fake money transfer orders through the SWIFT banking network.",
+     "On 5 February 2016, US$81 million entered the banking system of the Philippines after five requests went through.",
+     "On 8 February 2016, Bangladesh Bank asked the Philippine bank RCBC to freeze the stolen money, but much of it was already withdrawn.",
+     "On 10 January 2019, a former manager at RCBC named Maia Santos Deguito was convicted of money laundering charges."
+    ]
+   ],
+   [
+    "🛠 How it worked",
+    [
+     "Attackers secretly installed harmful software inside the bank computers in January 2016. They observed the bank workers to learn how international money transfers were completed. Then they stole the secret bank passwords used for payment orders. The attackers waited for a weekend when the offices were closed to send thirty-five fake transfer requests. Because they used real bank approval codes, the payment messages looked authentic to the recipient banks."
+    ]
+   ],
+   [
+    "💥 The damage",
+    [
+     "Five fake requests succeeded in moving US$101 million out of the main account. Sri Lanka received US$20 million, which was later fully recovered, while US$81 million went to the Philippines and was laundered through casinos. As of 2025, only US$15 million of the funds sent to the Philippines has been recovered."
+    ]
+   ],
+   [
+    "🔍 How it ended",
+    [
+     "A typo in one transfer order spelling 'Foundation' as 'Fandation' raised suspicion at Deutsche Bank and stopped that payment. The Federal Reserve Bank of New York blocked the remaining thirty transactions worth US$850 million. A former manager at the Philippine bank was later convicted on eight counts of money laundering."
+    ]
+   ],
+   [
+    "👤 Who was behind it",
+    [
+     "US prosecutors suspected the theft was committed by criminals backed by the government of North Korea. The United States charged a North Korean programmer named Park Jin Hyok for the attack."
+    ]
+   ],
+   [
+    "📌 Why it made history",
+    [
+     "This heist showed how cyber criminals could use real bank authorization codes to make stolen money transfers look completely real. In response, the financial messaging network SWIFT created a customer security program to help banks strengthen their computer safety."
+    ]
+   ],
+   [
+    "✅ What we can learn",
+    [
+     "Always double check the spelling of words and details when making important financial transfers.",
+     "Never share secret bank passwords or login credentials with anyone.",
+     "Keep computer operating systems and security software updated to block unauthorized access."
+    ]
+   ]
+  ]
  }
 ]
