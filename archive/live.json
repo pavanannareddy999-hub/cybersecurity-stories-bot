@@ -334,5 +334,19 @@
   "emoji": "🔓",
   "url": "https://the420.in/supre-cyberattack-credit-card-data-breach/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-25T12:31:17.611195+05:30",
+  "headline": "Police arrest key members of international credit card fraud ring",
+  "simple": "Indian police arrested key members of an international cyber fraud syndicate. The suspects allegedly bought stolen credit card details on the dark web to book travel packages and move funds. Police froze cryptocurrency wallets and seized bank accounts tied to the network.",
+  "how": "Suspects bought stolen foreign card data from dark web markets, shared it on WhatsApp, and used forged SIMs to set up mule accounts for fraudulent transactions.",
+  "resolution": "Raigad Cyber Police arrested key members, detained a minor, and froze funds in Binance and Trust Wallet accounts.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Arrest",
+  "emoji": "🚔",
+  "url": "https://the420.in/raigad-dark-web-credit-card-fraud/",
+  "source": "The420.in"
  }
 ]

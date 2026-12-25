@@ -328,6 +328,24 @@
    "status": "Contained",
    "type": "news",
    "url": "https://the420.in/supre-cyberattack-credit-card-data-breach/"
+  },
+  {
+   "advice": [
+    "Never buy travel packages from unverified sellers on messaging apps",
+    "Monitor card statements regularly for unauthorized charges"
+   ],
+   "category": "Arrest",
+   "date": "2026-12-25T12:31:17.611195+05:30",
+   "emoji": "🚔",
+   "headline": "Police arrest key members of international credit card fraud ring",
+   "personal_data_exposed": false,
+   "resolution": "Raigad Cyber Police arrested key members, detained a minor, and froze funds in Binance and Trust Wallet accounts.",
+   "score": 14.62,
+   "simple": "Indian police arrested key members of an international cyber fraud syndicate. The suspects allegedly bought stolen credit card details on the dark web to book travel packages and move funds. Police froze cryptocurrency wallets and seized bank accounts tied to the network.",
+   "source": "The420.in",
+   "status": "Contained",
+   "type": "news",
+   "url": "https://the420.in/raigad-dark-web-credit-card-fraud/"
   }
  ],
  "incidents": {
@@ -408,6 +426,13 @@
    "posted_at": "2026-12-22T12:31:51.537195+05:30",
    "status": "Contained"
   },
+  "raigad-police|arrest": {
+   "has_resolution": true,
+   "headline": "Police arrest key members of international credit card fraud ring",
+   "message_id": 36,
+   "posted_at": "2026-12-25T12:31:17.611195+05:30",
+   "status": "Contained"
+  },
   "scylladb|breach": {
    "has_resolution": true,
    "headline": "ScyllaDB breach exposes data of 11 cloud database customers",
@@ -475,8 +500,8 @@
    },
    {
     "at": "2026-12-25T12:17:58.467067+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -547,6 +572,7 @@
   "t:fb4c91985abc6b68": "2026-12-24T08:29:08.844186+05:30",
   "t:fd3308c1fb7458a0": "2026-12-22T12:01:48.946489+05:30",
   "t:fea749c89486e474": "2026-12-22T22:04:10.438961+05:30",
+  "t:fee03b613b7673aa": "2026-12-25T12:32:22.618039+05:30",
   "u:0b26df75a678c5dc": "2026-12-23T09:34:48.470991+05:30",
   "u:0ed86ecf8ca835af": "2026-12-24T13:02:20.988205+05:30",
   "u:18188120ea97e272": "2026-12-23T12:35:05.872586+05:30",
@@ -560,6 +586,7 @@
   "u:4fe92e6368c5cf41": "2026-12-21T19:04:05.255483+05:30",
   "u:5327d68d4c93fefa": "2026-12-21T18:13:32.400572+05:30",
   "u:54b69be4604413b1": "2026-12-23T15:28:44.009715+05:30",
+  "u:593676d2d1edcb6d": "2026-12-25T12:32:22.618039+05:30",
   "u:68aedcf4a1cb4282": "2026-12-24T16:04:03.667677+05:30",
   "u:7c2b40ead5c15218": "2026-12-23T15:26:10.834378+05:30",
   "u:7fa03dfe2e5f7c45": "2026-12-23T12:35:05.872533+05:30",
