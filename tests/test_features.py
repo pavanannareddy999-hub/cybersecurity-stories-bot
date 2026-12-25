@@ -74,7 +74,8 @@ class ScheduleTests(unittest.TestCase):
         self.assertEqual(t.count("news"), 5)
         self.assertEqual(t.count("tip"), 1)
         self.assertEqual(t.count("alert"), 2)
-        self.assertIn("case", t)
+        self.assertEqual(t.count("history"), 1)
+        self.assertNotIn("case", t)      # replaced by the daily story
 
     def test_weekend(self):
         self.assertIn("scam", self.types(2026, 12, 26))  # Saturday

@@ -13,6 +13,7 @@ PROMO_HANDLES = ["@aidrop_daily", "@wartechdaily"]
 NEWS_POSTS_PER_DAY = int(os.getenv("NEWS_POSTS_PER_DAY", "5"))
 DAY_START_HOUR = 8.0      # IST, first news slot window starts
 DAY_END_HOUR = 22.5       # IST, last news slot window ends
+HISTORY_HOUR = 21.0       # IST, the daily "Hack history" story
 SLOT_GRACE_MIN = 120      # a slot older than this is marked missed (no burst posting)
 MAX_SLOT_TRIES = 3
 FEED_MAX_AGE_HOURS = 72

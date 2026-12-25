@@ -56,12 +56,13 @@ function render(){
   if(!shown.length){list.appendChild(el('p','sub',items.length?'No stories match.':'Stories will appear here soon.'));return}
   shown.forEach(i=>{
     const c=el('div','card'),m=el('div','meta');
-    m.appendChild(el('span','tag',i.category));if(i.type==='case')m.appendChild(el('span','tag','Case file'));if(i.type==='alert')m.appendChild(el('span','tag','Update now'));
+    m.appendChild(el('span','tag',i.category));if(i.type==='history')m.appendChild(el('span','tag','Hack history'+(i.when?' · '+i.when:'')));if(i.type==='case')m.appendChild(el('span','tag','Case file'));if(i.type==='alert')m.appendChild(el('span','tag','Update now'));
     m.appendChild(el('span','tag','Status: '+(i.status_label||(i.status==='Unknown'?'Developing':i.status))));
     m.appendChild(document.createTextNode(i.date.slice(0,10)+' · '+i.source));
     c.appendChild(m);c.appendChild(el('h2','',i.emoji+' '+i.headline));c.appendChild(el('p','',i.simple));
-    if(i.how){const p=el('p');p.appendChild(el('span','lbl','How it happened: '));p.appendChild(document.createTextNode(i.how));c.appendChild(p)}
-    const r=el('p');r.appendChild(el('span','lbl','How it was handled: '));r.appendChild(document.createTextNode(i.resolution||'Not disclosed yet.'));c.appendChild(r);
+    if(i.sections)i.sections.forEach(([t,x])=>{c.appendChild(el('p','lbl',t));if(x.length>1){const u=el('ul');x.forEach(y=>u.appendChild(el('li','',y)));c.appendChild(u)}else c.appendChild(el('p','',x[0]))});
+    else{if(i.how){const p=el('p');p.appendChild(el('span','lbl','How it happened: '));p.appendChild(document.createTextNode(i.how));c.appendChild(p)}
+    const r=el('p');r.appendChild(el('span','lbl','How it was handled: '));r.appendChild(document.createTextNode(i.resolution||'Not disclosed yet.'));c.appendChild(r)}
     const a=el('a','','Read the source');a.href=safe(i.url);a.target='_blank';a.rel='noopener noreferrer';c.appendChild(a);list.appendChild(c)});
 }
 q.addEventListener('input',render);render();
@@ -79,7 +80,7 @@ def build(mode: str | None = None) -> int:
         counts[i["category"]] = counts.get(i["category"], 0) + 1
     top = max(counts, key=counts.get) if counts else ""
     slim = [{k: i.get(k) for k in ("type", "date", "headline", "simple", "how", "resolution", "status",
-                                    "status_label", "category", "emoji", "url", "source")} for i in items]
+                                    "status_label", "category", "emoji", "url", "source", "when", "sections")} for i in items]
     data = json.dumps({"items": slim, "total": len(items), "last30": len(last30), "top_category": top},
                       ensure_ascii=False).replace("</", "<\\/")
     out = ROOT / "docs"

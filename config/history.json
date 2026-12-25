@@ -1,0 +1,606 @@
+[
+ {
+  "title": "Stuxnet",
+  "url": "https://en.wikipedia.org/wiki/Stuxnet"
+ },
+ {
+  "title": "ILOVEYOU",
+  "url": "https://en.wikipedia.org/wiki/ILOVEYOU"
+ },
+ {
+  "title": "Bangladesh Bank robbery",
+  "url": "https://en.wikipedia.org/wiki/Bangladesh_Bank_robbery"
+ },
+ {
+  "title": "WannaCry ransomware attack",
+  "url": "https://en.wikipedia.org/wiki/WannaCry_ransomware_attack"
+ },
+ {
+  "title": "Morris worm",
+  "url": "https://en.wikipedia.org/wiki/Morris_worm"
+ },
+ {
+  "title": "2014 Sony Pictures hack",
+  "url": "https://en.wikipedia.org/wiki/2014_Sony_Pictures_hack"
+ },
+ {
+  "title": "Kevin Mitnick",
+  "url": "https://en.wikipedia.org/wiki/Kevin_Mitnick"
+ },
+ {
+  "title": "Mirai (malware)",
+  "url": "https://en.wikipedia.org/wiki/Mirai_(malware)"
+ },
+ {
+  "title": "2017 Ukraine ransomware attacks",
+  "url": "https://en.wikipedia.org/wiki/2017_Ukraine_ransomware_attacks"
+ },
+ {
+  "title": "Max Headroom signal hijackings",
+  "url": "https://en.wikipedia.org/wiki/Max_Headroom_signal_hijackings"
+ },
+ {
+  "title": "2017 Equifax data breach",
+  "url": "https://en.wikipedia.org/wiki/2017_Equifax_data_breach"
+ },
+ {
+  "title": "The Cuckoo's Egg (book)",
+  "url": "https://en.wikipedia.org/wiki/The_Cuckoo's_Egg_(book)"
+ },
+ {
+  "title": "Yahoo data breaches",
+  "url": "https://en.wikipedia.org/wiki/Yahoo_data_breaches"
+ },
+ {
+  "title": "Melissa (computer virus)",
+  "url": "https://en.wikipedia.org/wiki/Melissa_(computer_virus)"
+ },
+ {
+  "title": "2020 United States federal government data breach",
+  "url": "https://en.wikipedia.org/wiki/2020_United_States_federal_government_data_breach"
+ },
+ {
+  "title": "Creeper and Reaper",
+  "url": "https://en.wikipedia.org/wiki/Creeper_and_Reaper"
+ },
+ {
+  "title": "Pegasus (spyware)",
+  "url": "https://en.wikipedia.org/wiki/Pegasus_(spyware)"
+ },
+ {
+  "title": "Ashley Madison data breach",
+  "url": "https://en.wikipedia.org/wiki/Ashley_Madison_data_breach"
+ },
+ {
+  "title": "2015 Ukraine power grid hack",
+  "url": "https://en.wikipedia.org/wiki/2015_Ukraine_power_grid_hack"
+ },
+ {
+  "title": "Mt. Gox",
+  "url": "https://en.wikipedia.org/wiki/Mt._Gox"
+ },
+ {
+  "title": "Conficker",
+  "url": "https://en.wikipedia.org/wiki/Conficker"
+ },
+ {
+  "title": "Operation Aurora",
+  "url": "https://en.wikipedia.org/wiki/Operation_Aurora"
+ },
+ {
+  "title": "Michael Calce",
+  "url": "https://en.wikipedia.org/wiki/Michael_Calce"
+ },
+ {
+  "title": "Log4Shell",
+  "url": "https://en.wikipedia.org/wiki/Log4Shell"
+ },
+ {
+  "title": "Elk Cloner",
+  "url": "https://en.wikipedia.org/wiki/Elk_Cloner"
+ },
+ {
+  "title": "DigiNotar",
+  "url": "https://en.wikipedia.org/wiki/DigiNotar"
+ },
+ {
+  "title": "2011 PlayStation Network outage",
+  "url": "https://en.wikipedia.org/wiki/2011_PlayStation_Network_outage"
+ },
+ {
+  "title": "SQL Slammer",
+  "url": "https://en.wikipedia.org/wiki/SQL_Slammer"
+ },
+ {
+  "title": "XZ Utils backdoor",
+  "url": "https://en.wikipedia.org/wiki/XZ_Utils_backdoor"
+ },
+ {
+  "title": "Albert Gonzalez",
+  "url": "https://en.wikipedia.org/wiki/Albert_Gonzalez"
+ },
+ {
+  "title": "Brain (computer virus)",
+  "url": "https://en.wikipedia.org/wiki/Brain_(computer_virus)"
+ },
+ {
+  "title": "2020 Twitter account hijacking",
+  "url": "https://en.wikipedia.org/wiki/2020_Twitter_account_hijacking"
+ },
+ {
+  "title": "AIDS (Trojan horse)",
+  "url": "https://en.wikipedia.org/wiki/AIDS_(Trojan_horse)"
+ },
+ {
+  "title": "Triton (malware)",
+  "url": "https://en.wikipedia.org/wiki/Triton_(malware)"
+ },
+ {
+  "title": "Phreaking",
+  "url": "https://en.wikipedia.org/wiki/Phreaking"
+ },
+ {
+  "title": "Shamoon",
+  "url": "https://en.wikipedia.org/wiki/Shamoon"
+ },
+ {
+  "title": "2015 Office of Personnel Management data breach",
+  "url": "https://en.wikipedia.org/wiki/2015_Office_of_Personnel_Management_data_breach"
+ },
+ {
+  "title": "Code Red (computer worm)",
+  "url": "https://en.wikipedia.org/wiki/Code_Red_(computer_worm)"
+ },
+ {
+  "title": "The DAO",
+  "url": "https://en.wikipedia.org/wiki/The_DAO"
+ },
+ {
+  "title": "Facebook–Cambridge Analytica data scandal",
+  "url": "https://en.wikipedia.org/wiki/Facebook%E2%80%93Cambridge_Analytica_data_scandal"
+ },
+ {
+  "title": "Zeus (malware)",
+  "url": "https://en.wikipedia.org/wiki/Zeus_(malware)"
+ },
+ {
+  "title": "2007 cyberattacks on Estonia",
+  "url": "https://en.wikipedia.org/wiki/2007_cyberattacks_on_Estonia"
+ },
+ {
+  "title": "Gary McKinnon",
+  "url": "https://en.wikipedia.org/wiki/Gary_McKinnon"
+ },
+ {
+  "title": "EternalBlue",
+  "url": "https://en.wikipedia.org/wiki/EternalBlue"
+ },
+ {
+  "title": "Sony BMG copy protection rootkit scandal",
+  "url": "https://en.wikipedia.org/wiki/Sony_BMG_copy_protection_rootkit_scandal"
+ },
+ {
+  "title": "Flame (malware)",
+  "url": "https://en.wikipedia.org/wiki/Flame_(malware)"
+ },
+ {
+  "title": "2024 CrowdStrike-related IT outages",
+  "url": "https://en.wikipedia.org/wiki/2024_CrowdStrike-related_IT_outages"
+ },
+ {
+  "title": "The 414s",
+  "url": "https://en.wikipedia.org/wiki/The_414s"
+ },
+ {
+  "title": "Carbanak",
+  "url": "https://en.wikipedia.org/wiki/Carbanak"
+ },
+ {
+  "title": "Meltdown (security vulnerability)",
+  "url": "https://en.wikipedia.org/wiki/Meltdown_(security_vulnerability)"
+ },
+ {
+  "title": "Vastaamo data breach",
+  "url": "https://en.wikipedia.org/wiki/Vastaamo_data_breach"
+ },
+ {
+  "title": "LulzSec",
+  "url": "https://en.wikipedia.org/wiki/LulzSec"
+ },
+ {
+  "title": "CIH (computer virus)",
+  "url": "https://en.wikipedia.org/wiki/CIH_(computer_virus)"
+ },
+ {
+  "title": "2008 malware infection of the United States Department of Defense",
+  "url": "https://en.wikipedia.org/wiki/2008_malware_infection_of_the_United_States_Department_of_Defense"
+ },
+ {
+  "title": "Poly Network exploit",
+  "url": "https://en.wikipedia.org/wiki/Poly_Network_exploit"
+ },
+ {
+  "title": "The Shadow Brokers",
+  "url": "https://en.wikipedia.org/wiki/The_Shadow_Brokers"
+ },
+ {
+  "title": "Captain Midnight broadcast signal intrusion",
+  "url": "https://en.wikipedia.org/wiki/Captain_Midnight_broadcast_signal_intrusion"
+ },
+ {
+  "title": "Health Service Executive ransomware attack",
+  "url": "https://en.wikipedia.org/wiki/Health_Service_Executive_ransomware_attack"
+ },
+ {
+  "title": "Silk Road (marketplace)",
+  "url": "https://en.wikipedia.org/wiki/Silk_Road_(marketplace)"
+ },
+ {
+  "title": "Shellshock (software bug)",
+  "url": "https://en.wikipedia.org/wiki/Shellshock_(software_bug)"
+ },
+ {
+  "title": "Mydoom",
+  "url": "https://en.wikipedia.org/wiki/Mydoom"
+ },
+ {
+  "title": "2016 Bitfinex hack",
+  "url": "https://en.wikipedia.org/wiki/2016_Bitfinex_hack"
+ },
+ {
+  "title": "GhostNet",
+  "url": "https://en.wikipedia.org/wiki/GhostNet"
+ },
+ {
+  "title": "2018 SingHealth data breach",
+  "url": "https://en.wikipedia.org/wiki/2018_SingHealth_data_breach"
+ },
+ {
+  "title": "Michelangelo (computer virus)",
+  "url": "https://en.wikipedia.org/wiki/Michelangelo_(computer_virus)"
+ },
+ {
+  "title": "Kevin Poulsen",
+  "url": "https://en.wikipedia.org/wiki/Kevin_Poulsen"
+ },
+ {
+  "title": "HBGary",
+  "url": "https://en.wikipedia.org/wiki/HBGary"
+ },
+ {
+  "title": "2012 LinkedIn hack",
+  "url": "https://en.wikipedia.org/wiki/2012_LinkedIn_hack"
+ },
+ {
+  "title": "Industroyer",
+  "url": "https://en.wikipedia.org/wiki/Industroyer"
+ },
+ {
+  "title": "John Draper",
+  "url": "https://en.wikipedia.org/wiki/John_Draper"
+ },
+ {
+  "title": "CryptoLocker",
+  "url": "https://en.wikipedia.org/wiki/CryptoLocker"
+ },
+ {
+  "title": "Panama Papers",
+  "url": "https://en.wikipedia.org/wiki/Panama_Papers"
+ },
+ {
+  "title": "Moonlight Maze",
+  "url": "https://en.wikipedia.org/wiki/Moonlight_Maze"
+ },
+ {
+  "title": "2022 Costa Rican ransomware attack",
+  "url": "https://en.wikipedia.org/wiki/2022_Costa_Rican_ransomware_attack"
+ },
+ {
+  "title": "Sasser (computer worm)",
+  "url": "https://en.wikipedia.org/wiki/Sasser_(computer_worm)"
+ },
+ {
+  "title": "Coincheck",
+  "url": "https://en.wikipedia.org/wiki/Coincheck"
+ },
+ {
+  "title": "Markus Hess",
+  "url": "https://en.wikipedia.org/wiki/Markus_Hess"
+ },
+ {
+  "title": "DDoS attacks on Dyn",
+  "url": "https://en.wikipedia.org/wiki/DDoS_attacks_on_Dyn"
+ },
+ {
+  "title": "Stagefright (bug)",
+  "url": "https://en.wikipedia.org/wiki/Stagefright_(bug)"
+ },
+ {
+  "title": "Emotet",
+  "url": "https://en.wikipedia.org/wiki/Emotet"
+ },
+ {
+  "title": "2023 MOVEit data breach",
+  "url": "https://en.wikipedia.org/wiki/2023_MOVEit_data_breach"
+ },
+ {
+  "title": "Masters of Deception",
+  "url": "https://en.wikipedia.org/wiki/Masters_of_Deception"
+ },
+ {
+  "title": "Vault 7",
+  "url": "https://en.wikipedia.org/wiki/Vault_7"
+ },
+ {
+  "title": "British Airways data breach",
+  "url": "https://en.wikipedia.org/wiki/British_Airways_data_breach"
+ },
+ {
+  "title": "Blaster (computer worm)",
+  "url": "https://en.wikipedia.org/wiki/Blaster_(computer_worm)"
+ },
+ {
+  "title": "Lazarus Group",
+  "url": "https://en.wikipedia.org/wiki/Lazarus_Group"
+ },
+ {
+  "title": "2021 Microsoft Exchange Server data breach",
+  "url": "https://en.wikipedia.org/wiki/2021_Microsoft_Exchange_Server_data_breach"
+ },
+ {
+  "title": "Spectre (security vulnerability)",
+  "url": "https://en.wikipedia.org/wiki/Spectre_(security_vulnerability)"
+ },
+ {
+  "title": "Operation Payback",
+  "url": "https://en.wikipedia.org/wiki/Operation_Payback"
+ },
+ {
+  "title": "Kaseya VSA ransomware attack",
+  "url": "https://en.wikipedia.org/wiki/Kaseya_VSA_ransomware_attack"
+ },
+ {
+  "title": "Nimda",
+  "url": "https://en.wikipedia.org/wiki/Nimda"
+ },
+ {
+  "title": "Max Butler",
+  "url": "https://en.wikipedia.org/wiki/Max_Butler"
+ },
+ {
+  "title": "HackingTeam",
+  "url": "https://en.wikipedia.org/wiki/HackingTeam"
+ },
+ {
+  "title": "2014 JPMorgan Chase data breach",
+  "url": "https://en.wikipedia.org/wiki/2014_JPMorgan_Chase_data_breach"
+ },
+ {
+  "title": "Duqu",
+  "url": "https://en.wikipedia.org/wiki/Duqu"
+ },
+ {
+  "title": "Anna Kournikova (computer virus)",
+  "url": "https://en.wikipedia.org/wiki/Anna_Kournikova_(computer_virus)"
+ },
+ {
+  "title": "Lapsus$",
+  "url": "https://en.wikipedia.org/wiki/Lapsus%24"
+ },
+ {
+  "title": "Row hammer",
+  "url": "https://en.wikipedia.org/wiki/Row_hammer"
+ },
+ {
+  "title": "Marcus Hutchins",
+  "url": "https://en.wikipedia.org/wiki/Marcus_Hutchins"
+ },
+ {
+  "title": "2022 Optus data breach",
+  "url": "https://en.wikipedia.org/wiki/2022_Optus_data_breach"
+ },
+ {
+  "title": "Operation Sundevil",
+  "url": "https://en.wikipedia.org/wiki/Operation_Sundevil"
+ },
+ {
+  "title": "Superfish",
+  "url": "https://en.wikipedia.org/wiki/Superfish"
+ },
+ {
+  "title": "Titan Rain",
+  "url": "https://en.wikipedia.org/wiki/Titan_Rain"
+ },
+ {
+  "title": "KRACK",
+  "url": "https://en.wikipedia.org/wiki/KRACK"
+ },
+ {
+  "title": "DNSChanger",
+  "url": "https://en.wikipedia.org/wiki/DNSChanger"
+ },
+ {
+  "title": "Gameover ZeuS",
+  "url": "https://en.wikipedia.org/wiki/Gameover_ZeuS"
+ },
+ {
+  "title": "2015 TalkTalk data breach",
+  "url": "https://en.wikipedia.org/wiki/2015_TalkTalk_data_breach"
+ },
+ {
+  "title": "VPNFilter",
+  "url": "https://en.wikipedia.org/wiki/VPNFilter"
+ },
+ {
+  "title": "Jeremy Hammond",
+  "url": "https://en.wikipedia.org/wiki/Jeremy_Hammond"
+ },
+ {
+  "title": "Anthem medical data breach",
+  "url": "https://en.wikipedia.org/wiki/Anthem_medical_data_breach"
+ },
+ {
+  "title": "Storm Worm",
+  "url": "https://en.wikipedia.org/wiki/Storm_Worm"
+ },
+ {
+  "title": "Dirty COW",
+  "url": "https://en.wikipedia.org/wiki/Dirty_COW"
+ },
+ {
+  "title": "Regin (malware)",
+  "url": "https://en.wikipedia.org/wiki/Regin_(malware)"
+ },
+ {
+  "title": "REvil",
+  "url": "https://en.wikipedia.org/wiki/REvil"
+ },
+ {
+  "title": "XcodeGhost",
+  "url": "https://en.wikipedia.org/wiki/XcodeGhost"
+ },
+ {
+  "title": "Sven Jaschan",
+  "url": "https://en.wikipedia.org/wiki/Sven_Jaschan"
+ },
+ {
+  "title": "2024 National Public Data breach",
+  "url": "https://en.wikipedia.org/wiki/2024_National_Public_Data_breach"
+ },
+ {
+  "title": "Koobface",
+  "url": "https://en.wikipedia.org/wiki/Koobface"
+ },
+ {
+  "title": "Operation Olympic Games",
+  "url": "https://en.wikipedia.org/wiki/Operation_Olympic_Games"
+ },
+ {
+  "title": "BlueKeep",
+  "url": "https://en.wikipedia.org/wiki/BlueKeep"
+ },
+ {
+  "title": "Jerusalem (computer virus)",
+  "url": "https://en.wikipedia.org/wiki/Jerusalem_(computer_virus)"
+ },
+ {
+  "title": "BlackEnergy",
+  "url": "https://en.wikipedia.org/wiki/BlackEnergy"
+ },
+ {
+  "title": "3ve",
+  "url": "https://en.wikipedia.org/wiki/3ve"
+ },
+ {
+  "title": "Red October (malware)",
+  "url": "https://en.wikipedia.org/wiki/Red_October_(malware)"
+ },
+ {
+  "title": "LockBit",
+  "url": "https://en.wikipedia.org/wiki/LockBit"
+ },
+ {
+  "title": "Sobig",
+  "url": "https://en.wikipedia.org/wiki/Sobig"
+ },
+ {
+  "title": "POODLE",
+  "url": "https://en.wikipedia.org/wiki/POODLE"
+ },
+ {
+  "title": "Pegasus Project (investigation)",
+  "url": "https://en.wikipedia.org/wiki/Pegasus_Project_(investigation)"
+ },
+ {
+  "title": "DarkHotel",
+  "url": "https://en.wikipedia.org/wiki/DarkHotel"
+ },
+ {
+  "title": "Welchia",
+  "url": "https://en.wikipedia.org/wiki/Welchia"
+ },
+ {
+  "title": "Rustock botnet",
+  "url": "https://en.wikipedia.org/wiki/Rustock_botnet"
+ },
+ {
+  "title": "Careto (malware)",
+  "url": "https://en.wikipedia.org/wiki/Careto_(malware)"
+ },
+ {
+  "title": "Sub7",
+  "url": "https://en.wikipedia.org/wiki/Sub7"
+ },
+ {
+  "title": "Scattered Spider",
+  "url": "https://en.wikipedia.org/wiki/Scattered_Spider"
+ },
+ {
+  "title": "Carna botnet",
+  "url": "https://en.wikipedia.org/wiki/Carna_botnet"
+ },
+ {
+  "title": "Klez",
+  "url": "https://en.wikipedia.org/wiki/Klez"
+ },
+ {
+  "title": "Operation Shady RAT",
+  "url": "https://en.wikipedia.org/wiki/Operation_Shady_RAT"
+ },
+ {
+  "title": "BadUSB",
+  "url": "https://en.wikipedia.org/wiki/BadUSB"
+ },
+ {
+  "title": "Back Orifice",
+  "url": "https://en.wikipedia.org/wiki/Back_Orifice"
+ },
+ {
+  "title": "Sandworm (hacker group)",
+  "url": "https://en.wikipedia.org/wiki/Sandworm_(hacker_group)"
+ },
+ {
+  "title": "Coreflood",
+  "url": "https://en.wikipedia.org/wiki/Coreflood"
+ },
+ {
+  "title": "FinFisher",
+  "url": "https://en.wikipedia.org/wiki/FinFisher"
+ },
+ {
+  "title": "Witty (computer worm)",
+  "url": "https://en.wikipedia.org/wiki/Witty_(computer_worm)"
+ },
+ {
+  "title": "Methbot",
+  "url": "https://en.wikipedia.org/wiki/Methbot"
+ },
+ {
+  "title": "2016 Democratic National Committee email leak",
+  "url": "https://en.wikipedia.org/wiki/2016_Democratic_National_Committee_email_leak"
+ },
+ {
+  "title": "Bredolab botnet",
+  "url": "https://en.wikipedia.org/wiki/Bredolab_botnet"
+ },
+ {
+  "title": "Agent.BTZ",
+  "url": "https://en.wikipedia.org/wiki/Agent.BTZ"
+ },
+ {
+  "title": "Locky",
+  "url": "https://en.wikipedia.org/wiki/Locky"
+ },
+ {
+  "title": "Tailored Access Operations",
+  "url": "https://en.wikipedia.org/wiki/Tailored_Access_Operations"
+ },
+ {
+  "title": "Heartbleed",
+  "url": "https://en.wikipedia.org/wiki/Heartbleed"
+ },
+ {
+  "title": "Colonial Pipeline ransomware attack",
+  "url": "https://en.wikipedia.org/wiki/Colonial_Pipeline_ransomware_attack"
+ }
+]

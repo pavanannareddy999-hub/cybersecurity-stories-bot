@@ -3,11 +3,15 @@ The workflow fires every ~30 min; each run posts at most ONE due slot."""
 import random
 from datetime import datetime, time, timedelta
 
-from .config import IST, NEWS_POSTS_PER_DAY, DAY_START_HOUR, DAY_END_HOUR, SLOT_GRACE_MIN
+from .config import IST, NEWS_POSTS_PER_DAY, DAY_START_HOUR, DAY_END_HOUR, SLOT_GRACE_MIN, HISTORY_HOUR
 
 
 def _slot(at: datetime, kind: str) -> dict:
     return {"at": at.isoformat(), "type": kind, "status": "pending", "tries": 0}
+
+
+def _history_slot(midnight: datetime) -> dict:
+    return _slot(midnight + timedelta(hours=HISTORY_HOUR), "history")
 
 
 def build_plan(now: datetime, rng: random.Random | None = None) -> dict:
@@ -29,9 +33,9 @@ def build_plan(now: datetime, rng: random.Random | None = None) -> dict:
     for lo, hi in ((11.0, 13.5), (16.0, 19.0)):                                     # "update now" alert windows
         slots.append(_slot(midnight + timedelta(minutes=rng.uniform(lo * 60, hi * 60)), "alert"))
 
+    slots.append(_history_slot(midnight))                                           # the story of the day
+
     wd = day.weekday()  # Mon=0
-    if wd == 1:
-        slots.append(_slot(midnight + timedelta(hours=15), "case"))
     if wd == 5:
         slots.append(_slot(midnight + timedelta(hours=11), "scam"))
     if wd == 2:
@@ -53,6 +57,9 @@ def ensure_plan(state, now: datetime, rng: random.Random | None = None) -> dict:
     today = now.astimezone(IST).date().isoformat()
     if state.plan.get("date") != today:
         state.plan = build_plan(now, rng)
+    elif not any(s["type"] == "history" for s in state.plan["slots"]):  # plan made before this feature existed
+        midnight = datetime.combine(now.astimezone(IST).date(), time(0, 0), tzinfo=IST)
+        state.plan["slots"] = sorted(state.plan["slots"] + [_history_slot(midnight)], key=lambda s: s["at"])
     return state.plan
 
 

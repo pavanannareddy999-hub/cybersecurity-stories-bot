@@ -7,7 +7,7 @@ import random
 import sys
 from datetime import datetime, timezone
 
-from . import alerts, archive, article, extras, feeds, format as fmt, imagecard, schedule, scoring, whatsapp
+from . import alerts, archive, article, extras, feeds, format as fmt, history, imagecard, schedule, scoring, whatsapp
 from . import story as story_mod
 from .config import CANDIDATES_PER_RUN, IST, MAX_SLOT_TRIES, ROOT, env
 from .state import State
@@ -117,6 +117,8 @@ def dispatch(kind: str, state, tg, chat, admin_chat, now) -> bool:
         return extras.post_tip(state, tg, chat)
     if kind == "scam":
         return extras.post_scam(state, tg, chat)
+    if kind == "history":
+        return history.post(state, tg, chat, now)
     if kind == "case":
         return extras.post_case(state, tg, chat, now)
     if kind == "stats":
@@ -175,8 +177,8 @@ def run(mode: str | None = None, force: str | None = None, now: datetime | None 
         slot["status"] = "done"
     elif slot["tries"] >= MAX_SLOT_TRIES:
         slot["status"] = "missed"
-        if slot["type"] == "news":
-            alert(tg, admin_chat, "No postable story found after several tries for one slot.")
+        if slot["type"] in ("news", "history"):
+            alert(tg, admin_chat, f"No postable {slot['type']} story found after several tries for one slot.")
     state.save()
     log(f"result: {'posted' if done else 'nothing posted'} ({slot['type']})")
     return {"posted": slot["type"] if done else None, "mode": mode}

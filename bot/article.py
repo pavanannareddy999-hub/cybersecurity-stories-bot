@@ -11,7 +11,7 @@ MIN_CHARS = 400
 MAX_CHARS = 7000
 
 
-def fetch_text(url: str) -> str:
+def fetch_text(url: str, limit: int = MAX_CHARS) -> str:
     if urlsplit(url).scheme not in ("http", "https"):
         return ""
     try:
@@ -25,7 +25,7 @@ def fetch_text(url: str) -> str:
         root = soup.find("article") or soup.find("main") or soup.body or soup
         paras = [p.get_text(" ", strip=True) for p in root.find_all("p")]
         text = " ".join(p for p in paras if len(p) > 40)
-        return re.sub(r"\s+", " ", text)[:MAX_CHARS]
+        return re.sub(r"\s+", " ", text)[:limit]
     except Exception:  # noqa: BLE001
         return ""
 
