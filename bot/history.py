@@ -6,10 +6,10 @@ import json
 import re
 from datetime import datetime
 
-from . import archive, article, gemini, imagecard
+from . import archive, article, gemini, imagecard, whatsapp
 from . import format as fmt
 from . import story as story_mod
-from .config import ROOT
+from .config import HANDLE, ROOT
 from .format import esc
 
 SOURCE_CHARS = 30000     # long enough for the whole story, including the investigation and the aftermath
@@ -198,7 +198,25 @@ def choose(state, cases: list[dict]) -> dict:
     return fresh[0]
 
 
-def post(state, tg, chat, now: datetime) -> bool:
+def whatsapp_text(s: dict, url: str) -> str:
+    """The whole story in WhatsApp formatting, short enough for one Telegram message (that is how it reaches the admin)."""
+    p = whatsapp.plain
+    text = ""
+    for drop in ((), ("background",), ("background", "who_did_it"), ("background", "who_did_it", "why_it_matters")):
+        parts = [f"🕰 *HACK HISTORY*\n{s['emoji']} *{p(s['headline'])}*" + (f"\n_{p(s['when'])}_" if s["when"] else ""), p(s["hook"])]
+        for key, label in SECTIONS:
+            if s[key] and key not in drop:
+                parts.append(f"*{label}*\n" + ("\n".join(f"▪️ {p(x)}" for x in s[key]) if isinstance(s[key], list) else p(s[key])))
+        parts.append("*✅ What we can learn*\n" + "\n".join(f"• {p(x)}" for x in s["lessons"]))
+        parts.append(f"🔗 Source: Wikipedia (CC BY-SA 4.0)\n{url}\n_Educational awareness only._\n\n"
+                     f"📢 More on Telegram: https://t.me/{HANDLE.lstrip('@')}")
+        text = "\n\n".join(parts)
+        if len(text) <= POST_LIMIT:
+            break
+    return text
+
+
+def post(state, tg, chat, now: datetime, admin_chat=None) -> bool:
     cases = json.loads((ROOT / "config" / "history.json").read_text(encoding="utf-8"))
     for _ in range(CASES_PER_RUN):
         case = choose(state, cases)
@@ -211,7 +229,8 @@ def post(state, tg, chat, now: datetime) -> bool:
         if s is None:
             state.used["history_failed"].append(case["url"])
             continue
-        mid = tg.send_photo(chat, imagecard.render(s, badge="HACK HISTORY"), caption(s))
+        png = imagecard.render(s, badge="HACK HISTORY")
+        mid = tg.send_photo(chat, png, caption(s))
         state.used["history"].append(case["url"])  # the photo is out: this story must not start again tomorrow
         tg.send_message(chat, body(s, case["url"]), reply_to=mid)
         entry = archive.entry_from_story({**s, "simple": s["hook"], "how_it_happened": s["how_it_worked"],
@@ -221,5 +240,11 @@ def post(state, tg, chat, now: datetime) -> bool:
         entry["sections"].append(["✅ What we can learn", s["lessons"]])
         archive.add(state.mode, entry)
         print(f"  POSTED history: {s['headline']}")
+        if admin_chat and state.mode == "live" and whatsapp.per_day():  # on top of the daily news copies
+            try:
+                whatsapp.send(tg, admin_chat, whatsapp_text(s, case["url"]), png)
+                print("  WhatsApp-ready copy of the story sent to you")
+            except Exception as ex:  # noqa: BLE001 - a bonus; the story is already out
+                print(f"  WhatsApp copy skipped: {type(ex).__name__}")
         return True
     return False

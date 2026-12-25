@@ -118,7 +118,7 @@ def dispatch(kind: str, state, tg, chat, admin_chat, now) -> bool:
     if kind == "scam":
         return extras.post_scam(state, tg, chat)
     if kind == "history":
-        return history.post(state, tg, chat, now)
+        return history.post(state, tg, chat, now, admin_chat)
     if kind == "case":
         return extras.post_case(state, tg, chat, now)
     if kind == "stats":

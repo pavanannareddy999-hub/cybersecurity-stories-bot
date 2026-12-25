@@ -7,6 +7,7 @@ from datetime import datetime
 
 from bot import archive, article, format as fmt, gemini, history, schedule, site, state as state_mod
 from bot.config import IST, ROOT
+from bot.telegram import DryRunTelegram
 from test_features import Base
 
 TEXT = ("The Example worm was released on 2 November 1988 by a student. It spread to about 6000 computers in 24 hours. "
@@ -114,7 +115,37 @@ class HistoryTests(Base):
         schedule.ensure_plan(st, now)
         schedule.ensure_plan(st, now)
         self.assertEqual(len(st.plan["slots"]), before + 1)
-        self.assertEqual([s["at"][11:16] for s in st.plan["slots"] if s["type"] == "history"], ["21:00"])
+        self.assertEqual([s["at"][11:16] for s in st.plan["slots"] if s["type"] == "history"], ["19:00"])
+
+
+    def test_new_time_moves_todays_story_but_not_a_posted_one(self):
+        now = datetime(2026, 12, 26, 9, 0, tzinfo=IST)
+        for status, expected in (("pending", "19:00"), ("done", "21:00")):
+            st = state_mod.State("staging")
+            st.plan = schedule.build_plan(now, random.Random(1))
+            slot = next(s for s in st.plan["slots"] if s["type"] == "history")
+            slot.update(at="2026-12-26T21:00:00+05:30", status=status)
+            schedule.ensure_plan(st, now)
+            self.assertEqual(slot["at"][11:16], expected)
+
+    def test_story_goes_first_at_its_time(self):
+        now = datetime(2026, 12, 27, 19, 1, tzinfo=IST)  # Sunday: the weekly video is also due at 19:00
+        plan = schedule.build_plan(now, random.Random(1))
+        first = schedule.pick_due(plan, now)
+        self.assertEqual(first["type"], "history")
+        first["status"] = "done"
+        self.assertNotEqual(schedule.pick_due(plan, now)["type"], "history")
+
+    def test_whatsapp_copy_only_when_live(self):
+        gemini.generate_json = gen()
+        for mode, copies in (("live", True), ("staging", False)):
+            tg = DryRunTelegram(self.tmp / "out")
+            self.assertTrue(history.post(state_mod.State(mode), tg, "chan", datetime.now(IST), "admin"))
+            self.assertEqual(any("*HACK HISTORY*" in m.get("caption", "") + m.get("text", "") for m in tg.sent), copies)
+        long = "This sentence is here to fill the space completely. " * 30
+        s = history.sanitize({**RAW, **{k: long for k in ("hook", "background", "how_it_worked", "damage", "how_it_ended", "who_did_it", "why_it_matters")},
+                              "timeline": [long] * 9, "lessons": [long] * 5})
+        self.assertLessEqual(len(history.whatsapp_text(s, "https://en.wikipedia.org/wiki/X")), 4000)
 
 
 if __name__ == "__main__":

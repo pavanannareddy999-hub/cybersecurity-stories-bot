@@ -57,15 +57,22 @@ def ensure_plan(state, now: datetime, rng: random.Random | None = None) -> dict:
     today = now.astimezone(IST).date().isoformat()
     if state.plan.get("date") != today:
         state.plan = build_plan(now, rng)
-    elif not any(s["type"] == "history" for s in state.plan["slots"]):  # plan made before this feature existed
-        midnight = datetime.combine(now.astimezone(IST).date(), time(0, 0), tzinfo=IST)
-        state.plan["slots"] = sorted(state.plan["slots"] + [_history_slot(midnight)], key=lambda s: s["at"])
+    else:  # today's plan was made before a change to the story of the day: add it, or move it to the new time
+        slots = state.plan["slots"]
+        want = _history_slot(datetime.combine(now.astimezone(IST).date(), time(0, 0), tzinfo=IST))
+        story = next((s for s in slots if s["type"] == "history"), None)
+        if story is None:
+            slots.append(want)
+        elif story["status"] == "pending":
+            story["at"] = want["at"]
+        slots.sort(key=lambda s: s["at"])
     return state.plan
 
 
 def pick_due(plan: dict, now: datetime) -> dict | None:
-    """Return the earliest pending slot that is due and still inside the grace window.
+    """Return the earliest pending slot that is due and still inside the grace window; the story of the day goes first.
     Older pending slots are marked missed so a late first run can't burst-post."""
+    due = []
     for slot in plan["slots"]:
         if slot["status"] != "pending":
             continue
@@ -75,5 +82,5 @@ def pick_due(plan: dict, now: datetime) -> dict | None:
         if now - at > timedelta(minutes=SLOT_GRACE_MIN):
             slot["status"] = "missed"
             continue
-        return slot
-    return None
+        due.append(slot)
+    return next((s for s in due if s["type"] == "history"), due[0] if due else None)

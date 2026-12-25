@@ -25,7 +25,7 @@ Educational awareness only.
 | Daily, 5 random slots 08:00-22:30 | 📰 News story (grounded and fact-checked) |
 | Daily, 1 random slot 14:00-16:30 | 🛡️ **Security Upgrade**: a new protection, software or hardware change, standard or policy, shown as THE THREAT → THE FIX with availability (Available now / Rolling out / Planned / Announced). Sources are vendor and standards blogs in `config/feeds_upgrades.json` (Google, Chromium, Android, Microsoft, Mozilla, FIDO Alliance, Let's Encrypt, Signal, NIST...) |
 | Daily, 2 random slots (11:00-13:30, 16:00-19:00) | 🚨 **Update now** alert from CISA's Known Exploited list, only for everyday products (Chrome, Android, iPhone, Windows, WhatsApp, Firefox, routers...). Posts nothing if there is nothing new |
-| Daily 21:00 | 🕰 **Hack history**: one famous past hack, worm, exploit or warning told in detail (from `config/history.json`, in order, fact-checked against its Wikipedia article) |
+| Daily 19:00 | 🕰 **Hack history**: one famous past hack, worm, exploit or warning told in detail (from `config/history.json`, in order, fact-checked against its Wikipedia article) |
 | Wed 12:30 | 📖 Term explainer |
 | Thu 12:30 | 🎯 How attackers reach you (20 attack routes in `config/vectors.json`, with protections that exist today) |
 | Fri 18:30 | 🧠 Quiz built from that week's stories |
