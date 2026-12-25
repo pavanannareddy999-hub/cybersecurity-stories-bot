@@ -362,5 +362,19 @@
   "emoji": "🔓",
   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
   "source": "BleepingComputer"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-25T17:31:18.426920+05:30",
+  "headline": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+  "simple": "A hacker exploited a zero-day security flaw in ScyllaDB's cloud platform to steal credentials and access customer database clusters. The attacker accessed private source code and read data from select customer databases. ScyllaDB contained the breach and fixed the security vulnerability.",
+  "how": "An attacker exploited an SSRF flaw in a build-monitoring service to steal a Jenkins admin token, extract credentials, access production systems, and modify firewall rules to access customer data.",
+  "resolution": "ScyllaDB blocked the attacker's IPs, revoked stolen credentials, rotated secrets and database passwords, and redeployed a fixed version of the build-monitor host that is not exposed to the internet.",
+  "status": "Patched",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+  "source": "SecurityWeek"
  }
 ]
