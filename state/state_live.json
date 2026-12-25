@@ -437,8 +437,8 @@
   "slots": [
    {
     "at": "2026-12-25T07:30:00+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "tip"
    },
    {
@@ -566,7 +566,8 @@
   "tips": [
    "Turn on two-factor authentication (2FA) for your email first. If someone controls your email, they can reset every other password.",
    "Use a different password for every account. A password manager remembers them so you don't have to.",
-   "A long passphrase of 4 random words is stronger and easier to remember than a short complex password."
+   "A long passphrase of 4 random words is stronger and easier to remember than a short complex password.",
+   "Never share an OTP with anyone, even if they say they are from your bank. Banks never ask for it."
   ]
  },
  "whatsapp": {
