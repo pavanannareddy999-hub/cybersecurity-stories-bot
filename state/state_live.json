@@ -598,16 +598,16 @@
     "type": "alert"
    },
    {
+    "at": "2026-12-26T19:00:00+05:30",
+    "status": "pending",
+    "tries": 0,
+    "type": "history"
+   },
+   {
     "at": "2026-12-26T19:09:34.487846+05:30",
     "status": "pending",
     "tries": 0,
     "type": "news"
-   },
-   {
-    "at": "2026-12-26T21:00:00+05:30",
-    "status": "pending",
-    "tries": 0,
-    "type": "history"
    },
    {
     "at": "2026-12-26T21:55:38.720557+05:30",
