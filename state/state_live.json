@@ -346,6 +346,24 @@
    "status": "Contained",
    "type": "news",
    "url": "https://the420.in/raigad-dark-web-credit-card-fraud/"
+  },
+  {
+   "advice": [
+    "Be alert for potential phishing emails and messages",
+    "Monitor your accounts for signs of identity fraud"
+   ],
+   "category": "Breach",
+   "date": "2026-12-25T16:31:36.403585+05:30",
+   "emoji": "🔓",
+   "headline": "Singapore Healthcare Group NHG Breached, 1.1 Million Affected",
+   "personal_data_exposed": true,
+   "resolution": "NHG Health and Synapxe disabled the affected account, took customer experience surveys offline, and installed a security update.",
+   "score": 11.4,
+   "simple": "Singapore's NHG Health reported a data breach affecting about 1.1 million people. Attackers breached a feedback survey application tied to its customer relationship system. Patient medical records and financial data were not exposed in the incident.",
+   "source": "BleepingComputer",
+   "status": "Patched",
+   "type": "news",
+   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
   }
  ],
  "incidents": {
@@ -425,6 +443,13 @@
    "message_id": 10,
    "posted_at": "2026-12-22T12:31:51.537195+05:30",
    "status": "Contained"
+  },
+  "nhg-health|breach": {
+   "has_resolution": true,
+   "headline": "Singapore Healthcare Group NHG Breached, 1.1 Million Affected",
+   "message_id": 37,
+   "posted_at": "2026-12-25T16:31:36.403585+05:30",
+   "status": "Patched"
   },
   "raigad-police|arrest": {
    "has_resolution": true,
@@ -512,8 +537,8 @@
    },
    {
     "at": "2026-12-25T16:03:47.256268+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -555,6 +580,7 @@
   "t:5232687f6f4b1f0b": "2026-12-23T15:26:10.834378+05:30",
   "t:556102b2aed7a665": "2026-12-21T22:02:36.730700+05:30",
   "t:6ed03af7ed711604": "2026-12-22T15:34:08.230935+05:30",
+  "t:8210b0b6427f2042": "2026-12-25T16:33:06.478523+05:30",
   "t:9275cf4bc73b2083": "2026-12-21T18:13:32.400572+05:30",
   "t:9956ac49f7d590f4": "2026-12-22T09:05:31.505724+05:30",
   "t:9f6186530b4cf37e": "2026-12-24T13:02:20.988205+05:30",
@@ -592,6 +618,7 @@
   "u:7fa03dfe2e5f7c45": "2026-12-23T12:35:05.872533+05:30",
   "u:8702da20e54e6992": "2026-12-24T08:29:08.844186+05:30",
   "u:8eebb84131886928": "2026-12-21T18:38:36.979061+05:30",
+  "u:914d816afe52f4d8": "2026-12-25T16:33:06.478523+05:30",
   "u:a57fa4efc83b51a0": "2026-12-24T22:02:06.869015+05:30",
   "u:a6c43603ba6c6b2d": "2026-12-25T10:33:16.550130+05:30",
   "u:ac11d2e0bffb956d": "2026-12-23T12:33:05.093208+05:30",
@@ -628,7 +655,8 @@
  "whatsapp": {
   "date": "2026-12-25",
   "sent": [
-   0
+   0,
+   1
   ]
  }
 }

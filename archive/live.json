@@ -348,5 +348,19 @@
   "emoji": "🚔",
   "url": "https://the420.in/raigad-dark-web-credit-card-fraud/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-25T16:31:36.403585+05:30",
+  "headline": "Singapore Healthcare Group NHG Breached, 1.1 Million Affected",
+  "simple": "Singapore's NHG Health reported a data breach affecting about 1.1 million people. Attackers breached a feedback survey application tied to its customer relationship system. Patient medical records and financial data were not exposed in the incident.",
+  "how": "Attackers used an application weakness and misused a session key to access a feedback survey tool linked to NHG Health's customer relationship management system.",
+  "resolution": "NHG Health and Synapxe disabled the affected account, took customer experience surveys offline, and installed a security update.",
+  "status": "Patched",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+  "source": "BleepingComputer"
  }
 ]
