@@ -376,5 +376,19 @@
   "emoji": "🔓",
   "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
   "source": "SecurityWeek"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-25T21:01:16.070593+05:30",
+  "headline": "City of Omaha confirms ransomware attack and data theft",
+  "simple": "The city of Omaha and Douglas County suffered a ransomware attack that shut down government networks, phone lines, and police systems. Hackers stole data related to nearly 500,000 residents and threatened to leak it. Local officials are working with the FBI to recover.",
+  "how": null,
+  "resolution": "City officials are working with the FBI and law enforcement to recover systems while conducting a forensic analysis.",
+  "status": "Ongoing",
+  "status_label": null,
+  "category": "Ransomware",
+  "emoji": "🔒",
+  "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+  "source": "The Record"
  }
 ]

@@ -383,6 +383,24 @@
    "status": "Patched",
    "type": "news",
    "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
+  },
+  {
+   "advice": [
+    "Be cautious of phishing emails posing as local government offices",
+    "Monitor personal accounts if you are a resident of the affected area"
+   ],
+   "category": "Ransomware",
+   "date": "2026-12-25T21:01:16.070593+05:30",
+   "emoji": "🔒",
+   "headline": "City of Omaha confirms ransomware attack and data theft",
+   "personal_data_exposed": false,
+   "resolution": "City officials are working with the FBI and law enforcement to recover systems while conducting a forensic analysis.",
+   "score": 8.69,
+   "simple": "The city of Omaha and Douglas County suffered a ransomware attack that shut down government networks, phone lines, and police systems. Hackers stole data related to nearly 500,000 residents and threatened to leak it. Local officials are working with the FBI to recover.",
+   "source": "The Record",
+   "status": "Ongoing",
+   "type": "news",
+   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
   }
  ],
  "incidents": {
@@ -398,6 +416,13 @@
    "headline": "Bank of Maharashtra Cyber Fraud Linked to Overseas IPs",
    "message_id": 8,
    "posted_at": "2026-12-24T16:01:27.048593+05:30",
+   "status": "Ongoing"
+  },
+  "city-of-omaha|ransomware": {
+   "has_resolution": true,
+   "headline": "City of Omaha confirms ransomware attack and data theft",
+   "message_id": 40,
+   "posted_at": "2026-12-25T21:01:16.070593+05:30",
    "status": "Ongoing"
   },
   "coinbase|breach": {
@@ -580,14 +605,17 @@
    },
    {
     "at": "2026-12-25T20:42:51.061119+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    }
   ]
  },
  "seen": {
   "t:00bf3715798f3b81": "2026-12-23T12:35:05.872586+05:30",
+  "t:0b364f6343e733b1": "2026-12-25T21:01:43.835414+05:30",
+  "t:12383b16a63495ae": "2026-12-25T21:01:23.388318+05:30",
+  "t:14b0c8552cd12737": "2026-12-25T21:01:23.544343+05:30",
   "t:15d74d983e4d5c1e": "2026-12-24T16:04:03.667677+05:30",
   "t:1e7a4aa8e248c14d": "2026-12-25T10:33:16.550130+05:30",
   "t:2157ef1d41222077": "2026-12-22T22:05:35.695131+05:30",
@@ -603,6 +631,7 @@
   "t:8210b0b6427f2042": "2026-12-25T16:33:06.478523+05:30",
   "t:9275cf4bc73b2083": "2026-12-21T18:13:32.400572+05:30",
   "t:9956ac49f7d590f4": "2026-12-22T09:05:31.505724+05:30",
+  "t:9c4aeeab5ab1fcdb": "2026-12-25T21:02:27.588881+05:30",
   "t:9f6186530b4cf37e": "2026-12-24T13:02:20.988205+05:30",
   "t:a403ff192efe275a": "2026-12-24T18:33:16.044093+05:30",
   "t:a6ebc506ef5e6c25": "2026-12-23T09:34:48.470991+05:30",
@@ -626,6 +655,7 @@
   "u:18ad2b21c164a4b1": "2026-12-22T22:05:35.695131+05:30",
   "u:1b78592eec24db81": "2026-12-22T12:35:13.338219+05:30",
   "u:27c573c5e7698b5e": "2026-12-24T18:33:16.044093+05:30",
+  "u:3230af116a7ad80d": "2026-12-25T21:01:23.388318+05:30",
   "u:3e387395b4bde4af": "2026-12-23T13:31:22.493093+05:30",
   "u:46dc739debafc462": "2026-12-24T16:05:59.299937+05:30",
   "u:498dbc4c6fefaca2": "2026-12-22T12:01:48.946489+05:30",
@@ -633,6 +663,7 @@
   "u:4fe92e6368c5cf41": "2026-12-21T19:04:05.255483+05:30",
   "u:5327d68d4c93fefa": "2026-12-21T18:13:32.400572+05:30",
   "u:54b69be4604413b1": "2026-12-23T15:28:44.009715+05:30",
+  "u:5703e5c62c6a3ed6": "2026-12-25T21:02:27.588881+05:30",
   "u:593676d2d1edcb6d": "2026-12-25T12:32:22.618039+05:30",
   "u:68aedcf4a1cb4282": "2026-12-24T16:04:03.667677+05:30",
   "u:7c2b40ead5c15218": "2026-12-23T15:26:10.834378+05:30",
@@ -652,7 +683,9 @@
   "u:c52efbc345c7144e": "2026-12-22T15:34:08.230935+05:30",
   "u:c6f9ec4120bbfc69": "2026-12-22T22:04:10.438961+05:30",
   "u:ebe397d0e74181c0": "2026-12-22T09:05:31.505724+05:30",
-  "u:f0415257a2540f66": "2026-12-23T22:33:34.606595+05:30"
+  "u:f0415257a2540f66": "2026-12-23T22:33:34.606595+05:30",
+  "u:f3a78e5d02155393": "2026-12-25T21:01:43.835414+05:30",
+  "u:f592348a225ae1f2": "2026-12-25T21:01:23.544343+05:30"
  },
  "used": {
   "cases": [
@@ -679,7 +712,8 @@
   "date": "2026-12-25",
   "sent": [
    0,
-   1
+   1,
+   2
   ]
  }
 }
