@@ -320,5 +320,19 @@
   "emoji": "🔓",
   "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
   "source": "BleepingComputer"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-25T10:31:18.226644+05:30",
+  "headline": "Australian Retailer Supré Hit by Six-Week Card-Skimming Attack",
+  "simple": "Australian fashion retailer Supré suffered a cyberattack where hackers stole credit card and personal details from more than 32,000 customers. Attackers used a fake checkout window on the online store to collect payment information over a six-week period.",
+  "how": "Hackers introduced malicious code through a third-party website monitoring tool used by the retailer, displaying a fraudulent payment window that stole card details during checkout.",
+  "resolution": "Supré disabled the third-party tool, stopped the attack, and notified potentially affected customers. Experts confirmed the website is operating securely.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://the420.in/supre-cyberattack-credit-card-data-breach/",
+  "source": "The420.in"
  }
 ]

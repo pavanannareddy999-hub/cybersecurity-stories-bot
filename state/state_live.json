@@ -309,6 +309,25 @@
    "status": "Contained",
    "type": "news",
    "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+  },
+  {
+   "advice": [
+    "Monitor bank statements for unfamiliar transactions",
+    "Request a replacement credit card if notified",
+    "Contact your bank if you have concerns about payments"
+   ],
+   "category": "Breach",
+   "date": "2026-12-25T10:31:18.226644+05:30",
+   "emoji": "🔓",
+   "headline": "Australian Retailer Supré Hit by Six-Week Card-Skimming Attack",
+   "personal_data_exposed": true,
+   "resolution": "Supré disabled the third-party tool, stopped the attack, and notified potentially affected customers. Experts confirmed the website is operating securely.",
+   "score": 13.69,
+   "simple": "Australian fashion retailer Supré suffered a cyberattack where hackers stole credit card and personal details from more than 32,000 customers. Attackers used a fake checkout window on the online store to collect payment information over a six-week period.",
+   "source": "The420.in",
+   "status": "Contained",
+   "type": "news",
+   "url": "https://the420.in/supre-cyberattack-credit-card-data-breach/"
   }
  ],
  "incidents": {
@@ -417,6 +436,13 @@
    "posted_at": "2026-12-23T09:31:15.973300+05:30",
    "status": "Unknown"
   },
+  "supre|breach": {
+   "has_resolution": true,
+   "headline": "Australian Retailer Supré Hit by Six-Week Card-Skimming Attack",
+   "message_id": 35,
+   "posted_at": "2026-12-25T10:31:18.226644+05:30",
+   "status": "Contained"
+  },
   "usps|breach": {
    "has_resolution": true,
    "headline": "USPS confirms cyberattack after extortion group claims data theft",
@@ -443,8 +469,8 @@
    },
    {
     "at": "2026-12-25T10:30:59.601937+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -494,6 +520,7 @@
  "seen": {
   "t:00bf3715798f3b81": "2026-12-23T12:35:05.872586+05:30",
   "t:15d74d983e4d5c1e": "2026-12-24T16:04:03.667677+05:30",
+  "t:1e7a4aa8e248c14d": "2026-12-25T10:33:16.550130+05:30",
   "t:2157ef1d41222077": "2026-12-22T22:05:35.695131+05:30",
   "t:2570854c877a51ec": "2026-12-21T19:04:05.255483+05:30",
   "t:34edd57d0e7deedb": "2026-12-22T12:33:28.557974+05:30",
@@ -539,6 +566,7 @@
   "u:8702da20e54e6992": "2026-12-24T08:29:08.844186+05:30",
   "u:8eebb84131886928": "2026-12-21T18:38:36.979061+05:30",
   "u:a57fa4efc83b51a0": "2026-12-24T22:02:06.869015+05:30",
+  "u:a6c43603ba6c6b2d": "2026-12-25T10:33:16.550130+05:30",
   "u:ac11d2e0bffb956d": "2026-12-23T12:33:05.093208+05:30",
   "u:b4965a26e3408e67": "2026-12-23T18:32:49.595155+05:30",
   "u:bd2b840853938621": "2026-12-22T12:33:28.557974+05:30",
@@ -571,11 +599,9 @@
   ]
  },
  "whatsapp": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "sent": [
-   0,
-   1,
-   2
+   0
   ]
  }
 }
