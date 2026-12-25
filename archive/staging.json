@@ -26,5 +26,78 @@
   "emoji": "🚨",
   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
   "source": "CISA KEV"
+ },
+ {
+  "type": "history",
+  "date": "2026-12-26T02:28:57.379424+05:30",
+  "headline": "How Stuxnet targeted industrial control systems and damaged Iran's centrifuges",
+  "simple": "Stuxnet was the first discovered malware that spied on and subverted industrial control systems. It manipulated programmable logic controllers to alter machinery speeds while showing normal status to operators.",
+  "how": "The worm crossed air gaps using infected USB flash drives. It used four zero-day vulnerabilities—unpatched software bugs—in Microsoft Windows to locate Siemens Step7 software and alter PLC memory blocks.",
+  "resolution": "VirusBlokAda discovered the worm in mid-June 2010. Siemens provided a removal tool and security updates, while internal code instructions caused the worm to erase itself on 24 June 2012.",
+  "status": "Unknown",
+  "status_label": "Historical",
+  "category": "Malware",
+  "emoji": "🦠",
+  "url": "https://en.wikipedia.org/wiki/Stuxnet",
+  "source": "Wikipedia",
+  "when": "2005 to June 2010",
+  "sections": [
+   [
+    "🎬 The background",
+    [
+     "Iran was setting up its uranium enrichment facility at Natanz around 2005. The facility relied on Siemens industrial control software to operate centrifuges for separating nuclear material."
+    ]
+   ],
+   [
+    "⏱ What happened",
+    [
+     "In 2005, evidence indicates Stuxnet was under development when Iran was setting up its uranium enrichment facility.",
+     "In November 2007, a version of the Stuxnet computer virus was used to attack Iran's nuclear program.",
+     "In 2009, Stuxnet was first installed on a computer at the Natanz Nuclear Facility.",
+     "On 17 June 2010, the malicious computer worm was first uncovered by the Belarusian antivirus company VirusBlokAda.",
+     "On 15 July 2010, journalist Brian Krebs published the first widely read report on the worm.",
+     "On 29 November 2010, Iranian president Mahmoud Ahmadinejad stated a computer virus caused problems with centrifuge controllers.",
+     "On 1 June 2012, The New York Times reported Stuxnet was part of an operation named Operation Olympic Games."
+    ]
+   ],
+   [
+    "🛠 How it worked",
+    [
+     "The worm crossed air gaps using infected USB flash drives. It used four zero-day vulnerabilities—unpatched software bugs—in Microsoft Windows to locate Siemens Step7 software and alter PLC memory blocks."
+    ]
+   ],
+   [
+    "💥 The damage",
+    [
+     "By late September 2010, Stuxnet infected over 100,000 computers worldwide, with more than 60,000 in Iran. It destroyed about 1,000 centrifuges at Natanz, representing almost one-fifth of Iran's nuclear centrifuges."
+    ]
+   ],
+   [
+    "🔍 How it ended",
+    [
+     "VirusBlokAda discovered the worm in mid-June 2010. Siemens provided a removal tool and security updates, while internal code instructions caused the worm to erase itself on 24 June 2012."
+    ]
+   ],
+   [
+    "👤 Who was behind it",
+    [
+     "Multiple news organizations claim Stuxnet was built jointly by the United States and Israel under Operation Olympic Games. Kaspersky Lab concluded the attack could only occur with nation-state support."
+    ]
+   ],
+   [
+    "📌 Why it made history",
+    [
+     "Following the incident, Iran fortified its cyberwar capabilities. It was later suspected of retaliatory attacks against United States banks and oil giant Saudi Aramco."
+    ]
+   ],
+   [
+    "✅ What we can learn",
+    [
+     "Do not insert unknown USB flash drives into computers.",
+     "Install security updates to protect against known operating system vulnerabilities.",
+     "Immediately update system password access codes when security issues arise."
+    ]
+   ]
+  ]
  }
 ]

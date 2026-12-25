@@ -39,55 +39,67 @@
   }
  },
  "plan": {
-  "date": "2026-12-21",
+  "date": "2026-12-26",
   "slots": [
    {
-    "at": "2026-12-21T07:30:00+05:30",
-    "status": "missed",
+    "at": "2026-12-26T07:30:00+05:30",
+    "status": "pending",
     "tries": 0,
     "type": "tip"
    },
    {
-    "at": "2026-12-21T09:13:19.650960+05:30",
-    "status": "missed",
-    "tries": 0,
-    "type": "news"
-   },
-   {
-    "at": "2026-12-21T11:38:15.123300+05:30",
-    "status": "missed",
-    "tries": 0,
-    "type": "news"
-   },
-   {
-    "at": "2026-12-21T12:07:48.184362+05:30",
-    "status": "missed",
-    "tries": 0,
-    "type": "alert"
-   },
-   {
-    "at": "2026-12-21T15:46:24.158728+05:30",
-    "status": "missed",
-    "tries": 0,
-    "type": "news"
-   },
-   {
-    "at": "2026-12-21T16:50:00.886742+05:30",
-    "status": "done",
-    "tries": 1,
-    "type": "alert"
-   },
-   {
-    "at": "2026-12-21T19:01:25.984632+05:30",
+    "at": "2026-12-26T09:46:50.636646+05:30",
     "status": "pending",
     "tries": 0,
     "type": "news"
    },
    {
-    "at": "2026-12-21T21:40:22.960894+05:30",
+    "at": "2026-12-26T11:00:00+05:30",
+    "status": "pending",
+    "tries": 0,
+    "type": "scam"
+   },
+   {
+    "at": "2026-12-26T11:36:48.480167+05:30",
     "status": "pending",
     "tries": 0,
     "type": "news"
+   },
+   {
+    "at": "2026-12-26T11:42:42.932978+05:30",
+    "status": "pending",
+    "tries": 0,
+    "type": "alert"
+   },
+   {
+    "at": "2026-12-26T16:14:09.014692+05:30",
+    "status": "pending",
+    "tries": 0,
+    "type": "news"
+   },
+   {
+    "at": "2026-12-26T18:15:46.212637+05:30",
+    "status": "pending",
+    "tries": 0,
+    "type": "news"
+   },
+   {
+    "at": "2026-12-26T18:45:14.053486+05:30",
+    "status": "pending",
+    "tries": 0,
+    "type": "alert"
+   },
+   {
+    "at": "2026-12-26T20:13:27.837622+05:30",
+    "status": "pending",
+    "tries": 0,
+    "type": "news"
+   },
+   {
+    "at": "2026-12-26T21:00:00+05:30",
+    "status": "pending",
+    "tries": 0,
+    "type": "history"
    }
   ]
  },
@@ -97,5 +109,11 @@
   "u:5327d68d4c93fefa": "2026-12-21T18:00:14.552732+05:30",
   "u:8eebb84131886928": "2026-12-21T18:01:35.659962+05:30"
  },
- "used": {}
+ "used": {
+  "history": [
+   "https://en.wikipedia.org/wiki/Stuxnet"
+  ],
+  "history_failed": []
+ },
+ "whatsapp": {}
 }
