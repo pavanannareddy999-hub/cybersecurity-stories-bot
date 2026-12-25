@@ -99,5 +99,77 @@
     ]
    ]
   ]
+ },
+ {
+  "type": "history",
+  "date": "2026-12-26T02:31:36.844722+05:30",
+  "headline": "The ILOVEYOU worm tricked millions of computer users with disguised email attachments",
+  "simple": "On 4 May 2000, a computer worm named ILOVEYOU infected millions of computers by disguised emails. It affected 10% of internet-connected computers and caused about US$10 billion in total damages.",
+  "how": "The creator wrote the worm using VBScript and sent it as an email attachment named LOVE-LETTER-FOR-YOU.TXT.vbs. Windows hid the file extension, making the attachment look like a safe text document. Once opened, the worm ran through Windows Script Host and copied itself under system names like MSKernel32.vbs. It changed the browser homepage to download a trojan horse named WIN-BUGSFIX.exe that stole passwords. It then emailed copies of itself to every contact listed in the victim's address book.",
+  "resolution": "Internet service providers blocked the web pages hosting the trojan and linked the attack to a Manila apartment. Prosecutors dropped all charges against Onel de Guzman because the Philippines had no laws against computer hacking at the time. In 2019, journalist Geoff White found de Guzman working at a Manila phone repair stall, where he admitted to creating the worm.",
+  "status": "Unknown",
+  "status_label": "Historical",
+  "category": "Malware",
+  "emoji": "🦠",
+  "url": "https://en.wikipedia.org/wiki/ILOVEYOU",
+  "source": "Wikipedia",
+  "when": "4 May 2000",
+  "sections": [
+   [
+    "🎬 The background",
+    [
+     "Before May 2000, Onel de Guzman was a poor student at AMA Computer College in the Philippines. He struggled to pay for dial-up internet access and believed internet access was a human right. He submitted an undergraduate thesis proposing a program to steal internet login details. His college rejected the proposal as illegal, leading him to drop out."
+    ]
+   ],
+   [
+    "⏱ What happened",
+    [
+     "On 4 May 2000, Onel de Guzman released the ILOVEYOU worm, which quickly spread westward from Manila to Hong Kong, Europe, and the United States.",
+     "On 4 May 2000, the United Kingdom House of Commons was hit by the worm and shut down its email servers for two hours.",
+     "On 8 May 2000, Philippine police raided an apartment tied to de Guzman and seized floppy disks.",
+     "On 11 May 2000, de Guzman held a press conference where he obscured his face and let his lawyer answer questions.",
+     "In June 2000, President Joseph Estrada signed the Electronic Commerce Act of 2000 to cover hacking activities.",
+     "In April 2019, journalist Geoff White found de Guzman working at a phone repair stall in Manila, where he admitted creating the worm."
+    ]
+   ],
+   [
+    "🛠 How it worked",
+    [
+     "The creator wrote the worm using VBScript and sent it as an email attachment named LOVE-LETTER-FOR-YOU.TXT.vbs. Windows hid the file extension, making the attachment look like a safe text document. Once opened, the worm ran through Windows Script Host and copied itself under system names like MSKernel32.vbs. It changed the browser homepage to download a trojan horse named WIN-BUGSFIX.exe that stole passwords. It then emailed copies of itself to every contact listed in the victim's address book."
+    ]
+   ],
+   [
+    "💥 The damage",
+    [
+     "The worm affected roughly 10% of all internet-connected computers worldwide and caused an estimated US$10 billion in damage. It hit major US government agencies including the CIA, Department of Defense, and NASA, where some files were permanently lost. The Veterans Health Administration received 7,000,000 emails from the worm, requiring 240 hours of cleanup work."
+    ]
+   ],
+   [
+    "🔍 How it ended",
+    [
+     "Internet service providers blocked the web pages hosting the trojan and linked the attack to a Manila apartment. Prosecutors dropped all charges against Onel de Guzman because the Philippines had no laws against computer hacking at the time. In 2019, journalist Geoff White found de Guzman working at a Manila phone repair stall, where he admitted to creating the worm."
+    ]
+   ],
+   [
+    "👤 Who was behind it",
+    [
+     "Onel de Guzman, a former student at AMA Computer College in the Philippines, created and released the worm."
+    ]
+   ],
+   [
+    "📌 Why it made history",
+    [
+     "The outbreak led President Joseph Estrada to sign the Electronic Commerce Act of 2000 to punish computer hacking in the Philippines. The incident inspired creative works, including the song 'E-mail' by Pet Shop Boys and the movie 'Subject: I Love You'."
+    ]
+   ],
+   [
+    "✅ What we can learn",
+    [
+     "Do not open unexpected email attachments, even if they appear to come from someone you know.",
+     "Configure your computer operating system to show full file extensions so disguised files are visible.",
+     "Keep backups of your important personal files on separate storage devices."
+    ]
+   ]
+  ]
  }
 ]
