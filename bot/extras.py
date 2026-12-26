@@ -46,7 +46,7 @@ def post_term(state, tg, chat) -> bool:
             f"<b>What it is:</b> {esc(what)}\n\n"
             f"<b>Everyday example:</b> {esc(example)}\n\n"
             "<b>Stay safe:</b>\n" + "\n".join(f"• {esc(t)}" for t in tips) +
-            "\n\n#CyberSecurityStories #Explained")
+            f"\n\n{fmt.WHATSAPP_LINE}\n#CyberSecurityStories #Explained")
     tg.send_message(chat, text)
     state.mark_used("terms", term)
     return True
@@ -120,7 +120,7 @@ def post_monthly(state, tg, chat, now: datetime) -> bool:
 def post_tip(state, tg, chat) -> bool:
     tips = json.loads((ROOT / "config" / "tips.json").read_text(encoding="utf-8"))
     tip = state.pick_unused("tips", tips, ordered=True)
-    tg.send_message(chat, f"💡 <b>Daily cyber tip</b>\n\n{esc(tip)}\n\n#CyberSecurityStories #DailyTip")
+    tg.send_message(chat, f"💡 <b>Daily cyber tip</b>\n\n{esc(tip)}\n\n{fmt.WHATSAPP_LINE}\n#CyberSecurityStories #DailyTip")
     state.mark_used("tips", tip)
     return True
 
@@ -151,7 +151,7 @@ def post_scam(state, tg, chat) -> bool:
     text = (f"🎣 <b>Scam of the week: {esc(scam)}</b>\n\n<b>How it works:</b> {esc(how)}\n\n"
             "<b>Red flags:</b>\n" + "\n".join(f"• {esc(f)}" for f in flags) +
             "\n\n<b>Do this:</b>\n" + "\n".join(f"• {esc(t)}" for t in todo) +
-            f"\n\n{SCAM_FOOTER}\n\n<i>Educational awareness only.</i>\n#CyberSecurityStories #ScamAlert #India")
+            f"\n\n{SCAM_FOOTER}\n\n<i>Educational awareness only.</i>\n{fmt.WHATSAPP_LINE}\n#CyberSecurityStories #ScamAlert #India")
     tg.send_message(chat, text)
     state.mark_used("scams", scam)
     return True
@@ -198,7 +198,7 @@ def post_stats(state, tg, chat, now: datetime) -> bool:
     png = imagecard.render_stats(dict(counts), len(items), top, "This week in cybersecurity")
     lines = " · ".join(f"{k}: {v}" for k, v in counts.most_common())
     tg.send_photo(chat, png, f"📊 <b>This week in numbers</b>\n{len(items)} stories covered. {esc(lines)}\n\n"
-                  "#CyberSecurityStories #WeeklyStats")
+                  f"{fmt.WHATSAPP_LINE}\n#CyberSecurityStories #WeeklyStats")
     return True
 
 
@@ -216,5 +216,5 @@ def post_video(state, tg, chat, now: datetime) -> bool:
         return False
     heads = "\n".join(f"• {esc(h['headline'])}" for h in top)
     tg.send_video(chat, path.read_bytes(), f"🎬 <b>This week in cybersecurity</b>\n\n{heads}\n\n"
-                  "<i>Educational awareness only.</i>\n#CyberSecurityStories #WeeklyVideo")
+                  f"<i>Educational awareness only.</i>\n{fmt.WHATSAPP_LINE}\n#CyberSecurityStories #WeeklyVideo")
     return True

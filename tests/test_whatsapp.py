@@ -82,5 +82,16 @@ class WhatsAppTests(unittest.TestCase):
         self.assertIn("Follow on WhatsApp", text)
 
 
+class LinkEverywhereTests(unittest.TestCase):
+    def test_every_post_type_has_the_link(self):
+        """Each hashtag footer in the code must come right after the WhatsApp line (a quiz poll cannot hold links)."""
+        import re
+        from bot.config import ROOT
+        for name in ("extras", "history", "alerts", "format"):
+            src = (ROOT / "bot" / f"{name}.py").read_text(encoding="utf-8")
+            for m in re.finditer(r"#CyberSecurityStories", src):
+                self.assertRegex(src[max(0, m.start() - 160):m.start()], r"WHATSAPP_LINE|_promo\(\)", f"{name}.py")
+
+
 if __name__ == "__main__":
     unittest.main()
