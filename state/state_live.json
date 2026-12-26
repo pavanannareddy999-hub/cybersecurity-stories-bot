@@ -456,6 +456,24 @@
    "status": "Contained",
    "type": "news",
    "url": "https://the420.in/jio-payments-bank-cyber-fraud-attack/"
+  },
+  {
+   "advice": [
+    "Update all website plugins and software regularly",
+    "Remove unused or outdated third-party plugins"
+   ],
+   "category": "Breach",
+   "date": "2026-12-26T20:01:04.239056+05:30",
+   "emoji": "🔓",
+   "headline": "Cyberattack scans over 351,000 WordPress sites to exploit plugin flaws",
+   "personal_data_exposed": false,
+   "resolution": null,
+   "score": 10.69,
+   "simple": "Attackers scanned over 351,000 WordPress websites to find weak plugins and gain hidden access. They used an Indonesian university network firewall to host their attack tools. Only six websites were compromised because many site owners had already updated their plugins.",
+   "source": "The420.in",
+   "status": "Unknown",
+   "type": "news",
+   "url": "https://the420.in/wordpress-cyberattack-university-firewall-plugin-exploitation/"
   }
  ],
  "incidents": {
@@ -620,6 +638,13 @@
    "posted_at": "2026-12-22T22:01:27.077971+05:30",
    "status": "Contained"
   },
+  "wordpress-plugins|breach": {
+   "has_resolution": false,
+   "headline": "Cyberattack scans over 351,000 WordPress sites to exploit plugin flaws",
+   "message_id": 48,
+   "posted_at": "2026-12-26T20:01:04.239056+05:30",
+   "status": "Unknown"
+  },
   "yazio|breach": {
    "has_resolution": true,
    "headline": "Yazio data breach exposes personal info of 26.5 million users",
@@ -681,8 +706,8 @@
    },
    {
     "at": "2026-12-26T19:09:34.487846+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -704,6 +729,7 @@
   "t:2570854c877a51ec": "2026-12-21T19:04:05.255483+05:30",
   "t:335176f27a0c40ca": "2026-12-26T13:02:11.240140+05:30",
   "t:34edd57d0e7deedb": "2026-12-22T12:33:28.557974+05:30",
+  "t:414fd551b94855e1": "2026-12-26T20:02:02.794588+05:30",
   "t:422a023f72e29a86": "2026-12-23T15:28:44.009715+05:30",
   "t:4258b0d96e9c3ec9": "2026-12-26T16:02:06.464929+05:30",
   "t:4a49c875ab21b07d": "2026-12-23T09:33:12.765519+05:30",
@@ -746,6 +772,7 @@
   "u:498dbc4c6fefaca2": "2026-12-22T12:01:48.946489+05:30",
   "u:4fb8420d92d564a8": "2026-12-21T22:02:36.730700+05:30",
   "u:4fe92e6368c5cf41": "2026-12-21T19:04:05.255483+05:30",
+  "u:51e3ddd09490e3b3": "2026-12-26T20:02:02.794588+05:30",
   "u:5327d68d4c93fefa": "2026-12-21T18:13:32.400572+05:30",
   "u:54b69be4604413b1": "2026-12-23T15:28:44.009715+05:30",
   "u:5703e5c62c6a3ed6": "2026-12-25T21:02:27.588881+05:30",
@@ -808,7 +835,8 @@
   "date": "2026-12-26",
   "sent": [
    0,
-   1
+   1,
+   2
   ]
  }
 }

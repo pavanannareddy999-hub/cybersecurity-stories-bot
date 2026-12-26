@@ -504,5 +504,19 @@
     ]
    ]
   ]
+ },
+ {
+  "type": "news",
+  "date": "2026-12-26T20:01:04.239056+05:30",
+  "headline": "Cyberattack scans over 351,000 WordPress sites to exploit plugin flaws",
+  "simple": "Attackers scanned over 351,000 WordPress websites to find weak plugins and gain hidden access. They used an Indonesian university network firewall to host their attack tools. Only six websites were compromised because many site owners had already updated their plugins.",
+  "how": "Attackers used a university firewall to scan WordPress sites for weak plugins, then uploaded malicious web shell files to gain persistent remote access.",
+  "resolution": null,
+  "status": "Unknown",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://the420.in/wordpress-cyberattack-university-firewall-plugin-exploitation/",
+  "source": "The420.in"
  }
 ]
