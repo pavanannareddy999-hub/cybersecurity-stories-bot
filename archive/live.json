@@ -404,5 +404,19 @@
   "emoji": "🎣",
   "url": "https://the420.in/retired-insurance-manager-kept-under-digital-arrest-for-13-days-loses-%e2%82%b91-40-crore/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-26T13:01:07.512168+05:30",
+  "headline": "Multiple Indian banks face cyber incidents and data exposure risks",
+  "simple": "A series of cyber incidents impacted 10 public and private banks in India. The events ranged from bot attacks and data leaks to compromised customer credentials and temporary digital banking disruptions across several institutions.",
+  "how": "Attackers targeted various banks using bot-driven traffic, stolen employee session tokens, third-party software leaks, and compromised customer credentials.",
+  "resolution": "Banks temporarily suspended affected digital services, isolated compromised systems, engaged cybersecurity investigators, and performed security scans.",
+  "status": "Unknown",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://the420.in/indian-banks-cyber-incidents-2026/",
+  "source": "The420.in"
  }
 ]

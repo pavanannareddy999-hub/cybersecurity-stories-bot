@@ -419,6 +419,25 @@
    "status": "Unknown",
    "type": "news",
    "url": "https://the420.in/retired-insurance-manager-kept-under-digital-arrest-for-13-days-loses-%e2%82%b91-40-crore/"
+  },
+  {
+   "advice": [
+    "Never share passwords, OTPs, UPI PINs, or card CVVs.",
+    "Monitor bank statements regularly for unknown charges.",
+    "Report cyber fraud immediately to your bank and helpline 1930."
+   ],
+   "category": "Breach",
+   "date": "2026-12-26T13:01:07.512168+05:30",
+   "emoji": "🔓",
+   "headline": "Multiple Indian banks face cyber incidents and data exposure risks",
+   "personal_data_exposed": true,
+   "resolution": "Banks temporarily suspended affected digital services, isolated compromised systems, engaged cybersecurity investigators, and performed security scans.",
+   "score": 15.67,
+   "simple": "A series of cyber incidents impacted 10 public and private banks in India. The events ranged from bot attacks and data leaks to compromised customer credentials and temporary digital banking disruptions across several institutions.",
+   "source": "The420.in",
+   "status": "Unknown",
+   "type": "news",
+   "url": "https://the420.in/indian-banks-cyber-incidents-2026/"
   }
  ],
  "incidents": {
@@ -470,6 +489,13 @@
    "message_id": 24,
    "posted_at": "2026-12-23T18:31:19.912014+05:30",
    "status": "Contained"
+  },
+  "indian-banks|breach": {
+   "has_resolution": true,
+   "headline": "Multiple Indian banks face cyber incidents and data exposure risks",
+   "message_id": 44,
+   "posted_at": "2026-12-26T13:01:07.512168+05:30",
+   "status": "Unknown"
   },
   "indian-bank|outage": {
    "has_resolution": true,
@@ -600,8 +626,8 @@
    },
    {
     "at": "2026-12-26T12:33:49.208099+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -651,6 +677,7 @@
   "t:1e7a4aa8e248c14d": "2026-12-25T10:33:16.550130+05:30",
   "t:2157ef1d41222077": "2026-12-22T22:05:35.695131+05:30",
   "t:2570854c877a51ec": "2026-12-21T19:04:05.255483+05:30",
+  "t:335176f27a0c40ca": "2026-12-26T13:02:11.240140+05:30",
   "t:34edd57d0e7deedb": "2026-12-22T12:33:28.557974+05:30",
   "t:422a023f72e29a86": "2026-12-23T15:28:44.009715+05:30",
   "t:4a49c875ab21b07d": "2026-12-23T09:33:12.765519+05:30",
@@ -699,6 +726,7 @@
   "u:593676d2d1edcb6d": "2026-12-25T12:32:22.618039+05:30",
   "u:68aedcf4a1cb4282": "2026-12-24T16:04:03.667677+05:30",
   "u:7c2b40ead5c15218": "2026-12-23T15:26:10.834378+05:30",
+  "u:7d1ff6ad007413a5": "2026-12-26T13:02:11.240140+05:30",
   "u:7fa03dfe2e5f7c45": "2026-12-23T12:35:05.872533+05:30",
   "u:8702da20e54e6992": "2026-12-24T08:29:08.844186+05:30",
   "u:8eebb84131886928": "2026-12-21T18:38:36.979061+05:30",
@@ -748,7 +776,8 @@
  "whatsapp": {
   "date": "2026-12-26",
   "sent": [
-   0
+   0,
+   1
   ]
  }
 }
