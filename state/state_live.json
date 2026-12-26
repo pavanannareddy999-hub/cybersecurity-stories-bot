@@ -675,8 +675,8 @@
    },
    {
     "at": "2026-12-26T19:00:00+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "history"
    },
    {
@@ -786,6 +786,10 @@
     "url": "https://en.wikipedia.org/wiki/Colonial_Pipeline_ransomware_attack"
    }
   ],
+  "history": [
+   "https://en.wikipedia.org/wiki/Stuxnet"
+  ],
+  "history_failed": [],
   "scams": [
    "Lottery and prize scam"
   ],

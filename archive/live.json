@@ -432,5 +432,77 @@
   "emoji": "🔓",
   "url": "https://the420.in/jio-payments-bank-cyber-fraud-attack/",
   "source": "The420.in"
+ },
+ {
+  "type": "history",
+  "date": "2026-12-26T19:01:04.825900+05:30",
+  "headline": "Stuxnet: The computer virus that secretly broke machines in a nuclear plant",
+  "simple": "In June 2010, experts uncovered Stuxnet, a computer worm. It was built to secretly alter machine speeds and physically destroy centrifuges used in Iran's nuclear program.",
+  "how": "The worm was introduced using infected USB flash drives to cross computers kept off the internet. It searched Windows machines for Siemens Step7 software that controlled equipment. When found, it exploited four zero-day software flaws to modify memory code. It repeatedly altered motor frequencies, causing centrifuges to tear themselves apart. At the same time, it faked sensor signals to hide the changes from workers.",
+  "resolution": "VirusBlokAda identified the worm in mid-June 2010. Two command websites were redirected by their DNS service provider to Dynadot to disable malware updates. Siemens released a removal tool, and Iranian engineers successfully purged Stuxnet from their nuclear machinery.",
+  "status": "Unknown",
+  "status_label": "Historical",
+  "category": "Malware",
+  "emoji": "🦠",
+  "url": "https://en.wikipedia.org/wiki/Stuxnet",
+  "source": "Wikipedia",
+  "when": "2005 to June 2010",
+  "sections": [
+   [
+    "🎬 The background",
+    [
+     "Iran operated nuclear facilities, including the Natanz Nuclear Facility. The facility used computers running Microsoft Windows and Siemens Step7 software to control spinning centrifuges. These industrial computers were kept off the internet for safety. Western intelligence agencies had been trying to sabotage Iran's nuclear program for some time."
+    ]
+   ],
+   [
+    "⏱ What happened",
+    [
+     "In 2005, researchers believe the development of the Stuxnet computer worm began.",
+     "In November 2007, an early version of Stuxnet targeted Iran's nuclear program.",
+     "In 2009, Stuxnet was first installed on a computer at Natanz Nuclear Facility.",
+     "On 17 June 2010, Sergey Ulasen of VirusBlokAda first uncovered the Stuxnet worm.",
+     "On 15 July 2010, journalist Brian Krebs published the first widely read report on the worm.",
+     "On 29 November 2010, Iran's president confirmed a virus caused centrifuge controller problems."
+    ]
+   ],
+   [
+    "🛠 How it worked",
+    [
+     "The worm was introduced using infected USB flash drives to cross computers kept off the internet. It searched Windows machines for Siemens Step7 software that controlled equipment. When found, it exploited four zero-day software flaws to modify memory code. It repeatedly altered motor frequencies, causing centrifuges to tear themselves apart. At the same time, it faked sensor signals to hide the changes from workers."
+    ]
+   ],
+   [
+    "💥 The damage",
+    [
+     "Stuxnet infected more than 100,000 computers worldwide by late September 2010, mostly in Iran. Reports indicated that the worm destroyed about 1,000 nuclear centrifuges at Natanz. It also infected staff computers at Bushehr Nuclear Power Plant and targeted industrial power systems in Hormozgan province."
+    ]
+   ],
+   [
+    "🔍 How it ended",
+    [
+     "VirusBlokAda identified the worm in mid-June 2010. Two command websites were redirected by their DNS service provider to Dynadot to disable malware updates. Siemens released a removal tool, and Iranian engineers successfully purged Stuxnet from their nuclear machinery."
+    ]
+   ],
+   [
+    "👤 Who was behind it",
+    [
+     "The New York Times reported that Stuxnet was part of a US and Israeli operation called Operation Olympic Games. Kaspersky Lab concluded the sophisticated attack required nation-state support."
+    ]
+   ],
+   [
+    "📌 Why it made history",
+    [
+     "Stuxnet was the first discovered malware that spied on and subverted industrial systems. It showed that a computer attack could cause physical damage to real-world machinery. Following the incident, Iran fortified its cyberwar abilities."
+    ]
+   ],
+   [
+    "✅ What we can learn",
+    [
+     "Do not plug unknown USB flash drives into computers.",
+     "Keep operating systems updated to patch zero-day flaws.",
+     "Use multi-layered security to protect factory software."
+    ]
+   ]
+  ]
  }
 ]
