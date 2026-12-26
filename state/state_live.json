@@ -401,6 +401,24 @@
    "status": "Ongoing",
    "type": "news",
    "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
+  },
+  {
+   "advice": [
+    "Never transfer money when threatened over the phone by supposed officials.",
+    "Verify caller identity directly with official government agencies."
+   ],
+   "category": "Scam",
+   "date": "2026-12-26T09:31:17.676749+05:30",
+   "emoji": "🎣",
+   "headline": "Police Arrest Five Suspects in ₹1.40 Crore Digital Arrest Scam",
+   "personal_data_exposed": false,
+   "resolution": "Police arrested five suspects, recovered ₹90,000 cash and six phones, and are tracing the bank and cryptocurrency transactions.",
+   "score": 16.63,
+   "simple": "Scammers posing as security officials kept a retired manager under digital house arrest for 13 days. They tricked him into transferring ₹1.40 crore to mule accounts. Police have since arrested five suspects connected to the scheme.",
+   "source": "The420.in",
+   "status": "Unknown",
+   "type": "news",
+   "url": "https://the420.in/retired-insurance-manager-kept-under-digital-arrest-for-13-days-loses-%e2%82%b91-40-crore/"
   }
  ],
  "incidents": {
@@ -473,6 +491,13 @@
    "message_id": 2,
    "posted_at": "2026-12-21T18:11:52.468381+05:30",
    "status": "Contained"
+  },
+  "meerut-digital-arrest|scam": {
+   "has_resolution": true,
+   "headline": "Police Arrest Five Suspects in ₹1.40 Crore Digital Arrest Scam",
+   "message_id": 42,
+   "posted_at": "2026-12-26T09:31:17.676749+05:30",
+   "status": "Unknown"
   },
   "nagpur-digital-arrest|scam": {
    "has_resolution": true,
@@ -563,8 +588,8 @@
    },
    {
     "at": "2026-12-26T09:30:40.777712+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -629,6 +654,7 @@
   "t:34edd57d0e7deedb": "2026-12-22T12:33:28.557974+05:30",
   "t:422a023f72e29a86": "2026-12-23T15:28:44.009715+05:30",
   "t:4a49c875ab21b07d": "2026-12-23T09:33:12.765519+05:30",
+  "t:51cf94e2f6e64aaf": "2026-12-26T09:33:15.187632+05:30",
   "t:5219a49e2dae13f3": "2026-12-23T12:33:05.093208+05:30",
   "t:5232687f6f4b1f0b": "2026-12-23T15:26:10.834378+05:30",
   "t:556102b2aed7a665": "2026-12-21T22:02:36.730700+05:30",
@@ -688,6 +714,7 @@
   "u:c3ce35964ece8d28": "2026-12-22T17:34:17.493600+05:30",
   "u:c52efbc345c7144e": "2026-12-22T15:34:08.230935+05:30",
   "u:c6f9ec4120bbfc69": "2026-12-22T22:04:10.438961+05:30",
+  "u:e4879219224ff285": "2026-12-26T09:33:15.187632+05:30",
   "u:ebe397d0e74181c0": "2026-12-22T09:05:31.505724+05:30",
   "u:f0415257a2540f66": "2026-12-23T22:33:34.606595+05:30",
   "u:f3a78e5d02155393": "2026-12-25T21:01:43.835414+05:30",
@@ -716,11 +743,9 @@
   ]
  },
  "whatsapp": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "sent": [
-   0,
-   1,
-   2
+   0
   ]
  }
 }

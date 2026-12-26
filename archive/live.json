@@ -390,5 +390,19 @@
   "emoji": "🔒",
   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
   "source": "The Record"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-26T09:31:17.676749+05:30",
+  "headline": "Police Arrest Five Suspects in ₹1.40 Crore Digital Arrest Scam",
+  "simple": "Scammers posing as security officials kept a retired manager under digital house arrest for 13 days. They tricked him into transferring ₹1.40 crore to mule accounts. Police have since arrested five suspects connected to the scheme.",
+  "how": "Scammers used foreign virtual numbers on WhatsApp to impersonate officers, threatened the victim with arrest over fake terror links, and forced him to transfer funds to mule bank accounts.",
+  "resolution": "Police arrested five suspects, recovered ₹90,000 cash and six phones, and are tracing the bank and cryptocurrency transactions.",
+  "status": "Unknown",
+  "status_label": null,
+  "category": "Scam",
+  "emoji": "🎣",
+  "url": "https://the420.in/retired-insurance-manager-kept-under-digital-arrest-for-13-days-loses-%e2%82%b91-40-crore/",
+  "source": "The420.in"
  }
 ]
