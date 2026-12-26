@@ -418,5 +418,19 @@
   "emoji": "🔓",
   "url": "https://the420.in/indian-banks-cyber-incidents-2026/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-26T16:01:05.537907+05:30",
+  "headline": "Jio Payments Bank loses ₹3.63 crore in third-party software breach",
+  "simple": "Hackers compromised an outsourced software company used by Jio Payments Bank. They made 110 unauthorized transfers totaling ₹3.63 crore to bank accounts. Police have frozen about ₹68 lakh while investigating.",
+  "how": "Hackers compromised an outsourced software company's system connected to the bank's network, then transferred funds from virtual accounts.",
+  "resolution": "The affected computer system was shut down to stop transfers, and police froze around ₹68 lakh in linked accounts.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://the420.in/jio-payments-bank-cyber-fraud-attack/",
+  "source": "The420.in"
  }
 ]

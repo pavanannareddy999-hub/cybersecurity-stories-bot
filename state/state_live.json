@@ -438,6 +438,24 @@
    "status": "Unknown",
    "type": "news",
    "url": "https://the420.in/indian-banks-cyber-incidents-2026/"
+  },
+  {
+   "advice": [
+    "Monitor bank accounts regularly for unauthorized activity",
+    "Report suspicious transactions to your bank immediately"
+   ],
+   "category": "Breach",
+   "date": "2026-12-26T16:01:05.537907+05:30",
+   "emoji": "🔓",
+   "headline": "Jio Payments Bank loses ₹3.63 crore in third-party software breach",
+   "personal_data_exposed": false,
+   "resolution": "The affected computer system was shut down to stop transfers, and police froze around ₹68 lakh in linked accounts.",
+   "score": 17.63,
+   "simple": "Hackers compromised an outsourced software company used by Jio Payments Bank. They made 110 unauthorized transfers totaling ₹3.63 crore to bank accounts. Police have frozen about ₹68 lakh while investigating.",
+   "source": "The420.in",
+   "status": "Contained",
+   "type": "news",
+   "url": "https://the420.in/jio-payments-bank-cyber-fraud-attack/"
   }
  ],
  "incidents": {
@@ -503,6 +521,13 @@
    "message_id": 23,
    "posted_at": "2026-12-23T15:25:25.964220+05:30",
    "status": "Ongoing"
+  },
+  "jio-payments-bank|breach": {
+   "has_resolution": true,
+   "headline": "Jio Payments Bank loses ₹3.63 crore in third-party software breach",
+   "message_id": 45,
+   "posted_at": "2026-12-26T16:01:05.537907+05:30",
+   "status": "Contained"
   },
   "kfc-japan|breach": {
    "has_resolution": true,
@@ -638,8 +663,8 @@
    },
    {
     "at": "2026-12-26T15:46:23.711546+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -680,6 +705,7 @@
   "t:335176f27a0c40ca": "2026-12-26T13:02:11.240140+05:30",
   "t:34edd57d0e7deedb": "2026-12-22T12:33:28.557974+05:30",
   "t:422a023f72e29a86": "2026-12-23T15:28:44.009715+05:30",
+  "t:4258b0d96e9c3ec9": "2026-12-26T16:02:06.464929+05:30",
   "t:4a49c875ab21b07d": "2026-12-23T09:33:12.765519+05:30",
   "t:51cf94e2f6e64aaf": "2026-12-26T09:33:15.187632+05:30",
   "t:5219a49e2dae13f3": "2026-12-23T12:33:05.093208+05:30",
@@ -742,6 +768,7 @@
   "u:c3ce35964ece8d28": "2026-12-22T17:34:17.493600+05:30",
   "u:c52efbc345c7144e": "2026-12-22T15:34:08.230935+05:30",
   "u:c6f9ec4120bbfc69": "2026-12-22T22:04:10.438961+05:30",
+  "u:d3b8d4a6346e34ee": "2026-12-26T16:02:06.464929+05:30",
   "u:e4879219224ff285": "2026-12-26T09:33:15.187632+05:30",
   "u:ebe397d0e74181c0": "2026-12-22T09:05:31.505724+05:30",
   "u:f0415257a2540f66": "2026-12-23T22:33:34.606595+05:30",
