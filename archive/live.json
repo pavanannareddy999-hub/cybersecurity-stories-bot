@@ -518,5 +518,19 @@
   "emoji": "🔓",
   "url": "https://the420.in/wordpress-cyberattack-university-firewall-plugin-exploitation/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-26T22:01:07.856842+05:30",
+  "headline": "Nexi Data Breach Exposes Card Info from 42,000 Transactions",
+  "simple": "Italian payments group Nexi suffered a cyber breach exposing card details from about 42,000 transactions. A small number of CVV numbers and contact details were also accessed. Nexi contained the incident, boosted fraud monitoring, and notified affected users and authorities.",
+  "how": null,
+  "resolution": "Nexi implemented containment measures, strengthened fraud monitoring controls, and notified affected customers, payment networks, and authorities.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://the420.in/nexi-data-breach-payment-card-exposure/",
+  "source": "The420.in"
  }
 ]

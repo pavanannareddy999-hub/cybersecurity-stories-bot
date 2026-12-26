@@ -474,6 +474,24 @@
    "status": "Unknown",
    "type": "news",
    "url": "https://the420.in/wordpress-cyberattack-university-firewall-plugin-exploitation/"
+  },
+  {
+   "advice": [
+    "Monitor your accounts for suspicious or unauthorized payment activity",
+    "Report any unfamiliar transaction to your card-issuing bank immediately"
+   ],
+   "category": "Breach",
+   "date": "2026-12-26T22:01:07.856842+05:30",
+   "emoji": "🔓",
+   "headline": "Nexi Data Breach Exposes Card Info from 42,000 Transactions",
+   "personal_data_exposed": true,
+   "resolution": "Nexi implemented containment measures, strengthened fraud monitoring controls, and notified affected customers, payment networks, and authorities.",
+   "score": 9.18,
+   "simple": "Italian payments group Nexi suffered a cyber breach exposing card details from about 42,000 transactions. A small number of CVV numbers and contact details were also accessed. Nexi contained the incident, boosted fraud monitoring, and notified affected users and authorities.",
+   "source": "The420.in",
+   "status": "Contained",
+   "type": "news",
+   "url": "https://the420.in/nexi-data-breach-payment-card-exposure/"
   }
  ],
  "incidents": {
@@ -580,6 +598,13 @@
    "headline": "Nestlé data breach exposes 1 million accounts",
    "message_id": 10,
    "posted_at": "2026-12-22T12:31:51.537195+05:30",
+   "status": "Contained"
+  },
+  "nexi|breach": {
+   "has_resolution": true,
+   "headline": "Nexi Data Breach Exposes Card Info from 42,000 Transactions",
+   "message_id": 49,
+   "posted_at": "2026-12-26T22:01:07.856842+05:30",
    "status": "Contained"
   },
   "nhg-health|breach": {
@@ -712,8 +737,8 @@
    },
    {
     "at": "2026-12-26T21:55:38.720557+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    }
   ]
@@ -732,11 +757,13 @@
   "t:414fd551b94855e1": "2026-12-26T20:02:02.794588+05:30",
   "t:422a023f72e29a86": "2026-12-23T15:28:44.009715+05:30",
   "t:4258b0d96e9c3ec9": "2026-12-26T16:02:06.464929+05:30",
+  "t:42a5961ab1b0b23b": "2026-12-26T22:03:55.562543+05:30",
   "t:4a49c875ab21b07d": "2026-12-23T09:33:12.765519+05:30",
   "t:51cf94e2f6e64aaf": "2026-12-26T09:33:15.187632+05:30",
   "t:5219a49e2dae13f3": "2026-12-23T12:33:05.093208+05:30",
   "t:5232687f6f4b1f0b": "2026-12-23T15:26:10.834378+05:30",
   "t:556102b2aed7a665": "2026-12-21T22:02:36.730700+05:30",
+  "t:62a7e2de3499ab20": "2026-12-26T22:03:55.562599+05:30",
   "t:6ed03af7ed711604": "2026-12-22T15:34:08.230935+05:30",
   "t:789060b81a579626": "2026-12-25T17:31:57.660156+05:30",
   "t:8210b0b6427f2042": "2026-12-25T16:33:06.478523+05:30",
@@ -753,6 +780,7 @@
   "t:cdcc0f92eac9042d": "2026-12-24T16:05:59.299937+05:30",
   "t:ce23428e47be3ca8": "2026-12-23T22:33:34.606595+05:30",
   "t:d8675808d1ad0865": "2026-12-22T12:35:13.338219+05:30",
+  "t:e331003ec78a589b": "2026-12-26T22:01:17.729629+05:30",
   "t:eba2a7bac916da01": "2026-12-22T17:34:17.493600+05:30",
   "t:eff80c9f54c4a027": "2026-12-23T12:35:05.872533+05:30",
   "t:f9687f1cd56a5621": "2026-12-21T18:38:36.979061+05:30",
@@ -760,6 +788,7 @@
   "t:fd3308c1fb7458a0": "2026-12-22T12:01:48.946489+05:30",
   "t:fea749c89486e474": "2026-12-22T22:04:10.438961+05:30",
   "t:fee03b613b7673aa": "2026-12-25T12:32:22.618039+05:30",
+  "u:0a28b8bbcc721244": "2026-12-26T22:03:55.562543+05:30",
   "u:0b26df75a678c5dc": "2026-12-23T09:34:48.470991+05:30",
   "u:0ed86ecf8ca835af": "2026-12-24T13:02:20.988205+05:30",
   "u:18188120ea97e272": "2026-12-23T12:35:05.872586+05:30",
@@ -778,6 +807,7 @@
   "u:5703e5c62c6a3ed6": "2026-12-25T21:02:27.588881+05:30",
   "u:593676d2d1edcb6d": "2026-12-25T12:32:22.618039+05:30",
   "u:68aedcf4a1cb4282": "2026-12-24T16:04:03.667677+05:30",
+  "u:6ece24ba78ad7f1a": "2026-12-26T22:03:55.562599+05:30",
   "u:7c2b40ead5c15218": "2026-12-23T15:26:10.834378+05:30",
   "u:7d1ff6ad007413a5": "2026-12-26T13:02:11.240140+05:30",
   "u:7fa03dfe2e5f7c45": "2026-12-23T12:35:05.872533+05:30",
@@ -795,6 +825,7 @@
   "u:c3ce35964ece8d28": "2026-12-22T17:34:17.493600+05:30",
   "u:c52efbc345c7144e": "2026-12-22T15:34:08.230935+05:30",
   "u:c6f9ec4120bbfc69": "2026-12-22T22:04:10.438961+05:30",
+  "u:d372a95f084ee475": "2026-12-26T22:01:17.729629+05:30",
   "u:d3b8d4a6346e34ee": "2026-12-26T16:02:06.464929+05:30",
   "u:e4879219224ff285": "2026-12-26T09:33:15.187632+05:30",
   "u:ebe397d0e74181c0": "2026-12-22T09:05:31.505724+05:30",
