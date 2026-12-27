@@ -839,8 +839,8 @@
    },
    {
     "at": "2026-12-27T20:00:00+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "stats"
    },
    {
