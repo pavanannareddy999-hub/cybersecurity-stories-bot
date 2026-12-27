@@ -807,78 +807,60 @@
   }
  },
  "plan": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "slots": [
    {
-    "at": "2026-12-27T07:30:00+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2026-12-28T07:30:00+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "tip"
    },
    {
-    "at": "2026-12-27T08:50:44.366495+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2026-12-28T10:19:56.863957+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "news"
    },
    {
-    "at": "2026-12-27T12:34:34.700565+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2026-12-28T11:55:55.330911+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "news"
    },
    {
-    "at": "2026-12-27T13:03:55.541332+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2026-12-28T12:06:08.156039+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "alert"
    },
    {
-    "at": "2026-12-27T15:51:21.087861+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2026-12-28T16:08:40.907104+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "news"
    },
    {
-    "at": "2026-12-27T17:56:43.638622+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2026-12-28T16:10:28.536514+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "alert"
    },
    {
-    "at": "2026-12-27T18:40:27.966494+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2026-12-28T17:26:55.681527+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "news"
    },
    {
-    "at": "2026-12-27T19:00:00+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2026-12-28T19:00:00+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "history"
    },
    {
-    "at": "2026-12-27T19:00:00+05:30",
-    "status": "done",
-    "tries": 1,
-    "type": "video"
-   },
-   {
-    "at": "2026-12-27T20:00:00+05:30",
-    "status": "done",
-    "tries": 1,
-    "type": "stats"
-   },
-   {
-    "at": "2026-12-27T20:30:00+05:30",
-    "status": "done",
-    "tries": 1,
-    "type": "roundup"
-   },
-   {
-    "at": "2026-12-27T21:43:17.365761+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2026-12-28T21:18:18.776104+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "news"
    }
   ]
