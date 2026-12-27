@@ -660,5 +660,19 @@
   "emoji": "🔓",
   "url": "https://the420.in/cyberattack-on-electrolux-australian-online-stores-may-have-exposed-18000-customers/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-27T22:01:37.729487+05:30",
+  "headline": "Rogers warns internet and TV customers of data breach",
+  "simple": "Canadian telecom company Rogers suffered a data breach after an unauthorized party accessed an internal customer support system. Exposed information includes names, addresses, emails, phone numbers, and account numbers. Rogers stated passwords and financial data were not exposed.",
+  "how": null,
+  "resolution": "Rogers secured the affected platform immediately, notified law enforcement, and began contacting impacted customers.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+  "source": "BleepingComputer"
  }
 ]

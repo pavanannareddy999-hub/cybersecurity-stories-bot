@@ -566,6 +566,25 @@
    "status": "Contained",
    "type": "news",
    "url": "https://the420.in/cyberattack-on-electrolux-australian-online-stores-may-have-exposed-18000-customers/"
+  },
+  {
+   "advice": [
+    "Watch out for phishing emails or calls claiming to be from Rogers.",
+    "Use strong, unique passwords for online accounts.",
+    "Update your account security questions regularly."
+   ],
+   "category": "Breach",
+   "date": "2026-12-27T22:01:37.729487+05:30",
+   "emoji": "🔓",
+   "headline": "Rogers warns internet and TV customers of data breach",
+   "personal_data_exposed": true,
+   "resolution": "Rogers secured the affected platform immediately, notified law enforcement, and began contacting impacted customers.",
+   "score": 10.96,
+   "simple": "Canadian telecom company Rogers suffered a data breach after an unauthorized party accessed an internal customer support system. Exposed information includes names, addresses, emails, phone numbers, and account numbers. Rogers stated passwords and financial data were not exposed.",
+   "source": "BleepingComputer",
+   "status": "Contained",
+   "type": "news",
+   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
   }
  ],
  "incidents": {
@@ -716,6 +735,13 @@
    "posted_at": "2026-12-25T12:31:17.611195+05:30",
    "status": "Contained"
   },
+  "rogers|breach": {
+   "has_resolution": true,
+   "headline": "Rogers warns internet and TV customers of data breach",
+   "message_id": 60,
+   "posted_at": "2026-12-27T22:01:37.729487+05:30",
+   "status": "Contained"
+  },
   "scylladb|breach": {
    "has_resolution": true,
    "headline": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
@@ -851,8 +877,8 @@
    },
    {
     "at": "2026-12-27T21:43:17.365761+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    }
   ]
@@ -880,6 +906,7 @@
   "t:556102b2aed7a665": "2026-12-21T22:02:36.730700+05:30",
   "t:62a7e2de3499ab20": "2026-12-26T22:03:55.562599+05:30",
   "t:6ed03af7ed711604": "2026-12-22T15:34:08.230935+05:30",
+  "t:6f477812624fb9a5": "2026-12-27T22:02:08.094053+05:30",
   "t:789060b81a579626": "2026-12-25T17:31:57.660156+05:30",
   "t:8210b0b6427f2042": "2026-12-25T16:33:06.478523+05:30",
   "t:831e5e02e303eaa8": "2026-12-27T13:02:40.377966+05:30",
@@ -890,6 +917,7 @@
   "t:9f6186530b4cf37e": "2026-12-24T13:02:20.988205+05:30",
   "t:a403ff192efe275a": "2026-12-24T18:33:16.044093+05:30",
   "t:a6ebc506ef5e6c25": "2026-12-23T09:34:48.470991+05:30",
+  "t:ad1d4603fe49e624": "2026-12-27T22:03:22.063784+05:30",
   "t:b5d5f34c3cd77112": "2026-12-23T18:32:49.595155+05:30",
   "t:c1d48053a9e51db4": "2026-12-24T22:02:06.869015+05:30",
   "t:c42ec05543dd1fd4": "2026-12-25T17:33:23.759795+05:30",
@@ -909,10 +937,12 @@
   "u:0a28b8bbcc721244": "2026-12-26T22:03:55.562543+05:30",
   "u:0b26df75a678c5dc": "2026-12-23T09:34:48.470991+05:30",
   "u:0ed86ecf8ca835af": "2026-12-24T13:02:20.988205+05:30",
+  "u:15df759c584b69f4": "2026-12-27T22:03:22.063784+05:30",
   "u:18188120ea97e272": "2026-12-23T12:35:05.872586+05:30",
   "u:18ad2b21c164a4b1": "2026-12-22T22:05:35.695131+05:30",
   "u:1b78592eec24db81": "2026-12-22T12:35:13.338219+05:30",
   "u:27c573c5e7698b5e": "2026-12-24T18:33:16.044093+05:30",
+  "u:292db58bfe496470": "2026-12-27T22:02:08.094053+05:30",
   "u:29957b06a03ef750": "2026-12-27T09:05:28.980014+05:30",
   "u:3230af116a7ad80d": "2026-12-25T21:01:23.388318+05:30",
   "u:3e387395b4bde4af": "2026-12-23T13:31:22.493093+05:30",
