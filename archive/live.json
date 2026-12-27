@@ -560,5 +560,19 @@
   "emoji": "🔓",
   "url": "https://the420.in/%e2%82%b913-96-crore-stolen-through-187-transactions-by-hacking-banking-systems-17-arrested-in-central-bank-cyber-fraud-case/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-27T16:01:20.777904+05:30",
+  "headline": "South Korea's Yonsei University suffers major data breach exposing national IDs",
+  "simple": "South Korea's Yonsei University suffered a cyberattack that exposed sensitive student and staff data. The leaked information includes national identification numbers, bank accounts, and military records. The school isolated affected servers and asked police to investigate.",
+  "how": null,
+  "resolution": "The university isolated affected servers, blocked suspicious IP addresses, increased system monitoring, and reported the incident to police and data protection authorities.",
+  "status": "Unknown",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://the420.in/yonsei-university-data-breach-leaks-national-ids-bank-accounts-and-military-records/",
+  "source": "The420.in"
  }
 ]
