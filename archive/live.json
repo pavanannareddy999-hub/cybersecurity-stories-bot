@@ -532,5 +532,19 @@
   "emoji": "🔓",
   "url": "https://the420.in/nexi-data-breach-payment-card-exposure/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-27T09:01:20.124789+05:30",
+  "headline": "North Korean hackers compromise Binance employee computers in espionage campaign",
+  "simple": "Hackers compromised the computers of at least five Binance employees over nearly a year, stealing sensitive documents and passwords. The attackers also used AI to build psychological profiles and impersonate people during video calls to trick victims into downloading malware.",
+  "how": "Hackers used pre-recorded video clips during video calls and tricked targets into downloading a file to fix a fake audio problem, which delivered malware onto their computers.",
+  "resolution": "The US Department of Justice announced the seizure of cloud infrastructure used in the operation, though one server remained active temporarily.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://the420.in/ai-chatbots-fuel-cyber-fraud-over-1400-victims-targeted-%e2%82%b93714-crore-in-crypto-stolen/",
+  "source": "The420.in"
  }
 ]
