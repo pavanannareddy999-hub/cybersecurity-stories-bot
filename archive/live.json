@@ -646,5 +646,19 @@
     ]
    ]
   ]
+ },
+ {
+  "type": "news",
+  "date": "2026-12-27T19:31:38.086625+05:30",
+  "headline": "Electrolux Cyberattack May Have Exposed 18,000 Australian Customers",
+  "simple": "Appliance maker Electrolux reported a cyberattack affecting five of its Australian online stores. Attackers misused a third-party supplier's access to put a malicious script on the sites, redirecting visitors to a fake form that collected personal and credit card details.",
+  "how": "Attackers allegedly used access granted to a third-party supplier to place a malicious script on five websites, redirecting shoppers to a fake form asking for personal and card details.",
+  "resolution": "Electrolux removed the malicious script, strengthened website security systems, added safeguards, and increased monitoring while an investigation continues.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://the420.in/cyberattack-on-electrolux-australian-online-stores-may-have-exposed-18000-customers/",
+  "source": "The420.in"
  }
 ]
