@@ -511,6 +511,25 @@
    "status": "Contained",
    "type": "news",
    "url": "https://the420.in/ai-chatbots-fuel-cyber-fraud-over-1400-victims-targeted-%e2%82%b93714-crore-in-crypto-stolen/"
+  },
+  {
+   "advice": [
+    "Never rent out your bank account for commissions",
+    "Report suspicious banking transactions immediately",
+    "Banks should monitor core systems for unauthorized access"
+   ],
+   "category": "Breach",
+   "date": "2026-12-27T13:01:20.574883+05:30",
+   "emoji": "🔓",
+   "headline": "Central Bank of India suffers cyber fraud resulting in Rs 13.96 crore loss",
+   "personal_data_exposed": false,
+   "resolution": "Maharashtra Cyber Police launched an investigation, tracked the financial trail, and arrested 17 suspects.",
+   "score": 18.18,
+   "simple": "Fraudsters compromised the Central Bank of India's banking systems and stole Rs 13.96 crore through 187 unauthorized transactions. Police have arrested 17 suspects so far for using local bank accounts to launder the stolen money.",
+   "source": "The420.in",
+   "status": "Ongoing",
+   "type": "news",
+   "url": "https://the420.in/%e2%82%b913-96-crore-stolen-through-187-transactions-by-hacking-banking-systems-17-arrested-in-central-bank-cyber-fraud-case/"
   }
  ],
  "incidents": {
@@ -534,6 +553,13 @@
    "message_id": 51,
    "posted_at": "2026-12-27T09:01:20.124789+05:30",
    "status": "Contained"
+  },
+  "central-bank-of-india|breach": {
+   "has_resolution": true,
+   "headline": "Central Bank of India suffers cyber fraud resulting in Rs 13.96 crore loss",
+   "message_id": 52,
+   "posted_at": "2026-12-27T13:01:20.574883+05:30",
+   "status": "Ongoing"
   },
   "city-of-omaha|ransomware": {
    "has_resolution": true,
@@ -721,8 +747,8 @@
    },
    {
     "at": "2026-12-27T12:34:34.700565+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -805,6 +831,7 @@
   "t:6ed03af7ed711604": "2026-12-22T15:34:08.230935+05:30",
   "t:789060b81a579626": "2026-12-25T17:31:57.660156+05:30",
   "t:8210b0b6427f2042": "2026-12-25T16:33:06.478523+05:30",
+  "t:831e5e02e303eaa8": "2026-12-27T13:02:40.377966+05:30",
   "t:84db80bb3c976484": "2026-12-27T09:05:28.980014+05:30",
   "t:9275cf4bc73b2083": "2026-12-21T18:13:32.400572+05:30",
   "t:9956ac49f7d590f4": "2026-12-22T09:05:31.505724+05:30",
@@ -867,6 +894,7 @@
   "u:c6f9ec4120bbfc69": "2026-12-22T22:04:10.438961+05:30",
   "u:d372a95f084ee475": "2026-12-26T22:01:17.729629+05:30",
   "u:d3b8d4a6346e34ee": "2026-12-26T16:02:06.464929+05:30",
+  "u:dedcfbcb6272a851": "2026-12-27T13:02:40.377966+05:30",
   "u:e4879219224ff285": "2026-12-26T09:33:15.187632+05:30",
   "u:ebe397d0e74181c0": "2026-12-22T09:05:31.505724+05:30",
   "u:f0415257a2540f66": "2026-12-23T22:33:34.606595+05:30",
@@ -906,7 +934,8 @@
  "whatsapp": {
   "date": "2026-12-27",
   "sent": [
-   0
+   0,
+   1
   ]
  }
 }

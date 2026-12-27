@@ -546,5 +546,19 @@
   "emoji": "🔓",
   "url": "https://the420.in/ai-chatbots-fuel-cyber-fraud-over-1400-victims-targeted-%e2%82%b93714-crore-in-crypto-stolen/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-27T13:01:20.574883+05:30",
+  "headline": "Central Bank of India suffers cyber fraud resulting in Rs 13.96 crore loss",
+  "simple": "Fraudsters compromised the Central Bank of India's banking systems and stole Rs 13.96 crore through 187 unauthorized transactions. Police have arrested 17 suspects so far for using local bank accounts to launder the stolen money.",
+  "how": "The attackers allegedly compromised the core banking system and the secure financial messaging network to execute unauthorized fund transfers.",
+  "resolution": "Maharashtra Cyber Police launched an investigation, tracked the financial trail, and arrested 17 suspects.",
+  "status": "Ongoing",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://the420.in/%e2%82%b913-96-crore-stolen-through-187-transactions-by-hacking-banking-systems-17-arrested-in-central-bank-cyber-fraud-case/",
+  "source": "The420.in"
  }
 ]
