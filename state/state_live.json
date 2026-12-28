@@ -929,60 +929,60 @@
   }
  },
  "plan": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "slots": [
    {
-    "at": "2026-12-28T07:30:00+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2026-12-29T07:30:00+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "tip"
    },
    {
-    "at": "2026-12-28T10:19:56.863957+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2026-12-29T10:32:52.998896+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "news"
    },
    {
-    "at": "2026-12-28T11:55:55.330911+05:30",
-    "status": "done",
-    "tries": 1,
-    "type": "news"
-   },
-   {
-    "at": "2026-12-28T12:06:08.156039+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2026-12-29T12:14:22.238618+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "alert"
    },
    {
-    "at": "2026-12-28T16:08:40.907104+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2026-12-29T12:25:49.100690+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "news"
    },
    {
-    "at": "2026-12-28T16:10:28.536514+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2026-12-29T14:27:17.241451+05:30",
+    "status": "pending",
+    "tries": 0,
+    "type": "news"
+   },
+   {
+    "at": "2026-12-29T16:44:27.482453+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "alert"
    },
    {
-    "at": "2026-12-28T17:26:55.681527+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2026-12-29T17:47:48.373077+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "news"
    },
    {
-    "at": "2026-12-28T19:00:00+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2026-12-29T19:00:00+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "history"
    },
    {
-    "at": "2026-12-28T21:18:18.776104+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2026-12-29T21:10:43.235471+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "news"
    }
   ]
