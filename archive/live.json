@@ -730,5 +730,77 @@
   "emoji": "🚔",
   "url": "https://the420.in/delhi-police-crypto-fraud-fugitive-arrested/",
   "source": "The420.in"
+ },
+ {
+  "type": "history",
+  "date": "2026-12-28T19:01:08.399926+05:30",
+  "headline": "Hackers used bank codes to try stealing nearly US$1 billion from Bangladesh",
+  "simple": "In February 2016, hackers tried to steal nearly US$1 billion from Bangladesh Bank using official network messages. A simple spelling mistake stopped them from getting most of the money.",
+  "how": "Hackers broke into the bank network and installed software to watch worker procedures. Investigators suspected the attackers used malware named Dridex. The hackers stole official credentials used for approving global payment transfers. They sent fake transfer requests to the Federal Reserve Bank of New York while Bangladesh Bank was closed for the weekend. One transfer to Sri Lanka was stopped by Deutsche Bank because the attackers spelled the word Foundation as Fandation.",
+  "resolution": "Security companies FireEye Mandiant and World Informatix investigated the attack. The central bank governor Atiur Rahman resigned from his post on 15 March 2016. A court in the Philippines convicted bank manager Maia Santos Deguito on eight counts of money laundering.",
+  "status": "Unknown",
+  "status_label": "Historical",
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://en.wikipedia.org/wiki/Bangladesh_Bank_robbery",
+  "source": "Wikipedia",
+  "when": "February 2016",
+  "sections": [
+   [
+    "🎬 The background",
+    [
+     "Bangladesh Bank is the central bank of Bangladesh. It keeps foreign money in an account at the Federal Reserve Bank of New York. The bank uses a global financial network called SWIFT to send messages to withdraw or move funds. In 2013, another bank in Bangladesh lost US$250,000 in a similar attack."
+    ]
+   ],
+   [
+    "⏱ What happened",
+    [
+     "In January 2016, malware was installed within the computer network of Bangladesh Bank.",
+     "Between 4 and 5 February 2016, attackers sent 35 false instructions over the SWIFT network to transfer nearly US$1 billion.",
+     "On 5 February 2016, US$81 million entered the banking system of the Philippines.",
+     "On 8 February 2016, Bangladesh Bank asked for payments to be stopped and funds frozen.",
+     "On 15 March 2016, a Philippine Senate hearing began to investigate the money laundering.",
+     "On 10 January 2019, former bank manager Maia Santos Deguito was convicted of money laundering."
+    ]
+   ],
+   [
+    "🛠 How it worked",
+    [
+     "Hackers broke into the bank network and installed software to watch worker procedures. Investigators suspected the attackers used malware named Dridex. The hackers stole official credentials used for approving global payment transfers. They sent fake transfer requests to the Federal Reserve Bank of New York while Bangladesh Bank was closed for the weekend. One transfer to Sri Lanka was stopped by Deutsche Bank because the attackers spelled the word Foundation as Fandation."
+    ]
+   ],
+   [
+    "💥 The damage",
+    [
+     "The attackers successfully transferred US$101 million out of the requested funds. US$20 million went to Sri Lanka and was later recovered. US$81 million went to the Philippines and was moved through casinos, with only US$15 million recovered as of 2025."
+    ]
+   ],
+   [
+    "🔍 How it ended",
+    [
+     "Security companies FireEye Mandiant and World Informatix investigated the attack. The central bank governor Atiur Rahman resigned from his post on 15 March 2016. A court in the Philippines convicted bank manager Maia Santos Deguito on eight counts of money laundering."
+    ]
+   ],
+   [
+    "👤 Who was behind it",
+    [
+     "US prosecutors suspected North Korea-backed criminals, while the FBI charged programmer Park Jin Hyok. CISA attributed the hack to the BeagleBoyz group."
+    ]
+   ],
+   [
+    "📌 Why it made history",
+    [
+     "The event showed how cyber criminals can misuse real bank authorization codes to place orders that look genuine. In response, SWIFT created its Customer Security Programme to help banks protect their networks."
+    ]
+   ],
+   [
+    "✅ What we can learn",
+    [
+     "Watch out for typos in official messages, because spelling errors can reveal fraud.",
+     "Limit who has access to payment systems to stop attackers from stealing login codes.",
+     "Report suspicious network activity quickly before attackers can complete transfer requests."
+    ]
+   ]
+  ]
  }
 ]
