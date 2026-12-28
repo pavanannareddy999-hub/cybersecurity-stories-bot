@@ -811,8 +811,8 @@
   "slots": [
    {
     "at": "2026-12-28T07:30:00+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "tip"
    },
    {
@@ -995,7 +995,8 @@
    "A long passphrase of 4 random words is stronger and easier to remember than a short complex password.",
    "Never share an OTP with anyone, even if they say they are from your bank. Banks never ask for it.",
    "Before clicking a link in an SMS or WhatsApp message, stop and ask: was I expecting this?",
-   "Keep your phone and apps updated. Most updates fix security holes that attackers already know about."
+   "Keep your phone and apps updated. Most updates fix security holes that attackers already know about.",
+   "Install apps only from the official app store, and check the developer name before you tap Install."
   ]
  },
  "whatsapp": {
