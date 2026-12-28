@@ -660,6 +660,25 @@
    "status": "Ongoing",
    "type": "news",
    "url": "https://the420.in/delhi-police-crypto-fraud-fugitive-arrested/"
+  },
+  {
+   "advice": [
+    "Use strong, unique passwords for online banking accounts",
+    "Enable multi-factor authentication on all banking apps",
+    "Monitor bank accounts regularly for suspicious activity"
+   ],
+   "category": "Breach",
+   "date": "2026-12-28T21:31:30.890831+05:30",
+   "emoji": "🔓",
+   "headline": "Axis Bank and Saraswat Bank Hit by Cyber Incidents in India",
+   "personal_data_exposed": false,
+   "resolution": "Axis Bank started an investigation, while Saraswat Bank temporarily paused digital services to add security safeguards.",
+   "score": 13.05,
+   "simple": "Axis Bank and Saraswat Co-operative Bank in India recently detected cyber incidents. Axis Bank reported no disruption to its daily operations, while Saraswat Bank temporarily paused its digital banking services as a safety precaution. Neither bank reported affected customer accounts.",
+   "source": "MediaNama",
+   "status": "Ongoing",
+   "type": "news",
+   "url": "https://www.medianama.com/2026/12/223-ai-cyberattacks-axis-bank-saraswat-co-operative/"
   }
  ],
  "incidents": {
@@ -749,10 +768,10 @@
   },
   "indian-banks|breach": {
    "has_resolution": true,
-   "headline": "Multiple Indian banks face cyber incidents and data exposure risks",
+   "headline": "Axis Bank and Saraswat Bank Hit by Cyber Incidents in India",
    "message_id": 44,
-   "posted_at": "2026-12-26T13:01:07.512168+05:30",
-   "status": "Unknown"
+   "posted_at": "2026-12-28T21:31:30.890831+05:30",
+   "status": "Ongoing"
   },
   "indian-bank|outage": {
    "has_resolution": true,
@@ -962,8 +981,8 @@
    },
    {
     "at": "2026-12-28T21:18:18.776104+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    }
   ]
@@ -997,6 +1016,7 @@
   "t:6f477812624fb9a5": "2026-12-27T22:02:08.094053+05:30",
   "t:75f372e2dd68f221": "2026-12-28T10:35:52.786828+05:30",
   "t:789060b81a579626": "2026-12-25T17:31:57.660156+05:30",
+  "t:7b75057d34f75d98": "2026-12-28T21:34:14.361529+05:30",
   "t:8210b0b6427f2042": "2026-12-25T16:33:06.478523+05:30",
   "t:831e5e02e303eaa8": "2026-12-27T13:02:40.377966+05:30",
   "t:84b1e2e3c535b31a": "2026-12-28T16:39:31.101414+05:30",
@@ -1055,6 +1075,7 @@
   "u:5327d68d4c93fefa": "2026-12-21T18:13:32.400572+05:30",
   "u:54b69be4604413b1": "2026-12-23T15:28:44.009715+05:30",
   "u:5703e5c62c6a3ed6": "2026-12-25T21:02:27.588881+05:30",
+  "u:5723a5401c6d1f72": "2026-12-28T21:34:14.361529+05:30",
   "u:593676d2d1edcb6d": "2026-12-25T12:32:22.618039+05:30",
   "u:68aedcf4a1cb4282": "2026-12-24T16:04:03.667677+05:30",
   "u:6b46b9e53d9e185c": "2026-12-27T16:04:38.327990+05:30",
@@ -1129,7 +1150,8 @@
   "date": "2026-12-28",
   "sent": [
    0,
-   1
+   1,
+   2
   ]
  }
 }

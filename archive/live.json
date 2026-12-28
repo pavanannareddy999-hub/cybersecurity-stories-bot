@@ -802,5 +802,19 @@
     ]
    ]
   ]
+ },
+ {
+  "type": "news",
+  "date": "2026-12-28T21:31:30.890831+05:30",
+  "headline": "Axis Bank and Saraswat Bank Hit by Cyber Incidents in India",
+  "simple": "Axis Bank and Saraswat Co-operative Bank in India recently detected cyber incidents. Axis Bank reported no disruption to its daily operations, while Saraswat Bank temporarily paused its digital banking services as a safety precaution. Neither bank reported affected customer accounts.",
+  "how": null,
+  "resolution": "Axis Bank started an investigation, while Saraswat Bank temporarily paused digital services to add security safeguards.",
+  "status": "Ongoing",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://www.medianama.com/2026/12/223-ai-cyberattacks-axis-bank-saraswat-co-operative/",
+  "source": "MediaNama"
  }
 ]
