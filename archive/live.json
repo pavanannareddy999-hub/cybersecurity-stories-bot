@@ -702,5 +702,19 @@
   "emoji": "🎣",
   "url": "https://the420.in/auraiya-fake-ecommerce-investment-cyber-fraud/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-28T16:31:23.586701+05:30",
+  "headline": "New Zealand telecom Spark suffers cyberattack exposing data of 85,000 users",
+  "simple": "New Zealand telecom Spark suffered a cyberattack exposing personal data of about 85,000 customers. Hackers accessed names, emails, phone numbers, and some home addresses. Spark took its websites offline to contain the threat and added extra security safeguards.",
+  "how": "Suspicious activity was detected on Spark's websites, leading to unauthorized access to customer details. Core systems were not compromised.",
+  "resolution": "Spark contained the threat, added extra security safeguards, brought its websites back online, and notified privacy regulators and affected users.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://the420.in/cyberattack-on-new-zealand-telecom-spark-exposes-data-of-85000-customers/",
+  "source": "The420.in"
  }
 ]
