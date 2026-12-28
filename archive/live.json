@@ -674,5 +674,19 @@
   "emoji": "🔓",
   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
   "source": "BleepingComputer"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-28T10:31:19.460550+05:30",
+  "headline": "Pune Woman Scammed Out of ₹15 Lakh by Fake Officials",
+  "simple": "Scammers impersonating law enforcement and a judge threatened a woman with arrest over a fake money laundering case. They pressured her to sell her gold jewellery and transfer ₹15.13 lakh to a bank account for fake financial verification.",
+  "how": "Fraudsters phoned the victim, pretended to be ED officials and a judge, threatened her with arrest, and instructed her to sell jewellery and wire the proceeds.",
+  "resolution": "The victim filed a complaint with Kalewadi Police, who are now investigating the bank accounts used in the transfers.",
+  "status": "Ongoing",
+  "status_label": null,
+  "category": "Scam",
+  "emoji": "🎣",
+  "url": "https://the420.in/pune-fake-ed-digital-arrest-scam/",
+  "source": "The420.in"
  }
 ]
