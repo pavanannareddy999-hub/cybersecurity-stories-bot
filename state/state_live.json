@@ -641,6 +641,25 @@
    "status": "Contained",
    "type": "news",
    "url": "https://the420.in/cyberattack-on-new-zealand-telecom-spark-exposes-data-of-85000-customers/"
+  },
+  {
+   "advice": [
+    "Be suspicious of investment tips from strangers on social media",
+    "Never transfer money to unfamiliar cryptocurrency platforms",
+    "Verify investment websites and platforms before sending funds"
+   ],
+   "category": "Arrest",
+   "date": "2026-12-28T17:31:26.869709+05:30",
+   "emoji": "🚔",
+   "headline": "Delhi Police Arrests Suspect in ₹6 Crore Crypto Scam Network",
+   "personal_data_exposed": false,
+   "resolution": "Police tracked transactions to bank accounts linked to the suspect, arrested him in Jaipur, and are continuing their investigation to find remaining suspects.",
+   "score": 10.69,
+   "simple": "Delhi Police arrested a suspect linked to a fake cryptocurrency investment scam that cheated a senior journalist out of ₹40.59 lakh. Investigators found the suspect helped set up bank accounts tied to roughly ₹6 crore in total cyber fraud.",
+   "source": "The420.in",
+   "status": "Ongoing",
+   "type": "news",
+   "url": "https://the420.in/delhi-police-crypto-fraud-fugitive-arrested/"
   }
  ],
  "incidents": {
@@ -692,6 +711,13 @@
    "message_id": 6,
    "posted_at": "2026-12-21T22:01:18.184165+05:30",
    "status": "Contained"
+  },
+  "delhi-police-crypto-fraud|arrest": {
+   "has_resolution": true,
+   "headline": "Delhi Police Arrests Suspect in ₹6 Crore Crypto Scam Network",
+   "message_id": 65,
+   "posted_at": "2026-12-28T17:31:26.869709+05:30",
+   "status": "Ongoing"
   },
   "electrolux|breach": {
    "has_resolution": true,
@@ -924,8 +950,8 @@
    },
    {
     "at": "2026-12-28T17:26:55.681527+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -955,6 +981,7 @@
   "t:2570854c877a51ec": "2026-12-21T19:04:05.255483+05:30",
   "t:335176f27a0c40ca": "2026-12-26T13:02:11.240140+05:30",
   "t:34edd57d0e7deedb": "2026-12-22T12:33:28.557974+05:30",
+  "t:35616f8159417cde": "2026-12-28T17:34:24.224528+05:30",
   "t:35976b5d5911170b": "2026-12-27T16:04:38.327990+05:30",
   "t:414fd551b94855e1": "2026-12-26T20:02:02.794588+05:30",
   "t:422a023f72e29a86": "2026-12-23T15:28:44.009715+05:30",
@@ -993,6 +1020,7 @@
   "t:ce23428e47be3ca8": "2026-12-23T22:33:34.606595+05:30",
   "t:d4502eed50b5672e": "2026-12-28T16:39:15.463061+05:30",
   "t:d8675808d1ad0865": "2026-12-22T12:35:13.338219+05:30",
+  "t:db0032744703d9f3": "2026-12-28T17:32:09.040496+05:30",
   "t:e331003ec78a589b": "2026-12-26T22:01:17.729629+05:30",
   "t:eba2a7bac916da01": "2026-12-22T17:34:17.493600+05:30",
   "t:eff80c9f54c4a027": "2026-12-23T12:35:05.872533+05:30",
@@ -1016,6 +1044,7 @@
   "u:29957b06a03ef750": "2026-12-27T09:05:28.980014+05:30",
   "u:3230af116a7ad80d": "2026-12-25T21:01:23.388318+05:30",
   "u:3605c255e1b92c38": "2026-12-28T16:41:27.092856+05:30",
+  "u:3b0a167c69a92c51": "2026-12-28T17:34:24.224528+05:30",
   "u:3e387395b4bde4af": "2026-12-23T13:31:22.493093+05:30",
   "u:46dc739debafc462": "2026-12-24T16:05:59.299937+05:30",
   "u:4881b4529be49bc3": "2026-12-28T16:39:15.463061+05:30",
@@ -1038,6 +1067,7 @@
   "u:85c5863f82cc158f": "2026-12-27T19:33:39.522524+05:30",
   "u:8702da20e54e6992": "2026-12-24T08:29:08.844186+05:30",
   "u:8eebb84131886928": "2026-12-21T18:38:36.979061+05:30",
+  "u:8f8396e16e298333": "2026-12-28T17:32:09.040496+05:30",
   "u:914d816afe52f4d8": "2026-12-25T16:33:06.478523+05:30",
   "u:93b180fd5bcfcafc": "2026-12-25T17:31:57.660156+05:30",
   "u:a040a378fbcbfaad": "2026-12-28T12:05:30.725960+05:30",

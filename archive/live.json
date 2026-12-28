@@ -716,5 +716,19 @@
   "emoji": "🔓",
   "url": "https://the420.in/cyberattack-on-new-zealand-telecom-spark-exposes-data-of-85000-customers/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-28T17:31:26.869709+05:30",
+  "headline": "Delhi Police Arrests Suspect in ₹6 Crore Crypto Scam Network",
+  "simple": "Delhi Police arrested a suspect linked to a fake cryptocurrency investment scam that cheated a senior journalist out of ₹40.59 lakh. Investigators found the suspect helped set up bank accounts tied to roughly ₹6 crore in total cyber fraud.",
+  "how": "Scammers approached a victim on social media posing as a Singapore-based woman, convincing him to invest in a fake crypto platform and transfer money across multiple bank accounts.",
+  "resolution": "Police tracked transactions to bank accounts linked to the suspect, arrested him in Jaipur, and are continuing their investigation to find remaining suspects.",
+  "status": "Ongoing",
+  "status_label": null,
+  "category": "Arrest",
+  "emoji": "🚔",
+  "url": "https://the420.in/delhi-police-crypto-fraud-fugitive-arrested/",
+  "source": "The420.in"
  }
 ]
