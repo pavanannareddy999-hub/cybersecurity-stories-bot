@@ -858,5 +858,19 @@
   "emoji": "🔒",
   "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
   "source": "SecurityWeek"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-29T17:59:19.840277+05:30",
+  "headline": "The Indian Express discloses data breach exposing user emails and phone numbers",
+  "simple": "Hackers gained unauthorized access to an application programming interface (API) used by The Indian Express, exposing reader email addresses and phone numbers. The company has since fixed the security flaw and notified affected users.",
+  "how": "An unauthorized party gained access to one of the publication's application programming interfaces (APIs).",
+  "resolution": "The company fixed the vulnerability, added security guardrails, and informed CERT.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://www.medianama.com/2026/12/223-indian-express-data-breach-users-exposed/",
+  "source": "MediaNama"
  }
 ]

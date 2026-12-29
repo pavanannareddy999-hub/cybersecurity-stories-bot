@@ -735,6 +735,24 @@
    "status": "Contained",
    "type": "news",
    "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
+  },
+  {
+   "advice": [
+    "Beware of phishing links sent to your email or phone",
+    "Never share your one-time passwords (OTPs) with anyone"
+   ],
+   "category": "Breach",
+   "date": "2026-12-29T17:59:19.840277+05:30",
+   "emoji": "🔓",
+   "headline": "The Indian Express discloses data breach exposing user emails and phone numbers",
+   "personal_data_exposed": true,
+   "resolution": "The company fixed the vulnerability, added security guardrails, and informed CERT.",
+   "score": 17.11,
+   "simple": "Hackers gained unauthorized access to an application programming interface (API) used by The Indian Express, exposing reader email addresses and phone numbers. The company has since fixed the security flaw and notified affected users.",
+   "source": "MediaNama",
+   "status": "Contained",
+   "type": "news",
+   "url": "https://www.medianama.com/2026/12/223-indian-express-data-breach-users-exposed/"
   }
  ],
  "incidents": {
@@ -849,6 +867,13 @@
    "message_id": 23,
    "posted_at": "2026-12-23T15:25:25.964220+05:30",
    "status": "Ongoing"
+  },
+  "indian-express|breach": {
+   "has_resolution": true,
+   "headline": "The Indian Express discloses data breach exposing user emails and phone numbers",
+   "message_id": 73,
+   "posted_at": "2026-12-29T17:59:19.840277+05:30",
+   "status": "Contained"
   },
   "jio-payments-bank|breach": {
    "has_resolution": true,
@@ -1046,8 +1071,8 @@
    },
    {
     "at": "2026-12-29T17:47:48.373077+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -1096,6 +1121,7 @@
   "t:75f372e2dd68f221": "2026-12-28T10:35:52.786828+05:30",
   "t:789060b81a579626": "2026-12-25T17:31:57.660156+05:30",
   "t:7b75057d34f75d98": "2026-12-28T21:34:14.361529+05:30",
+  "t:7be9aa2b5c61f23b": "2026-12-29T18:03:50.620963+05:30",
   "t:8210b0b6427f2042": "2026-12-25T16:33:06.478523+05:30",
   "t:831e5e02e303eaa8": "2026-12-27T13:02:40.377966+05:30",
   "t:8452ad96250b3963": "2026-12-29T13:02:52.312279+05:30",
@@ -1157,6 +1183,7 @@
   "u:5703e5c62c6a3ed6": "2026-12-25T21:02:27.588881+05:30",
   "u:5723a5401c6d1f72": "2026-12-28T21:34:14.361529+05:30",
   "u:593676d2d1edcb6d": "2026-12-25T12:32:22.618039+05:30",
+  "u:6870e2a1e4037011": "2026-12-29T18:03:50.620963+05:30",
   "u:68aedcf4a1cb4282": "2026-12-24T16:04:03.667677+05:30",
   "u:6b46b9e53d9e185c": "2026-12-27T16:04:38.327990+05:30",
   "u:6c09d955bc21d94a": "2026-12-28T16:39:31.101414+05:30",
