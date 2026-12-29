@@ -816,5 +816,19 @@
   "emoji": "🔓",
   "url": "https://www.medianama.com/2026/12/223-ai-cyberattacks-axis-bank-saraswat-co-operative/",
   "source": "MediaNama"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-29T11:01:07.057148+05:30",
+  "headline": "CERT-In warns of actively exploited Apple security flaws",
+  "simple": "India's cybersecurity agency CERT-In warned of security flaws in Apple devices, with one flaw already being used in attacks. Unpatched iPhones, iPads, and Macs can be compromised if users visit dangerous websites. Apple has released updates to fix these issues.",
+  "how": "Attackers can trick users into visiting malicious web pages to run unauthorized code, steal sensitive data, and bypass security rules on unpatched Apple devices.",
+  "resolution": "CERT-In advised individuals and organizations to immediately install the latest software updates released by Apple.",
+  "status": "Patched",
+  "status_label": null,
+  "category": "Vulnerability",
+  "emoji": "🐞",
+  "url": "https://the420.in/cert-in-apple-security-vulnerability-warning/",
+  "source": "The420.in"
  }
 ]

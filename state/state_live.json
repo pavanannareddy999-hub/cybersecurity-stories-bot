@@ -679,9 +679,34 @@
    "status": "Ongoing",
    "type": "news",
    "url": "https://www.medianama.com/2026/12/223-ai-cyberattacks-axis-bank-saraswat-co-operative/"
+  },
+  {
+   "advice": [
+    "Update iPhones, iPads, and Macs to the latest OS versions immediately.",
+    "Check device settings regularly to apply new security updates."
+   ],
+   "category": "Vulnerability",
+   "date": "2026-12-29T11:01:07.057148+05:30",
+   "emoji": "🐞",
+   "headline": "CERT-In warns of actively exploited Apple security flaws",
+   "personal_data_exposed": false,
+   "resolution": "CERT-In advised individuals and organizations to immediately install the latest software updates released by Apple.",
+   "score": 15.65,
+   "simple": "India's cybersecurity agency CERT-In warned of security flaws in Apple devices, with one flaw already being used in attacks. Unpatched iPhones, iPads, and Macs can be compromised if users visit dangerous websites. Apple has released updates to fix these issues.",
+   "source": "The420.in",
+   "status": "Patched",
+   "type": "news",
+   "url": "https://the420.in/cert-in-apple-security-vulnerability-warning/"
   }
  ],
  "incidents": {
+  "apple|vulnerability": {
+   "has_resolution": true,
+   "headline": "CERT-In warns of actively exploited Apple security flaws",
+   "message_id": 70,
+   "posted_at": "2026-12-29T11:01:07.057148+05:30",
+   "status": "Patched"
+  },
   "asic|outage": {
    "has_resolution": true,
    "headline": "Australia's financial regulator to pause online portals over cyber threats",
@@ -939,8 +964,8 @@
    },
    {
     "at": "2026-12-29T10:32:52.998896+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -1011,6 +1036,7 @@
   "t:5219a49e2dae13f3": "2026-12-23T12:33:05.093208+05:30",
   "t:5232687f6f4b1f0b": "2026-12-23T15:26:10.834378+05:30",
   "t:556102b2aed7a665": "2026-12-21T22:02:36.730700+05:30",
+  "t:58aaec349b9cf6db": "2026-12-29T11:02:18.343043+05:30",
   "t:62a7e2de3499ab20": "2026-12-26T22:03:55.562599+05:30",
   "t:6ed03af7ed711604": "2026-12-22T15:34:08.230935+05:30",
   "t:6f477812624fb9a5": "2026-12-27T22:02:08.094053+05:30",
@@ -1096,6 +1122,7 @@
   "u:a6c43603ba6c6b2d": "2026-12-25T10:33:16.550130+05:30",
   "u:ac11d2e0bffb956d": "2026-12-23T12:33:05.093208+05:30",
   "u:b4965a26e3408e67": "2026-12-23T18:32:49.595155+05:30",
+  "u:b87b7cc24b26a31c": "2026-12-29T11:02:18.343043+05:30",
   "u:b9d9c486e71100c7": "2026-12-25T17:33:23.759795+05:30",
   "u:bd2b840853938621": "2026-12-22T12:33:28.557974+05:30",
   "u:bee8841d11eb4411": "2026-12-23T09:33:12.765519+05:30",
@@ -1148,11 +1175,9 @@
   ]
  },
  "whatsapp": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "sent": [
-   0,
-   1,
-   2
+   0
   ]
  }
 }
