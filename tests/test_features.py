@@ -219,5 +219,22 @@ class SiteTests(Base):
         self.assertIn("safe(", html)  # javascript: links are neutralised client-side
 
 
+class LowPostsTests(Base):
+    def test_one_private_alert_on_a_thin_day(self):
+        tg = DryRunTelegram(self.tmp / "out")
+        plan = {"slots": [{"type": t, "status": st} for t, st in
+                          (("tip", "done"), ("news", "done"), ("alert", "done"), ("news", "missed"))]}
+        late = datetime(2026, 12, 29, 23, 0, tzinfo=IST)
+        main.check_low_posts(plan, tg, "me", late.replace(hour=22))
+        self.assertEqual(tg.sent, [])
+        main.check_low_posts(plan, tg, "me", late)
+        main.check_low_posts(plan, tg, "me", late)
+        self.assertEqual(len(tg.sent), 1)
+        self.assertIn("Only 2 post", str(tg.sent[0]))
+        plan = {"slots": [{"type": "news", "status": "done"}] * 3}
+        main.check_low_posts(plan, tg, "me", late)
+        self.assertEqual(len(tg.sent), 1)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

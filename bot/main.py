@@ -135,6 +135,20 @@ def dispatch(kind: str, state, tg, chat, admin_chat, now) -> bool:
     raise ValueError(f"unknown post type: {kind}")
 
 
+MIN_POSTS_PER_DAY = 3
+
+
+def check_low_posts(plan: dict, tg, admin_chat, now: datetime) -> None:
+    """From 23:00 IST, once a day: tell the owner privately when the channel had a thin day."""
+    if now.hour < 23 or plan.get("low_alert"):
+        return
+    # "alert" slots count as done even when there was nothing to warn about, so they are left out
+    n = sum(s["status"] == "done" and s["type"] != "alert" for s in plan["slots"])
+    if n < MIN_POSTS_PER_DAY:
+        plan["low_alert"] = True
+        alert(tg, admin_chat, f"Only {n} post(s) went out today (normal: 6 or more). Check the Actions log.")
+
+
 def run(mode: str | None = None, force: str | None = None, now: datetime | None = None,
         tg=None, rng: random.Random | None = None) -> dict:
     mode = (mode or env("POST_MODE", "staging")).lower()
@@ -155,6 +169,9 @@ def run(mode: str | None = None, force: str | None = None, now: datetime | None 
     state = State.load(mode)
     plan = schedule.ensure_plan(state, now, rng)
     log(f"mode={mode} force={force or '-'} now={now:%Y-%m-%d %H:%M} IST")
+
+    if not force and mode == "live" and not dry:
+        check_low_posts(plan, tg, admin_chat, now)
 
     slot = {"type": force, "status": "pending", "tries": 0} if force else schedule.pick_due(plan, now)
     if not slot:
