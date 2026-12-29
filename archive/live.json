@@ -844,5 +844,19 @@
   "emoji": "🐞",
   "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
   "source": "BleepingComputer"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-29T14:31:14.379278+05:30",
+  "headline": "Industrial giant Phoenix Contact hit by cyberattack and data theft",
+  "simple": "German industrial automation company Phoenix Contact suffered a cyberattack that caused data theft and business disruptions. The company took IT systems offline to contain the incident, which appears linked to a ransomware operation.",
+  "how": null,
+  "resolution": "The company took IT systems offline, hired outside cybersecurity experts, and is working to restore affected systems.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Ransomware",
+  "emoji": "🔒",
+  "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+  "source": "SecurityWeek"
  }
 ]

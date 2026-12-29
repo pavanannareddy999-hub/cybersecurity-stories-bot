@@ -716,6 +716,25 @@
    "status": "Patched",
    "type": "news",
    "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+  },
+  {
+   "advice": [
+    "Keep offline backups of important files",
+    "Report suspicious network activity promptly",
+    "Use multi-factor authentication on systems"
+   ],
+   "category": "Ransomware",
+   "date": "2026-12-29T14:31:14.379278+05:30",
+   "emoji": "🔒",
+   "headline": "Industrial giant Phoenix Contact hit by cyberattack and data theft",
+   "personal_data_exposed": false,
+   "resolution": "The company took IT systems offline, hired outside cybersecurity experts, and is working to restore affected systems.",
+   "score": 11.97,
+   "simple": "German industrial automation company Phoenix Contact suffered a cyberattack that caused data theft and business disruptions. The company took IT systems offline to contain the incident, which appears linked to a ransomware operation.",
+   "source": "SecurityWeek",
+   "status": "Contained",
+   "type": "news",
+   "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
   }
  ],
  "incidents": {
@@ -887,6 +906,13 @@
    "posted_at": "2026-12-25T16:31:36.403585+05:30",
    "status": "Patched"
   },
+  "phoenix-contact|ransomware": {
+   "has_resolution": true,
+   "headline": "Industrial giant Phoenix Contact hit by cyberattack and data theft",
+   "message_id": 72,
+   "posted_at": "2026-12-29T14:31:14.379278+05:30",
+   "status": "Contained"
+  },
   "pune-woman-ed|scam": {
    "has_resolution": true,
    "headline": "Pune Woman Scammed Out of ₹15 Lakh by Fake Officials",
@@ -1008,8 +1034,8 @@
    },
    {
     "at": "2026-12-29T14:27:17.241451+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -1049,6 +1075,7 @@
   "t:1e7a4aa8e248c14d": "2026-12-25T10:33:16.550130+05:30",
   "t:2157ef1d41222077": "2026-12-22T22:05:35.695131+05:30",
   "t:2570854c877a51ec": "2026-12-21T19:04:05.255483+05:30",
+  "t:2770e1795eaff009": "2026-12-29T14:33:01.177632+05:30",
   "t:335176f27a0c40ca": "2026-12-26T13:02:11.240140+05:30",
   "t:34edd57d0e7deedb": "2026-12-22T12:33:28.557974+05:30",
   "t:35616f8159417cde": "2026-12-28T17:34:24.224528+05:30",
@@ -1149,6 +1176,7 @@
   "u:a6c43603ba6c6b2d": "2026-12-25T10:33:16.550130+05:30",
   "u:ac11d2e0bffb956d": "2026-12-23T12:33:05.093208+05:30",
   "u:b4965a26e3408e67": "2026-12-23T18:32:49.595155+05:30",
+  "u:b74501d50f0c9afc": "2026-12-29T14:33:01.177632+05:30",
   "u:b87b7cc24b26a31c": "2026-12-29T11:02:18.343043+05:30",
   "u:b9d9c486e71100c7": "2026-12-25T17:33:23.759795+05:30",
   "u:bd2b840853938621": "2026-12-22T12:33:28.557974+05:30",
