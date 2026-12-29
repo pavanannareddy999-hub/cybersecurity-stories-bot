@@ -943,5 +943,19 @@
     ]
    ]
   ]
+ },
+ {
+  "type": "news",
+  "date": "2026-12-29T21:31:20.184350+05:30",
+  "headline": "Citrix cloud breach exposes device passwords and sensitive keys",
+  "simple": "An attacker broke into Citrix's cloud service on Christmas Eve and stole customer data. The stolen information includes device management passwords, security keys, and employee contact details. Citrix rebuilt the service and removed the vulnerable software.",
+  "how": "An attacker exploited a known vulnerability in an outdated software component to control a server and access cloud databases and backups.",
+  "resolution": "Citrix rebuilt the cloud service, replaced affected credentials, removed the vulnerable component, and urged customers to reset passwords and security keys.",
+  "status": "Patched",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
+  "source": "The Record"
  }
 ]

@@ -753,6 +753,25 @@
    "status": "Contained",
    "type": "news",
    "url": "https://www.medianama.com/2026/12/223-indian-express-data-breach-users-exposed/"
+  },
+  {
+   "advice": [
+    "Replace API keys, tokens, and security certificates.",
+    "Reset directory credentials, Wi-Fi, and VPN passwords.",
+    "Watch out for phishing emails targeting employees."
+   ],
+   "category": "Breach",
+   "date": "2026-12-29T21:31:20.184350+05:30",
+   "emoji": "🔓",
+   "headline": "Citrix cloud breach exposes device passwords and sensitive keys",
+   "personal_data_exposed": true,
+   "resolution": "Citrix rebuilt the cloud service, replaced affected credentials, removed the vulnerable component, and urged customers to reset passwords and security keys.",
+   "score": 10.89,
+   "simple": "An attacker broke into Citrix's cloud service on Christmas Eve and stole customer data. The stolen information includes device management passwords, security keys, and employee contact details. Citrix rebuilt the service and removed the vulnerable software.",
+   "source": "The Record",
+   "status": "Patched",
+   "type": "news",
+   "url": "https://therecord.media/citrix-cyberattack-breach-cloud"
   }
  ],
  "incidents": {
@@ -797,6 +816,13 @@
    "message_id": 52,
    "posted_at": "2026-12-27T13:01:20.574883+05:30",
    "status": "Ongoing"
+  },
+  "citrix|breach": {
+   "has_resolution": true,
+   "headline": "Citrix cloud breach exposes device passwords and sensitive keys",
+   "message_id": 76,
+   "posted_at": "2026-12-29T21:31:20.184350+05:30",
+   "status": "Patched"
   },
   "city-of-omaha|ransomware": {
    "has_resolution": true,
@@ -1083,8 +1109,8 @@
    },
    {
     "at": "2026-12-29T21:10:43.235471+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    }
   ]
@@ -1092,10 +1118,12 @@
  "seen": {
   "t:00bf3715798f3b81": "2026-12-23T12:35:05.872586+05:30",
   "t:0b364f6343e733b1": "2026-12-25T21:01:43.835414+05:30",
+  "t:0f8c2e1e6a43fd2d": "2026-12-29T21:34:01.591542+05:30",
   "t:117c97ce85e50336": "2026-12-28T10:35:19.810335+05:30",
   "t:12383b16a63495ae": "2026-12-25T21:01:23.388318+05:30",
   "t:14b0c8552cd12737": "2026-12-25T21:01:23.544343+05:30",
   "t:15d74d983e4d5c1e": "2026-12-24T16:04:03.667677+05:30",
+  "t:18f32dd874445c34": "2026-12-29T21:36:48.518862+05:30",
   "t:1b271a15cffccbe4": "2026-12-28T12:05:30.725960+05:30",
   "t:1e7a4aa8e248c14d": "2026-12-25T10:33:16.550130+05:30",
   "t:2157ef1d41222077": "2026-12-22T22:05:35.695131+05:30",
@@ -1178,6 +1206,7 @@
   "u:4fb8420d92d564a8": "2026-12-21T22:02:36.730700+05:30",
   "u:4fe92e6368c5cf41": "2026-12-21T19:04:05.255483+05:30",
   "u:51e3ddd09490e3b3": "2026-12-26T20:02:02.794588+05:30",
+  "u:531378bf3ae9996f": "2026-12-29T21:36:48.518862+05:30",
   "u:5327d68d4c93fefa": "2026-12-21T18:13:32.400572+05:30",
   "u:54b69be4604413b1": "2026-12-23T15:28:44.009715+05:30",
   "u:5703e5c62c6a3ed6": "2026-12-25T21:02:27.588881+05:30",
@@ -1191,6 +1220,7 @@
   "u:7c2b40ead5c15218": "2026-12-23T15:26:10.834378+05:30",
   "u:7d1ff6ad007413a5": "2026-12-26T13:02:11.240140+05:30",
   "u:7fa03dfe2e5f7c45": "2026-12-23T12:35:05.872533+05:30",
+  "u:836b53b43d4bab70": "2026-12-29T21:34:01.591542+05:30",
   "u:85b6c4f8c273c0db": "2026-12-28T10:35:19.810335+05:30",
   "u:85c5863f82cc158f": "2026-12-27T19:33:39.522524+05:30",
   "u:8702da20e54e6992": "2026-12-24T08:29:08.844186+05:30",
@@ -1262,7 +1292,8 @@
   "date": "2026-12-29",
   "sent": [
    0,
-   1
+   1,
+   2
   ]
  }
 }
