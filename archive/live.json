@@ -872,5 +872,76 @@
   "emoji": "🔓",
   "url": "https://www.medianama.com/2026/12/223-indian-express-data-breach-users-exposed/",
   "source": "MediaNama"
+ },
+ {
+  "type": "history",
+  "date": "2026-12-29T19:01:02.997102+05:30",
+  "headline": "The worm that locked hospital computers across the world for bitcoin",
+  "simple": "A malicious computer worm locked hundreds of thousands of computers across 150 countries and demanded ransom payments in bitcoin. It even crippled hospital equipment like MRI scanners.",
+  "how": "The attack used EternalBlue, an exploit developed by the United States National Security Agency that was stolen and leaked by the Shadow Brokers. The WannaCry worm scanned for vulnerable systems, used EternalBlue to gain access, and used the DoublePulsar tool to install itself. Once inside, it encrypted data, demanded bitcoin payment, and attempted to spread to random computers on the internet and local network.",
+  "resolution": "Security researcher Marcus Hutchins discovered a hardcoded kill switch domain in the malware and registered it, which stopped already infected computers from spreading the worm further. Other researchers later developed open-source tools like WannaKey and Wanakiwi to recover encryption keys on certain Windows versions.",
+  "status": "Unknown",
+  "status_label": "Historical",
+  "category": "Ransomware",
+  "emoji": "🔒",
+  "url": "https://en.wikipedia.org/wiki/WannaCry_ransomware_attack",
+  "source": "Wikipedia",
+  "when": "May 2017",
+  "sections": [
+   [
+    "🎬 The background",
+    [
+     "The target was computers running the Microsoft Windows operating system. Many organizations used older Windows systems past their end of life or ignored critical security patches released by Microsoft to close a known exploit."
+    ]
+   ],
+   [
+    "⏱ What happened",
+    [
+     "14 March 2017: Microsoft issued security bulletin MS17-010 detailing a flaw and announcing patches for supported Windows versions.",
+     "14 April 2017: The Shadow Brokers released the DoublePulsar backdoor tool.",
+     "12 May 2017 at 07:45 UTC: The WannaCry cyberattack began, spreading rapidly across the globe.",
+     "12 May 2017 at 15:03 UTC: Marcus Hutchins halted the spread by registering a kill switch domain.",
+     "18 December 2017: The United States Government formally announced it considers North Korea to be behind the attack."
+    ]
+   ],
+   [
+    "🛠 How it worked",
+    [
+     "The attack used EternalBlue, an exploit developed by the United States National Security Agency that was stolen and leaked by the Shadow Brokers. The WannaCry worm scanned for vulnerable systems, used EternalBlue to gain access, and used the DoublePulsar tool to install itself. Once inside, it encrypted data, demanded bitcoin payment, and attempted to spread to random computers on the internet and local network."
+    ]
+   ],
+   [
+    "💥 The damage",
+    [
+     "More than 300,000 computers were affected across 150 countries, with total damages ranging from hundreds of millions to billions of dollars. In England and Scotland, up to 70,000 National Health Service devices were affected, forcing hospitals to turn away non-critical emergencies. Factories like Nissan and Renault also had to halt production."
+    ]
+   ],
+   [
+    "🔍 How it ended",
+    [
+     "Security researcher Marcus Hutchins discovered a hardcoded kill switch domain in the malware and registered it, which stopped already infected computers from spreading the worm further. Other researchers later developed open-source tools like WannaKey and Wanakiwi to recover encryption keys on certain Windows versions."
+    ]
+   ],
+   [
+    "👤 Who was behind it",
+    [
+     "The United States and United Kingdom formally asserted that North Korea was behind the attack, and the U.S. Department of Justice charged three North Korean hackers for the 2017 WannaCry attacks, though North Korea denied involvement."
+    ]
+   ],
+   [
+    "📌 Why it made history",
+    [
+     "The attack sparked fierce debate over intelligence agencies stockpiling software exploits instead of reporting them to vendors. It also exposed how poorly updated private networks and government agencies were, serving as a massive wake-up call for global cybersecurity."
+    ]
+   ],
+   [
+    "✅ What we can learn",
+    [
+     "Always install security updates for your operating system.",
+     "Never pay ransoms if your computer is locked by malware.",
+     "Keep reliable backups of your important personal files."
+    ]
+   ]
+  ]
  }
 ]

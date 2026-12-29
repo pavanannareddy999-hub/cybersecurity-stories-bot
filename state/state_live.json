@@ -1077,8 +1077,8 @@
    },
    {
     "at": "2026-12-29T19:00:00+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "history"
    },
    {
@@ -1237,7 +1237,8 @@
   "history": [
    "https://en.wikipedia.org/wiki/Stuxnet",
    "https://en.wikipedia.org/wiki/ILOVEYOU",
-   "https://en.wikipedia.org/wiki/Bangladesh_Bank_robbery"
+   "https://en.wikipedia.org/wiki/Bangladesh_Bank_robbery",
+   "https://en.wikipedia.org/wiki/WannaCry_ransomware_attack"
   ],
   "history_failed": [],
   "scams": [
