@@ -933,8 +933,8 @@
   "slots": [
    {
     "at": "2026-12-29T07:30:00+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "tip"
    },
    {
@@ -1143,7 +1143,8 @@
    "Never share an OTP with anyone, even if they say they are from your bank. Banks never ask for it.",
    "Before clicking a link in an SMS or WhatsApp message, stop and ask: was I expecting this?",
    "Keep your phone and apps updated. Most updates fix security holes that attackers already know about.",
-   "Install apps only from the official app store, and check the developer name before you tap Install."
+   "Install apps only from the official app store, and check the developer name before you tap Install.",
+   "Never install an APK file sent to you in a chat, even from a friend. Their account may be hacked."
   ]
  },
  "whatsapp": {
