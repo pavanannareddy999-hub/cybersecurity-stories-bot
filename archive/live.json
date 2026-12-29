@@ -830,5 +830,19 @@
   "emoji": "🐞",
   "url": "https://the420.in/cert-in-apple-security-vulnerability-warning/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-29T13:01:03.645777+05:30",
+  "headline": "HaloPSA urges self-hosted users to go offline amid active zero-day attacks",
+  "simple": "Hackers are actively exploiting critical security flaws in self-hosted HaloPSA platforms. The vendor has released a patch and is strongly urging users to take their servers offline to apply the fix.",
+  "how": "Hackers used public exploit code to target unpatched, self-hosted HaloPSA servers without needing a password, gaining high-level system access.",
+  "resolution": "The vendor released patches for the vulnerabilities and urged self-hosted customers to apply them while temporarily taking systems offline.",
+  "status": "Patched",
+  "status_label": null,
+  "category": "Vulnerability",
+  "emoji": "🐞",
+  "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+  "source": "BleepingComputer"
  }
 ]

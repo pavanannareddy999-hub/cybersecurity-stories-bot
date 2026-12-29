@@ -697,6 +697,25 @@
    "status": "Patched",
    "type": "news",
    "url": "https://the420.in/cert-in-apple-security-vulnerability-warning/"
+  },
+  {
+   "advice": [
+    "Take self-hosted HaloPSA servers offline immediately",
+    "Apply the latest security patches provided by the vendor",
+    "Monitor server logs for unauthorized access attempts"
+   ],
+   "category": "Vulnerability",
+   "date": "2026-12-29T13:01:03.645777+05:30",
+   "emoji": "🐞",
+   "headline": "HaloPSA urges self-hosted users to go offline amid active zero-day attacks",
+   "personal_data_exposed": false,
+   "resolution": "The vendor released patches for the vulnerabilities and urged self-hosted customers to apply them while temporarily taking systems offline.",
+   "score": 11.02,
+   "simple": "Hackers are actively exploiting critical security flaws in self-hosted HaloPSA platforms. The vendor has released a patch and is strongly urging users to take their servers offline to apply the fix.",
+   "source": "BleepingComputer",
+   "status": "Patched",
+   "type": "news",
+   "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
   }
  ],
  "incidents": {
@@ -776,6 +795,13 @@
    "message_id": 13,
    "posted_at": "2026-12-22T15:32:08.504085+05:30",
    "status": "Contained"
+  },
+  "halopsa|vulnerability": {
+   "has_resolution": true,
+   "headline": "HaloPSA urges self-hosted users to go offline amid active zero-day attacks",
+   "message_id": 71,
+   "posted_at": "2026-12-29T13:01:03.645777+05:30",
+   "status": "Patched"
   },
   "hmrc|breach": {
    "has_resolution": true,
@@ -976,8 +1002,8 @@
    },
    {
     "at": "2026-12-29T12:25:49.100690+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -1045,6 +1071,7 @@
   "t:7b75057d34f75d98": "2026-12-28T21:34:14.361529+05:30",
   "t:8210b0b6427f2042": "2026-12-25T16:33:06.478523+05:30",
   "t:831e5e02e303eaa8": "2026-12-27T13:02:40.377966+05:30",
+  "t:8452ad96250b3963": "2026-12-29T13:02:52.312279+05:30",
   "t:84b1e2e3c535b31a": "2026-12-28T16:39:31.101414+05:30",
   "t:84db80bb3c976484": "2026-12-27T09:05:28.980014+05:30",
   "t:9275cf4bc73b2083": "2026-12-21T18:13:32.400572+05:30",
@@ -1135,6 +1162,7 @@
   "u:dedcfbcb6272a851": "2026-12-27T13:02:40.377966+05:30",
   "u:e0641c2f4bcfb13a": "2026-12-28T16:42:17.889358+05:30",
   "u:e4879219224ff285": "2026-12-26T09:33:15.187632+05:30",
+  "u:e7c324ba0d35ef90": "2026-12-29T13:02:52.312279+05:30",
   "u:ebe397d0e74181c0": "2026-12-22T09:05:31.505724+05:30",
   "u:f0415257a2540f66": "2026-12-23T22:33:34.606595+05:30",
   "u:f3a78e5d02155393": "2026-12-25T21:01:43.835414+05:30",
@@ -1177,7 +1205,8 @@
  "whatsapp": {
   "date": "2026-12-29",
   "sent": [
-   0
+   0,
+   1
   ]
  }
 }
