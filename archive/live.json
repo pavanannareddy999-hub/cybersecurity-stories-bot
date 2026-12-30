@@ -1085,5 +1085,19 @@
     ]
    ]
   ]
+ },
+ {
+  "type": "news",
+  "date": "2026-12-30T20:31:20.369856+05:30",
+  "headline": "Kanpur Police Arrest Suspect in Malicious APK Cyber Fraud Racket",
+  "simple": "Kanpur police arrested a member of a cyber fraud gang that operated across India. The gang tricked victims into installing malicious Android apps to access their phones and steal money. Investigators recovered evidence linked to 55 complaints and transactions worth crores of rupees.",
+  "how": "The gang tricked people into sharing banking details and installing malicious APK files on their phones, allowing them to make unauthorized money transfers.",
+  "resolution": "Kanpur police arrested one suspect near a bus stand and recovered digital evidence. Police are working to trace the remaining gang members.",
+  "status": "Ongoing",
+  "status_label": null,
+  "category": "Arrest",
+  "emoji": "🚔",
+  "url": "https://the420.in/kanpur-interstate-apk-cyber-fraud-arrest/",
+  "source": "The420.in"
  }
 ]

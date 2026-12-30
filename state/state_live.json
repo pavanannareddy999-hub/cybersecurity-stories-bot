@@ -846,6 +846,24 @@
    "status": "Contained",
    "type": "news",
    "url": "https://thecyberexpress.com/google-gemini-breach-hacker-steals-code/"
+  },
+  {
+   "advice": [
+    "Never download APK files or apps from unofficial sources",
+    "Never share sensitive banking details or passwords with anyone"
+   ],
+   "category": "Arrest",
+   "date": "2026-12-30T20:31:20.369856+05:30",
+   "emoji": "🚔",
+   "headline": "Kanpur Police Arrest Suspect in Malicious APK Cyber Fraud Racket",
+   "personal_data_exposed": false,
+   "resolution": "Kanpur police arrested one suspect near a bus stand and recovered digital evidence. Police are working to trace the remaining gang members.",
+   "score": 12.14,
+   "simple": "Kanpur police arrested a member of a cyber fraud gang that operated across India. The gang tricked victims into installing malicious Android apps to access their phones and steal money. Investigators recovered evidence linked to 55 complaints and transactions worth crores of rupees.",
+   "source": "The420.in",
+   "status": "Ongoing",
+   "type": "news",
+   "url": "https://the420.in/kanpur-interstate-apk-cyber-fraud-arrest/"
   }
  ],
  "incidents": {
@@ -1009,6 +1027,13 @@
    "message_id": 45,
    "posted_at": "2026-12-26T16:01:05.537907+05:30",
    "status": "Contained"
+  },
+  "kanpur-cyber-fraud|arrest": {
+   "has_resolution": true,
+   "headline": "Kanpur Police Arrest Suspect in Malicious APK Cyber Fraud Racket",
+   "message_id": 85,
+   "posted_at": "2026-12-30T20:31:20.369856+05:30",
+   "status": "Ongoing"
   },
   "kfc-japan|breach": {
    "has_resolution": true,
@@ -1217,8 +1242,8 @@
    },
    {
     "at": "2026-12-30T20:05:44.999006+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    }
   ]
@@ -1251,6 +1276,7 @@
   "t:51cf94e2f6e64aaf": "2026-12-26T09:33:15.187632+05:30",
   "t:5219a49e2dae13f3": "2026-12-23T12:33:05.093208+05:30",
   "t:5232687f6f4b1f0b": "2026-12-23T15:26:10.834378+05:30",
+  "t:53beaf39a9c158d3": "2026-12-30T20:32:02.777585+05:30",
   "t:556102b2aed7a665": "2026-12-21T22:02:36.730700+05:30",
   "t:58aaec349b9cf6db": "2026-12-29T11:02:18.343043+05:30",
   "t:5bc78f6980803b0e": "2026-12-30T13:02:16.746977+05:30",
@@ -1267,6 +1293,7 @@
   "t:8452ad96250b3963": "2026-12-29T13:02:52.312279+05:30",
   "t:84b1e2e3c535b31a": "2026-12-28T16:39:31.101414+05:30",
   "t:84db80bb3c976484": "2026-12-27T09:05:28.980014+05:30",
+  "t:9081af2a783248d0": "2026-12-30T20:33:52.684908+05:30",
   "t:9275cf4bc73b2083": "2026-12-21T18:13:32.400572+05:30",
   "t:95ab19be1c8f54fc": "2026-12-28T16:43:03.288123+05:30",
   "t:9956ac49f7d590f4": "2026-12-22T09:05:31.505724+05:30",
@@ -1339,6 +1366,7 @@
   "u:85b6c4f8c273c0db": "2026-12-28T10:35:19.810335+05:30",
   "u:85c5863f82cc158f": "2026-12-27T19:33:39.522524+05:30",
   "u:8702da20e54e6992": "2026-12-24T08:29:08.844186+05:30",
+  "u:8ca3b88bceb08f25": "2026-12-30T20:32:02.777585+05:30",
   "u:8eebb84131886928": "2026-12-21T18:38:36.979061+05:30",
   "u:8f8396e16e298333": "2026-12-28T17:32:09.040496+05:30",
   "u:914d816afe52f4d8": "2026-12-25T16:33:06.478523+05:30",
@@ -1347,6 +1375,7 @@
   "u:a040a378fbcbfaad": "2026-12-28T12:05:30.725960+05:30",
   "u:a57fa4efc83b51a0": "2026-12-24T22:02:06.869015+05:30",
   "u:a6c43603ba6c6b2d": "2026-12-25T10:33:16.550130+05:30",
+  "u:ab2b9e6581da91d6": "2026-12-30T20:33:52.684908+05:30",
   "u:ac11d2e0bffb956d": "2026-12-23T12:33:05.093208+05:30",
   "u:b4965a26e3408e67": "2026-12-23T18:32:49.595155+05:30",
   "u:b74501d50f0c9afc": "2026-12-29T14:33:01.177632+05:30",
