@@ -1061,8 +1061,8 @@
   "slots": [
    {
     "at": "2026-12-30T07:30:00+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "tip"
    },
    {
@@ -1291,7 +1291,8 @@
    "Before clicking a link in an SMS or WhatsApp message, stop and ask: was I expecting this?",
    "Keep your phone and apps updated. Most updates fix security holes that attackers already know about.",
    "Install apps only from the official app store, and check the developer name before you tap Install.",
-   "Never install an APK file sent to you in a chat, even from a friend. Their account may be hacked."
+   "Never install an APK file sent to you in a chat, even from a friend. Their account may be hacked.",
+   "If someone creates urgency (\"do it in 10 minutes or your account is blocked\"), slow down. Urgency is a scammer's tool."
   ]
  },
  "whatsapp": {
