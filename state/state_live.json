@@ -1184,66 +1184,60 @@
   }
  },
  "plan": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "slots": [
    {
-    "at": "2026-12-30T07:30:00+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2026-12-31T07:30:00+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "tip"
    },
    {
-    "at": "2026-12-30T10:13:21.058228+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2026-12-31T08:57:15.594760+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "news"
    },
    {
-    "at": "2026-12-30T11:57:15.488510+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2026-12-31T11:58:12.361607+05:30",
+    "status": "pending",
+    "tries": 0,
+    "type": "news"
+   },
+   {
+    "at": "2026-12-31T12:38:44.311667+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "alert"
    },
    {
-    "at": "2026-12-30T12:30:00+05:30",
-    "status": "done",
-    "tries": 1,
-    "type": "term"
-   },
-   {
-    "at": "2026-12-30T12:50:01.051449+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2026-12-31T15:23:26.722510+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "news"
    },
    {
-    "at": "2026-12-30T15:51:41.904239+05:30",
-    "status": "done",
-    "tries": 1,
-    "type": "news"
-   },
-   {
-    "at": "2026-12-30T18:09:48.907222+05:30",
-    "status": "done",
-    "tries": 1,
-    "type": "news"
-   },
-   {
-    "at": "2026-12-30T18:59:17.190638+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2026-12-31T17:26:51.344149+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "alert"
    },
    {
-    "at": "2026-12-30T19:00:00+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2026-12-31T19:00:00+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "history"
    },
    {
-    "at": "2026-12-30T20:05:44.999006+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2026-12-31T19:04:14.866113+05:30",
+    "status": "pending",
+    "tries": 0,
+    "type": "news"
+   },
+   {
+    "at": "2026-12-31T20:34:20.016323+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "news"
    }
   ]
