@@ -809,6 +809,24 @@
    "status": "Contained",
    "type": "news",
    "url": "https://the420.in/hyderabad-digital-arrest-fraud-case/"
+  },
+  {
+   "advice": [
+    "Check your bank account statements regularly for unknown transfers",
+    "Report any suspicious transactions to your bank immediately"
+   ],
+   "category": "Breach",
+   "date": "2026-12-30T16:01:03.437242+05:30",
+   "emoji": "🔓",
+   "headline": "Cybercriminals bypass MFA to steal ₹5.22 crore from Bank of India",
+   "personal_data_exposed": false,
+   "resolution": "Bank of India filed a complaint with Maharashtra Nodal Cyber Police, who registered an FIR and launched an investigation.",
+   "score": 12.63,
+   "simple": "Cybercriminals bypassed Bank of India's security checks to steal ₹5.22 crore from 67 customer accounts. The attackers manipulated transaction amounts during verification to trick security systems. Police have registered a case and are investigating.",
+   "source": "The420.in",
+   "status": "Ongoing",
+   "type": "news",
+   "url": "https://the420.in/rs-5-22-crore-siphoned-from-67-bank-of-india-accounts-by-bypassing-mfa-security/"
   }
  ],
  "incidents": {
@@ -838,6 +856,13 @@
    "headline": "Two Arrested in ₹1.29 Crore Fake E-Commerce Investment Scam",
    "message_id": 63,
    "posted_at": "2026-12-28T12:01:09.208921+05:30",
+   "status": "Ongoing"
+  },
+  "bank-of-india|breach": {
+   "has_resolution": true,
+   "headline": "Cybercriminals bypass MFA to steal ₹5.22 crore from Bank of India",
+   "message_id": 81,
+   "posted_at": "2026-12-30T16:01:03.437242+05:30",
    "status": "Ongoing"
   },
   "bank-of-maharashtra|breach": {
@@ -1142,8 +1167,8 @@
    },
    {
     "at": "2026-12-30T15:51:41.904239+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -1179,6 +1204,7 @@
   "t:117c97ce85e50336": "2026-12-28T10:35:19.810335+05:30",
   "t:12383b16a63495ae": "2026-12-25T21:01:23.388318+05:30",
   "t:14b0c8552cd12737": "2026-12-25T21:01:23.544343+05:30",
+  "t:157e8c5341de3f55": "2026-12-30T16:03:48.733784+05:30",
   "t:15d74d983e4d5c1e": "2026-12-24T16:04:03.667677+05:30",
   "t:18f32dd874445c34": "2026-12-29T21:36:48.518862+05:30",
   "t:1b271a15cffccbe4": "2026-12-28T12:05:30.725960+05:30",
@@ -1195,6 +1221,7 @@
   "t:4258b0d96e9c3ec9": "2026-12-26T16:02:06.464929+05:30",
   "t:42a5961ab1b0b23b": "2026-12-26T22:03:55.562543+05:30",
   "t:4a49c875ab21b07d": "2026-12-23T09:33:12.765519+05:30",
+  "t:4e7695af941e3053": "2026-12-30T16:05:05.690422+05:30",
   "t:51cf94e2f6e64aaf": "2026-12-26T09:33:15.187632+05:30",
   "t:5219a49e2dae13f3": "2026-12-23T12:33:05.093208+05:30",
   "t:5232687f6f4b1f0b": "2026-12-23T15:26:10.834378+05:30",
@@ -1251,6 +1278,7 @@
   "u:18ad2b21c164a4b1": "2026-12-22T22:05:35.695131+05:30",
   "u:1b78592eec24db81": "2026-12-22T12:35:13.338219+05:30",
   "u:20da92a3c304c065": "2026-12-28T10:35:52.786828+05:30",
+  "u:24a4c219967c83ef": "2026-12-30T16:05:05.690422+05:30",
   "u:24dc65b93464ab76": "2026-12-28T16:43:03.288123+05:30",
   "u:27c573c5e7698b5e": "2026-12-24T18:33:16.044093+05:30",
   "u:292db58bfe496470": "2026-12-27T22:02:08.094053+05:30",
@@ -1294,6 +1322,7 @@
   "u:b4965a26e3408e67": "2026-12-23T18:32:49.595155+05:30",
   "u:b74501d50f0c9afc": "2026-12-29T14:33:01.177632+05:30",
   "u:b87b7cc24b26a31c": "2026-12-29T11:02:18.343043+05:30",
+  "u:b98e3e0273678fb8": "2026-12-30T16:03:48.733784+05:30",
   "u:b9d9c486e71100c7": "2026-12-25T17:33:23.759795+05:30",
   "u:bd2b840853938621": "2026-12-22T12:33:28.557974+05:30",
   "u:bee8841d11eb4411": "2026-12-23T09:33:12.765519+05:30",

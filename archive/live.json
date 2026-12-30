@@ -985,5 +985,19 @@
   "emoji": "🚔",
   "url": "https://the420.in/hyderabad-digital-arrest-fraud-case/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-30T16:01:03.437242+05:30",
+  "headline": "Cybercriminals bypass MFA to steal ₹5.22 crore from Bank of India",
+  "simple": "Cybercriminals bypassed Bank of India's security checks to steal ₹5.22 crore from 67 customer accounts. The attackers manipulated transaction amounts during verification to trick security systems. Police have registered a case and are investigating.",
+  "how": "Attackers bypassed multi-factor authentication transaction binding and modified transfer amounts to trick security checks, using 29 IP addresses.",
+  "resolution": "Bank of India filed a complaint with Maharashtra Nodal Cyber Police, who registered an FIR and launched an investigation.",
+  "status": "Ongoing",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://the420.in/rs-5-22-crore-siphoned-from-67-bank-of-india-accounts-by-bypassing-mfa-security/",
+  "source": "The420.in"
  }
 ]
