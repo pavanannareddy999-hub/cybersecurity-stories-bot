@@ -971,5 +971,19 @@
   "emoji": "🎣",
   "url": "https://the420.in/fake-airline-job-fraud-indigo-employee/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-30T13:01:05.160151+05:30",
+  "headline": "Police Arrest Three in ₹1.31 Crore Digital Arrest Scam",
+  "simple": "Hyderabad police arrested three suspects in a ₹1.31 crore digital arrest scam. Fraudsters impersonated police officials and used fake legal notices to scare an 81-year-old man into transferring funds. Two suspects remain at large.",
+  "how": "Scammers posed as government and police officials, threatened the victim with fake arrest warrants and Supreme Court notices, and pressured him to transfer funds to fraudulent accounts.",
+  "resolution": "Police arrested three suspects accused of arranging and providing bank accounts to route the stolen money. Authorities are searching for two remaining suspects.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Arrest",
+  "emoji": "🚔",
+  "url": "https://the420.in/hyderabad-digital-arrest-fraud-case/",
+  "source": "The420.in"
  }
 ]

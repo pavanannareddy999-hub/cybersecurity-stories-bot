@@ -790,6 +790,25 @@
    "status": "Contained",
    "type": "news",
    "url": "https://the420.in/fake-airline-job-fraud-indigo-employee/"
+  },
+  {
+   "advice": [
+    "Remember that 'digital arrest' does not exist under Indian law.",
+    "Never send money to people threatening you with legal action over the phone.",
+    "Report cyber fraud immediately to helpline 1930 or cybercrime.gov.in."
+   ],
+   "category": "Arrest",
+   "date": "2026-12-30T13:01:05.160151+05:30",
+   "emoji": "🚔",
+   "headline": "Police Arrest Three in ₹1.31 Crore Digital Arrest Scam",
+   "personal_data_exposed": false,
+   "resolution": "Police arrested three suspects accused of arranging and providing bank accounts to route the stolen money. Authorities are searching for two remaining suspects.",
+   "score": 13.68,
+   "simple": "Hyderabad police arrested three suspects in a ₹1.31 crore digital arrest scam. Fraudsters impersonated police officials and used fake legal notices to scare an 81-year-old man into transferring funds. Two suspects remain at large.",
+   "source": "The420.in",
+   "status": "Contained",
+   "type": "news",
+   "url": "https://the420.in/hyderabad-digital-arrest-fraud-case/"
   }
  ],
  "incidents": {
@@ -896,6 +915,13 @@
    "headline": "British tax agency HMRC confirms data breach of 8.5 million records",
    "message_id": 5,
    "posted_at": "2026-12-21T19:01:20.570673+05:30",
+   "status": "Contained"
+  },
+  "hyderabad-digital-arrest|scam": {
+   "has_resolution": true,
+   "headline": "Police Arrest Three in ₹1.31 Crore Digital Arrest Scam",
+   "message_id": 80,
+   "posted_at": "2026-12-30T13:01:05.160151+05:30",
    "status": "Contained"
   },
   "ikea|breach": {
@@ -1110,8 +1136,8 @@
    },
    {
     "at": "2026-12-30T12:50:01.051449+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -1174,6 +1200,7 @@
   "t:5232687f6f4b1f0b": "2026-12-23T15:26:10.834378+05:30",
   "t:556102b2aed7a665": "2026-12-21T22:02:36.730700+05:30",
   "t:58aaec349b9cf6db": "2026-12-29T11:02:18.343043+05:30",
+  "t:5bc78f6980803b0e": "2026-12-30T13:02:16.746977+05:30",
   "t:62a7e2de3499ab20": "2026-12-26T22:03:55.562599+05:30",
   "t:6ed03af7ed711604": "2026-12-22T15:34:08.230935+05:30",
   "t:6f477812624fb9a5": "2026-12-27T22:02:08.094053+05:30",
@@ -1273,6 +1300,7 @@
   "u:c3ce35964ece8d28": "2026-12-22T17:34:17.493600+05:30",
   "u:c52efbc345c7144e": "2026-12-22T15:34:08.230935+05:30",
   "u:c6f9ec4120bbfc69": "2026-12-22T22:04:10.438961+05:30",
+  "u:d0d03c6b30f9cace": "2026-12-30T13:02:16.746977+05:30",
   "u:d372a95f084ee475": "2026-12-26T22:01:17.729629+05:30",
   "u:d397e7cca027ad09": "2026-12-28T16:35:36.022292+05:30",
   "u:d3b8d4a6346e34ee": "2026-12-26T16:02:06.464929+05:30",
@@ -1326,7 +1354,8 @@
  "whatsapp": {
   "date": "2026-12-30",
   "sent": [
-   0
+   0,
+   1
   ]
  }
 }
