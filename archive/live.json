@@ -1013,5 +1013,77 @@
   "emoji": "🔓",
   "url": "https://thecyberexpress.com/google-gemini-breach-hacker-steals-code/",
   "source": "The Cyber Express"
+ },
+ {
+  "type": "history",
+  "date": "2026-12-30T19:01:06.569330+05:30",
+  "headline": "The 1988 Internet worm built as an experiment that accidentally crashed thousands of systems",
+  "simple": "On November 2, 1988, a student launched one of the first major Internet worms. It was meant to be a quiet test, but a flaw in its code made it copy itself repeatedly, crashing computers across the whole network.",
+  "how": "The worm targeted VAX and Sun-3 computers running Berkeley Unix. It guessed simple passwords and exploited security flaws in system features like sendmail and finger. A small component called a grappling hook downloaded the main body of the worm onto target machines. To defeat false infection reports, Morris programmed the worm to copy itself 14 percent of the time even on infected systems. This caused computers to get infected multiple times, slowing them down until they crashed.",
+  "resolution": "System administrators stopped the spread by disconnecting networks, fixing programs like sendmail, and turning off features like finger. Experts coordinated fixes through Gene Spafford's new Phage mailing list. Morris was sentenced to three years of probation, 400 hours of community service, and total fines of $13,326.",
+  "status": "Unknown",
+  "status_label": "Historical",
+  "category": "Malware",
+  "emoji": "🦠",
+  "url": "https://en.wikipedia.org/wiki/Morris_worm",
+  "source": "Wikipedia",
+  "when": "November 2, 1988",
+  "sections": [
+   [
+    "🎬 The background",
+    [
+     "In 1988, thousands of major computers running Unix were connected over the early Internet. Robert Tappan Morris was a graduate student at Cornell University who wanted to see if a program could spread across the network on its own. He decided to launch his code from the Massachusetts Institute of Technology network so that no one would trace the test directly back to Cornell."
+    ]
+   ],
+   [
+    "⏱ What happened",
+    [
+     "At 8:30 p.m. on November 2, 1988, Robert Tappan Morris launched the worm from an MIT computer network.",
+     "Within fifteen hours of the launch, system administrator Clifford Stoll found two thousand computers infected.",
+     "Over the next several days, regional networks disconnected from the NSFNet backbone to stop recontamination.",
+     "To coordinate an emergency response, researcher Gene Spafford created the Phage mailing list.",
+     "Following the incident, DARPA funded Carnegie Mellon University to set up the CERT/CC response center.",
+     "Robert Tappan Morris was tried and convicted under the 1986 Computer Fraud and Abuse Act."
+    ]
+   ],
+   [
+    "🛠 How it worked",
+    [
+     "The worm targeted VAX and Sun-3 computers running Berkeley Unix. It guessed simple passwords and exploited security flaws in system features like sendmail and finger. A small component called a grappling hook downloaded the main body of the worm onto target machines. To defeat false infection reports, Morris programmed the worm to copy itself 14 percent of the time even on infected systems. This caused computers to get infected multiple times, slowing them down until they crashed."
+    ]
+   ],
+   [
+    "💥 The damage",
+    [
+     "Reports usually state around 6,000 major Unix machines were infected, leaving them unusable until disinfected. Removing the virus often took two days per computer, costing between $200 and $53,000 per installation. Regional networks had to disconnect from each other for several days to prevent recontamination."
+    ]
+   ],
+   [
+    "🔍 How it ended",
+    [
+     "System administrators stopped the spread by disconnecting networks, fixing programs like sendmail, and turning off features like finger. Experts coordinated fixes through Gene Spafford's new Phage mailing list. Morris was sentenced to three years of probation, 400 hours of community service, and total fines of $13,326."
+    ]
+   ],
+   [
+    "👤 Who was behind it",
+    [
+     "US courts convicted Robert Tappan Morris, a Cornell graduate student and son of an NSA cryptographer. A friend said Morris made the worm simply to see if it could be done."
+    ]
+   ],
+   [
+    "📌 Why it made history",
+    [
+     "The attack prompted DARPA to fund the establishment of CERT/CC at Carnegie Mellon University to coordinate responses to network emergencies. It also resulted in the first felony conviction under the US Computer Fraud and Abuse Act."
+    ]
+   ],
+   [
+    "✅ What we can learn",
+    [
+     "Avoid using easy passwords that match your username or dictionary words.",
+     "Turn off unused background network features and keep software updated.",
+     "Test new programs on a safe simulator before releasing them on a live network."
+    ]
+   ]
+  ]
  }
 ]
