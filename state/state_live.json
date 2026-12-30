@@ -1104,8 +1104,8 @@
    },
    {
     "at": "2026-12-30T12:30:00+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "term"
    },
    {
@@ -1308,7 +1308,8 @@
    "Lottery and prize scam"
   ],
   "terms": [
-   "Supply chain attack"
+   "Supply chain attack",
+   "Keylogger"
   ],
   "tips": [
    "Turn on two-factor authentication (2FA) for your email first. If someone controls your email, they can reset every other password.",
