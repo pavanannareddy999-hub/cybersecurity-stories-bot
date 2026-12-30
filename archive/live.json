@@ -999,5 +999,19 @@
   "emoji": "🔓",
   "url": "https://the420.in/rs-5-22-crore-siphoned-from-67-bank-of-india-accounts-by-bypassing-mfa-security/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-30T18:31:24.409234+05:30",
+  "headline": "Hackers steal AI model code from Google cloud environment",
+  "simple": "An unknown attacker broke into a Google cloud testing system over Christmas and stole code for two AI models. The intruder gained access through a flaw involving an employee credential. Google has blocked the attacker and says its main systems and products remain safe.",
+  "how": "An attacker exploited a flaw linked to an employee credential to gain access to a standalone cloud testing environment holding AI models.",
+  "resolution": "Google blocked the attacker and is investigating the incident alongside law enforcement.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://thecyberexpress.com/google-gemini-breach-hacker-steals-code/",
+  "source": "The Cyber Express"
  }
 ]

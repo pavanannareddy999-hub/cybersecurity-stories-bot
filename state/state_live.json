@@ -827,6 +827,25 @@
    "status": "Ongoing",
    "type": "news",
    "url": "https://the420.in/rs-5-22-crore-siphoned-from-67-bank-of-india-accounts-by-bypassing-mfa-security/"
+  },
+  {
+   "advice": [
+    "Use multi-factor authentication to help protect employee accounts",
+    "Limit employee account permissions to only what is strictly needed",
+    "Separate test environments from core company systems"
+   ],
+   "category": "Breach",
+   "date": "2026-12-30T18:31:24.409234+05:30",
+   "emoji": "🔓",
+   "headline": "Hackers steal AI model code from Google cloud environment",
+   "personal_data_exposed": false,
+   "resolution": "Google blocked the attacker and is investigating the incident alongside law enforcement.",
+   "score": 11.42,
+   "simple": "An unknown attacker broke into a Google cloud testing system over Christmas and stole code for two AI models. The intruder gained access through a flaw involving an employee credential. Google has blocked the attacker and says its main systems and products remain safe.",
+   "source": "The Cyber Express",
+   "status": "Contained",
+   "type": "news",
+   "url": "https://thecyberexpress.com/google-gemini-breach-hacker-steals-code/"
   }
  ],
  "incidents": {
@@ -926,6 +945,13 @@
    "headline": "Eurostar discloses data breach linked to third-party software",
    "message_id": 13,
    "posted_at": "2026-12-22T15:32:08.504085+05:30",
+   "status": "Contained"
+  },
+  "google-gemini|breach": {
+   "has_resolution": true,
+   "headline": "Hackers steal AI model code from Google cloud environment",
+   "message_id": 82,
+   "posted_at": "2026-12-30T18:31:24.409234+05:30",
    "status": "Contained"
   },
   "halopsa|vulnerability": {
@@ -1173,8 +1199,8 @@
    },
    {
     "at": "2026-12-30T18:09:48.907222+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -1228,6 +1254,7 @@
   "t:556102b2aed7a665": "2026-12-21T22:02:36.730700+05:30",
   "t:58aaec349b9cf6db": "2026-12-29T11:02:18.343043+05:30",
   "t:5bc78f6980803b0e": "2026-12-30T13:02:16.746977+05:30",
+  "t:5e3aa6d1469de1e8": "2026-12-30T18:37:32.460567+05:30",
   "t:62a7e2de3499ab20": "2026-12-26T22:03:55.562599+05:30",
   "t:6ed03af7ed711604": "2026-12-22T15:34:08.230935+05:30",
   "t:6f477812624fb9a5": "2026-12-27T22:02:08.094053+05:30",
@@ -1263,6 +1290,7 @@
   "t:db0032744703d9f3": "2026-12-28T17:32:09.040496+05:30",
   "t:e331003ec78a589b": "2026-12-26T22:01:17.729629+05:30",
   "t:eba2a7bac916da01": "2026-12-22T17:34:17.493600+05:30",
+  "t:efd481d413480821": "2026-12-30T18:36:57.093860+05:30",
   "t:eff80c9f54c4a027": "2026-12-23T12:35:05.872533+05:30",
   "t:f2561174b44fab4f": "2026-12-28T16:41:27.092856+05:30",
   "t:f9687f1cd56a5621": "2026-12-21T18:38:36.979061+05:30",
@@ -1314,6 +1342,7 @@
   "u:8eebb84131886928": "2026-12-21T18:38:36.979061+05:30",
   "u:8f8396e16e298333": "2026-12-28T17:32:09.040496+05:30",
   "u:914d816afe52f4d8": "2026-12-25T16:33:06.478523+05:30",
+  "u:9236449bc2553f72": "2026-12-30T18:36:57.093860+05:30",
   "u:93b180fd5bcfcafc": "2026-12-25T17:31:57.660156+05:30",
   "u:a040a378fbcbfaad": "2026-12-28T12:05:30.725960+05:30",
   "u:a57fa4efc83b51a0": "2026-12-24T22:02:06.869015+05:30",
@@ -1330,6 +1359,7 @@
   "u:c52efbc345c7144e": "2026-12-22T15:34:08.230935+05:30",
   "u:c6f9ec4120bbfc69": "2026-12-22T22:04:10.438961+05:30",
   "u:d0d03c6b30f9cace": "2026-12-30T13:02:16.746977+05:30",
+  "u:d1800a7496bd9839": "2026-12-30T18:37:32.460567+05:30",
   "u:d372a95f084ee475": "2026-12-26T22:01:17.729629+05:30",
   "u:d397e7cca027ad09": "2026-12-28T16:35:36.022292+05:30",
   "u:d3b8d4a6346e34ee": "2026-12-26T16:02:06.464929+05:30",
@@ -1384,7 +1414,8 @@
   "date": "2026-12-30",
   "sent": [
    0,
-   1
+   1,
+   2
   ]
  }
 }
