@@ -957,5 +957,19 @@
   "emoji": "🔓",
   "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
   "source": "The Record"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-30T10:31:21.864551+05:30",
+  "headline": "Police arrest mastermind in nationwide airline job scam worth ₹41 crore",
+  "simple": "A former airline employee was arrested for running a fake recruitment scam targeting aviation students across India. The scam involved fake job offers and demands for money under various fees, resulting in massive financial losses.",
+  "how": "The scammer used stolen student data to pose as airline HR, offered fake cabin crew jobs, and demanded money for fees through mule accounts before cutting contact.",
+  "resolution": "Telangana Police tracked down and arrested the prime accused in Pune, recovering digital evidence.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Scam",
+  "emoji": "🎣",
+  "url": "https://the420.in/fake-airline-job-fraud-indigo-employee/",
+  "source": "The420.in"
  }
 ]
