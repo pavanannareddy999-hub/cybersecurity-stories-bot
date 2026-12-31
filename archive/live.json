@@ -1127,5 +1127,19 @@
   "emoji": "🛡️",
   "url": "https://the420.in/rbi-banks-cyberattack-stress-tests-ai/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-31T15:31:40.899153+05:30",
+  "headline": "Zoho customer data exposed after hackers trick employees",
+  "simple": "Attackers tricked two Zoho employees to gain control of their work accounts and copy data from a customer records system. Zoho has secured the accounts and says passwords, payment details, and app data remain safe.",
+  "how": "Attackers used social engineering to trick two employees, compromise their accounts, and copy data from Zoho's customer records system.",
+  "resolution": "Zoho shut off access, secured both accounts, alerted affected customers, and began an investigation while notifying authorities.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://thecyberexpress.com/zoho-data-breach-sensitive-information/",
+  "source": "The Cyber Express"
  }
 ]

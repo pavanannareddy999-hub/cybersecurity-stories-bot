@@ -901,6 +901,25 @@
    "status": "Unknown",
    "type": "news",
    "url": "https://the420.in/rbi-banks-cyberattack-stress-tests-ai/"
+  },
+  {
+   "advice": [
+    "Verify any bank account changes using a known, trusted phone number.",
+    "Ignore suspicious messages citing real invoice dates or payment requests.",
+    "Never share passwords, one-time codes, or approve unexpected sign-in prompts."
+   ],
+   "category": "Breach",
+   "date": "2026-12-31T15:31:40.899153+05:30",
+   "emoji": "🔓",
+   "headline": "Zoho customer data exposed after hackers trick employees",
+   "personal_data_exposed": true,
+   "resolution": "Zoho shut off access, secured both accounts, alerted affected customers, and began an investigation while notifying authorities.",
+   "score": 13.03,
+   "simple": "Attackers tricked two Zoho employees to gain control of their work accounts and copy data from a customer records system. Zoho has secured the accounts and says passwords, payment details, and app data remain safe.",
+   "source": "The Cyber Express",
+   "status": "Contained",
+   "type": "news",
+   "url": "https://thecyberexpress.com/zoho-data-breach-sensitive-information/"
   }
  ],
  "incidents": {
@@ -1232,6 +1251,13 @@
    "message_id": 53,
    "posted_at": "2026-12-27T16:01:20.777904+05:30",
    "status": "Unknown"
+  },
+  "zoho|breach": {
+   "has_resolution": true,
+   "headline": "Zoho customer data exposed after hackers trick employees",
+   "message_id": 89,
+   "posted_at": "2026-12-31T15:31:40.899153+05:30",
+   "status": "Contained"
   }
  },
  "plan": {
@@ -1263,8 +1289,8 @@
    },
    {
     "at": "2026-12-31T15:23:26.722510+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -1354,6 +1380,7 @@
   "t:b0f741cffb3a6fda": "2026-12-28T16:35:36.022292+05:30",
   "t:b5d5f34c3cd77112": "2026-12-23T18:32:49.595155+05:30",
   "t:c1d48053a9e51db4": "2026-12-24T22:02:06.869015+05:30",
+  "t:c3a4f763a036f006": "2026-12-31T15:33:56.146166+05:30",
   "t:c42ec05543dd1fd4": "2026-12-25T17:33:23.759795+05:30",
   "t:c91b71d3cb2c6a14": "2026-12-23T13:31:22.493093+05:30",
   "t:c9b86b96d71b80fa": "2026-12-27T19:33:39.522524+05:30",
@@ -1401,6 +1428,7 @@
   "u:5703e5c62c6a3ed6": "2026-12-25T21:02:27.588881+05:30",
   "u:5723a5401c6d1f72": "2026-12-28T21:34:14.361529+05:30",
   "u:593676d2d1edcb6d": "2026-12-25T12:32:22.618039+05:30",
+  "u:5d3cdc6422986e8e": "2026-12-31T15:33:56.146166+05:30",
   "u:6870e2a1e4037011": "2026-12-29T18:03:50.620963+05:30",
   "u:68aedcf4a1cb4282": "2026-12-24T16:04:03.667677+05:30",
   "u:6b46b9e53d9e185c": "2026-12-27T16:04:38.327990+05:30",
@@ -1493,7 +1521,8 @@
  "whatsapp": {
   "date": "2026-12-31",
   "sent": [
-   0
+   0,
+   1
   ]
  }
 }
