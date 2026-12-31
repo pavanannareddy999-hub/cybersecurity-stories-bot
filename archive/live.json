@@ -1214,5 +1214,19 @@
     ]
    ]
   ]
+ },
+ {
+  "type": "news",
+  "date": "2026-12-31T19:31:21.919299+05:30",
+  "headline": "Police arrest 7 linked to ₹5.9 crore digital arrest scam",
+  "simple": "Police arrested seven people for defrauding a 90-year-old man of ₹5.90 crore in a digital arrest scam. Scammers impersonated police officers and kept the victim under video surveillance to force money transfers. The money was laundered using bank accounts and cryptocurrency.",
+  "how": "Fraudsters impersonated police over WhatsApp video calls, threatened the victim with legal action, and tricked him into transferring ₹5.90 crore for fake RBI verification.",
+  "resolution": "Ahmedabad Cyber Crime Branch arrested seven suspects in Gujarat and Telangana following technical analysis and intelligence gathering.",
+  "status": "Unknown",
+  "status_label": null,
+  "category": "Arrest",
+  "emoji": "🚔",
+  "url": "https://the420.in/ahmedabad-digital-arrest-chinese-fraud-network/",
+  "source": "The420.in"
  }
 ]
