@@ -864,6 +864,24 @@
    "status": "Ongoing",
    "type": "news",
    "url": "https://the420.in/kanpur-interstate-apk-cyber-fraud-arrest/"
+  },
+  {
+   "advice": [
+    "Never transfer money to unknown accounts for investigations",
+    "Verify callers independently through official channels"
+   ],
+   "category": "Scam",
+   "date": "2026-12-31T09:01:06.365198+05:30",
+   "emoji": "🎣",
+   "headline": "Hong Kong Woman Loses Rs 3.22 Crore in Phone Scam",
+   "personal_data_exposed": false,
+   "resolution": null,
+   "score": 13.68,
+   "simple": "A 66-year-old woman in Hong Kong lost Rs 3.22 crore after fraudsters falsely accused her of money laundering over the phone. The scammers convinced her to transfer money into designated accounts for a supposed investigation.",
+   "source": "The420.in",
+   "status": "Ongoing",
+   "type": "news",
+   "url": "https://the420.in/66-year-old-hong-kong-woman-loses-rs-3-22-crore-in-money-laundering-phone-scam/"
   }
  ],
  "incidents": {
@@ -985,6 +1003,13 @@
    "message_id": 5,
    "posted_at": "2026-12-21T19:01:20.570673+05:30",
    "status": "Contained"
+  },
+  "hong-kong-woman-money-laundering-scam|scam": {
+   "has_resolution": false,
+   "headline": "Hong Kong Woman Loses Rs 3.22 Crore in Phone Scam",
+   "message_id": 87,
+   "posted_at": "2026-12-31T09:01:06.365198+05:30",
+   "status": "Ongoing"
   },
   "hyderabad-digital-arrest|scam": {
    "has_resolution": true,
@@ -1194,8 +1219,8 @@
    },
    {
     "at": "2026-12-31T08:57:15.594760+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -1289,6 +1314,7 @@
   "t:84db80bb3c976484": "2026-12-27T09:05:28.980014+05:30",
   "t:9081af2a783248d0": "2026-12-30T20:33:52.684908+05:30",
   "t:9275cf4bc73b2083": "2026-12-21T18:13:32.400572+05:30",
+  "t:9414ca18f87bddd5": "2026-12-31T09:02:42.626376+05:30",
   "t:95ab19be1c8f54fc": "2026-12-28T16:43:03.288123+05:30",
   "t:9956ac49f7d590f4": "2026-12-22T09:05:31.505724+05:30",
   "t:9ada49f9c367f204": "2026-12-28T16:42:17.889358+05:30",
@@ -1352,6 +1378,7 @@
   "u:68aedcf4a1cb4282": "2026-12-24T16:04:03.667677+05:30",
   "u:6b46b9e53d9e185c": "2026-12-27T16:04:38.327990+05:30",
   "u:6c09d955bc21d94a": "2026-12-28T16:39:31.101414+05:30",
+  "u:6e2ffdb9a6ae2016": "2026-12-31T09:02:42.626376+05:30",
   "u:6ece24ba78ad7f1a": "2026-12-26T22:03:55.562599+05:30",
   "u:7c2b40ead5c15218": "2026-12-23T15:26:10.834378+05:30",
   "u:7d1ff6ad007413a5": "2026-12-26T13:02:11.240140+05:30",
@@ -1436,11 +1463,9 @@
   ]
  },
  "whatsapp": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "sent": [
-   0,
-   1,
-   2
+   0
   ]
  }
 }
