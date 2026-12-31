@@ -1141,5 +1141,78 @@
   "emoji": "🔓",
   "url": "https://thecyberexpress.com/zoho-data-breach-sensitive-information/",
   "source": "The Cyber Express"
+ },
+ {
+  "type": "history",
+  "date": "2026-12-31T19:01:07.274862+05:30",
+  "headline": "Hackers leaked film scripts and broke Sony computers over a comedy movie",
+  "simple": "In November 2014, a group called Guardians of Peace leaked stolen files from Sony Pictures Entertainment and erased computer systems after demanding a movie release be stopped.",
+  "how": "Attackers gained access to Sony's network up to a year before discovery and spent months copying files. They used tools designed to stay inside systems, extract private files, and erase evidence. Once inside, they took confidential employee emails, executive salaries, and unreleased movies. On November 24, 2014, they activated a software tool that erased computer systems and rendered employee machines unusable. The hackers logged into accounts without hiding their network addresses properly, leaving traces.",
+  "resolution": "Sony hired the FBI and private security firm FireEye to clean up systems and investigate the leak. Major theater chains initially refused to show the movie, but Sony later released it digitally and in selected theaters. In 2018, the U.S. government charged a suspect named Park Jin-hyok for his role in the attack.",
+  "status": "Unknown",
+  "status_label": "Historical",
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://en.wikipedia.org/wiki/2014_Sony_Pictures_hack",
+  "source": "Wikipedia",
+  "when": "November 2014",
+  "sections": [
+   [
+    "🎬 The background",
+    [
+     "Sony Pictures Entertainment was getting ready to release a comedy movie called The Interview. The plot involved journalists recruited to assassinate North Korean leader Kim Jong Un. North Korean officials had warned the United Nations that releasing this film was an act of war. Executives had received a warning email demanding money on November 21, but treated it as spam."
+    ]
+   ],
+   [
+    "⏱ What happened",
+    [
+     "On November 21, 2014, Sony executives received an email demanding monetary compensation or the company would be bombarded.",
+     "On November 24, 2014, malware broke Sony computers and displayed warnings from a group calling themselves Guardians of Peace.",
+     "In the days following November 24, 2014, the hackers began leaking unreleased films and private employee data online.",
+     "On December 16, 2014, the group threatened terrorist attacks against movie theaters that planned to screen the film.",
+     "On December 19, 2014, the FBI formally stated that the government of North Korea was connected to the cyberattack.",
+     "On December 24, 2014, Sony released the film for digital download before a limited theater release the next day.",
+     "On September 6, 2018, the U.S. Department of Justice charged North Korean citizen Park Jin-hyok for his role in the attack."
+    ]
+   ],
+   [
+    "🛠 How it worked",
+    [
+     "Attackers gained access to Sony's network up to a year before discovery and spent months copying files. They used tools designed to stay inside systems, extract private files, and erase evidence. Once inside, they took confidential employee emails, executive salaries, and unreleased movies. On November 24, 2014, they activated a software tool that erased computer systems and rendered employee machines unusable. The hackers logged into accounts without hiding their network addresses properly, leaving traces."
+    ]
+   ],
+   [
+    "💥 The damage",
+    [
+     "The attackers wiped Sony's computer systems and claimed to steal over 100 terabytes of data, including 47,000 Social Security numbers. Unreleased movies, scripts, and embarrassing executive emails were published online for the public to read. Sony set aside $15 million in 2015 for ongoing damages and later agreed to pay up to $8 million in a lawsuit settlement with employees."
+    ]
+   ],
+   [
+    "🔍 How it ended",
+    [
+     "Sony hired the FBI and private security firm FireEye to clean up systems and investigate the leak. Major theater chains initially refused to show the movie, but Sony later released it digitally and in selected theaters. In 2018, the U.S. government charged a suspect named Park Jin-hyok for his role in the attack."
+    ]
+   ],
+   [
+    "👤 Who was behind it",
+    [
+     "U.S. officials said North Korea sponsored the attack, and the U.S. charged North Korean citizen Park Jin-hyok. North Korea denied all responsibility."
+    ]
+   ],
+   [
+    "📌 Why it made history",
+    [
+     "The U.S. government called the attack an assault on freedom of expression and placed economic sanctions on North Korea. Sony improved its cybersecurity infrastructure and agreed to pay up to $8 million to settle lawsuits from employees."
+    ]
+   ],
+   [
+    "✅ What we can learn",
+    [
+     "Never ignore strange demand emails or treat unusual executive messages as harmless spam.",
+     "Store personal details like Social Security numbers in separate, strongly protected systems.",
+     "Keep computer backups ready so erased files and broken systems can be recovered quickly."
+    ]
+   ]
+  ]
  }
 ]
