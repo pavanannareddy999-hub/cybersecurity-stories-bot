@@ -1113,5 +1113,19 @@
   "emoji": "🎣",
   "url": "https://the420.in/66-year-old-hong-kong-woman-loses-rs-3-22-crore-in-money-laundering-phone-scam/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-31T12:01:07.650632+05:30",
+  "headline": "RBI orders Indian banks to conduct mandatory cyberattack stress tests",
+  "simple": "The Reserve Bank of India has ordered banks to simulate over 24 cyberattack scenarios to test their security. The mandatory directive follows recent cyberattacks on Indian financial institutions that led to massive financial losses and service disruptions.",
+  "how": null,
+  "resolution": "The RBI ordered banks to run cybersecurity stress tests and submit their findings within 10 days of completion.",
+  "status": "Unknown",
+  "status_label": null,
+  "category": "Other",
+  "emoji": "🛡️",
+  "url": "https://the420.in/rbi-banks-cyberattack-stress-tests-ai/",
+  "source": "The420.in"
  }
 ]
