@@ -939,6 +939,24 @@
    "status": "Unknown",
    "type": "news",
    "url": "https://the420.in/ahmedabad-digital-arrest-chinese-fraud-network/"
+  },
+  {
+   "advice": [
+    "Use strong, unique passwords across all accounts",
+    "Enable multi-factor authentication whenever possible"
+   ],
+   "category": "Other",
+   "date": "2026-12-31T21:01:04.662977+05:30",
+   "emoji": "🛡️",
+   "headline": "Anthropic Foils Cyberattacks Targeting Its Systems",
+   "personal_data_exposed": false,
+   "resolution": "Anthropic blocked the hacking attempts and announced plans to strengthen its cybersecurity defenses.",
+   "score": 13.3,
+   "simple": "Artificial intelligence company Anthropic successfully blocked cyberattacks aimed at its systems. The company stated that no data was stolen and its AI models were not compromised.",
+   "source": "SecurityWeek",
+   "status": "Contained",
+   "type": "news",
+   "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/"
   }
  ],
  "incidents": {
@@ -954,6 +972,13 @@
    "headline": "Police arrest mastermind in nationwide airline job scam worth ₹41 crore",
    "message_id": 78,
    "posted_at": "2026-12-30T10:31:21.864551+05:30",
+   "status": "Contained"
+  },
+  "anthropic|other": {
+   "has_resolution": true,
+   "headline": "Anthropic Foils Cyberattacks Targeting Its Systems",
+   "message_id": 93,
+   "posted_at": "2026-12-31T21:01:04.662977+05:30",
    "status": "Contained"
   },
   "apple|vulnerability": {
@@ -1339,8 +1364,8 @@
    },
    {
     "at": "2026-12-31T20:34:20.016323+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    }
   ]
@@ -1391,6 +1416,7 @@
   "t:8452ad96250b3963": "2026-12-29T13:02:52.312279+05:30",
   "t:84b1e2e3c535b31a": "2026-12-28T16:39:31.101414+05:30",
   "t:84db80bb3c976484": "2026-12-27T09:05:28.980014+05:30",
+  "t:8d87825f40b52361": "2026-12-31T21:08:28.938891+05:30",
   "t:9081af2a783248d0": "2026-12-30T20:33:52.684908+05:30",
   "t:9275cf4bc73b2083": "2026-12-21T18:13:32.400572+05:30",
   "t:9414ca18f87bddd5": "2026-12-31T09:02:42.626376+05:30",
@@ -1401,6 +1427,7 @@
   "t:9c4aeeab5ab1fcdb": "2026-12-25T21:02:27.588881+05:30",
   "t:9f6186530b4cf37e": "2026-12-24T13:02:20.988205+05:30",
   "t:a403ff192efe275a": "2026-12-24T18:33:16.044093+05:30",
+  "t:a6d55e63658fffd1": "2026-12-31T21:05:32.516258+05:30",
   "t:a6ebc506ef5e6c25": "2026-12-23T09:34:48.470991+05:30",
   "t:ad1d4603fe49e624": "2026-12-27T22:03:22.063784+05:30",
   "t:b0a8a64d4c01b085": "2026-12-30T10:33:05.440635+05:30",
@@ -1417,6 +1444,7 @@
   "t:d8675808d1ad0865": "2026-12-22T12:35:13.338219+05:30",
   "t:db0032744703d9f3": "2026-12-28T17:32:09.040496+05:30",
   "t:e331003ec78a589b": "2026-12-26T22:01:17.729629+05:30",
+  "t:ea0ce97d51ef4510": "2026-12-31T21:05:32.516326+05:30",
   "t:eba2a7bac916da01": "2026-12-22T17:34:17.493600+05:30",
   "t:efd481d413480821": "2026-12-30T18:36:57.093860+05:30",
   "t:eff80c9f54c4a027": "2026-12-23T12:35:05.872533+05:30",
@@ -1451,6 +1479,7 @@
   "u:51e3ddd09490e3b3": "2026-12-26T20:02:02.794588+05:30",
   "u:531378bf3ae9996f": "2026-12-29T21:36:48.518862+05:30",
   "u:5327d68d4c93fefa": "2026-12-21T18:13:32.400572+05:30",
+  "u:546f676dfab6c55b": "2026-12-31T21:05:32.516258+05:30",
   "u:54b69be4604413b1": "2026-12-23T15:28:44.009715+05:30",
   "u:5703e5c62c6a3ed6": "2026-12-25T21:02:27.588881+05:30",
   "u:5723a5401c6d1f72": "2026-12-28T21:34:14.361529+05:30",
@@ -1469,6 +1498,7 @@
   "u:85b6c4f8c273c0db": "2026-12-28T10:35:19.810335+05:30",
   "u:85c5863f82cc158f": "2026-12-27T19:33:39.522524+05:30",
   "u:8702da20e54e6992": "2026-12-24T08:29:08.844186+05:30",
+  "u:8bae3c7ab7a93ab5": "2026-12-31T21:05:32.516326+05:30",
   "u:8ca3b88bceb08f25": "2026-12-30T20:32:02.777585+05:30",
   "u:8eebb84131886928": "2026-12-21T18:38:36.979061+05:30",
   "u:8f8396e16e298333": "2026-12-28T17:32:09.040496+05:30",
@@ -1495,6 +1525,7 @@
   "u:d372a95f084ee475": "2026-12-26T22:01:17.729629+05:30",
   "u:d397e7cca027ad09": "2026-12-28T16:35:36.022292+05:30",
   "u:d3b8d4a6346e34ee": "2026-12-26T16:02:06.464929+05:30",
+  "u:dbfbdf640a8007c6": "2026-12-31T21:08:28.938891+05:30",
   "u:dedcfbcb6272a851": "2026-12-27T13:02:40.377966+05:30",
   "u:e0641c2f4bcfb13a": "2026-12-28T16:42:17.889358+05:30",
   "u:e4879219224ff285": "2026-12-26T09:33:15.187632+05:30",

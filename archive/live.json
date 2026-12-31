@@ -1228,5 +1228,19 @@
   "emoji": "🚔",
   "url": "https://the420.in/ahmedabad-digital-arrest-chinese-fraud-network/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2026-12-31T21:01:04.662977+05:30",
+  "headline": "Anthropic Foils Cyberattacks Targeting Its Systems",
+  "simple": "Artificial intelligence company Anthropic successfully blocked cyberattacks aimed at its systems. The company stated that no data was stolen and its AI models were not compromised.",
+  "how": null,
+  "resolution": "Anthropic blocked the hacking attempts and announced plans to strengthen its cybersecurity defenses.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Other",
+  "emoji": "🛡️",
+  "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+  "source": "SecurityWeek"
  }
 ]
