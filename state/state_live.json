@@ -1029,6 +1029,24 @@
    "status": "Unknown",
    "type": "news",
    "url": "https://the420.in/singapore-pick-network-cyberattack-data-breach/"
+  },
+  {
+   "advice": [
+    "Keep financial apps updated",
+    "Monitor account activity regularly"
+   ],
+   "category": "Breach",
+   "date": "2027-01-01T22:31:43.437030+05:30",
+   "emoji": "🔓",
+   "headline": "Coinbase fixes deposit bug used by attackers to steal cash",
+   "personal_data_exposed": false,
+   "resolution": "Coinbase fixed the deposit bug and confirmed customer funds were safe.",
+   "score": 10.04,
+   "simple": "Attackers exploited a deposit processing bug to steal corporate cash from Coinbase. Coinbase fixed the flaw and stated that customer funds were not affected.",
+   "source": "The Cyber Express",
+   "status": "Patched",
+   "type": "news",
+   "url": "https://thecyberexpress.com/weekly-roundup-coinbase-woolworths-cyberattack/"
   }
  ],
  "incidents": {
@@ -1125,10 +1143,10 @@
   },
   "coinbase|breach": {
    "has_resolution": true,
-   "headline": "Coinbase customer ID data exposed in third-party vendor hack",
+   "headline": "Coinbase fixes deposit bug used by attackers to steal cash",
    "message_id": 6,
-   "posted_at": "2026-12-21T22:01:18.184165+05:30",
-   "status": "Contained"
+   "posted_at": "2027-01-01T22:31:43.437030+05:30",
+   "status": "Patched"
   },
   "delhi-police-crypto-fraud|arrest": {
    "has_resolution": true,
@@ -1476,8 +1494,8 @@
    },
    {
     "at": "2027-01-01T22:08:23.991535+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    }
   ]
@@ -1531,6 +1549,7 @@
   "t:8210b0b6427f2042": "2026-12-25T16:33:06.478523+05:30",
   "t:831e5e02e303eaa8": "2026-12-27T13:02:40.377966+05:30",
   "t:8452ad96250b3963": "2026-12-29T13:02:52.312279+05:30",
+  "t:849a9458c1e3811e": "2027-01-01T22:34:49.608325+05:30",
   "t:84b1e2e3c535b31a": "2026-12-28T16:39:31.101414+05:30",
   "t:84db80bb3c976484": "2026-12-27T09:05:28.980014+05:30",
   "t:8d87825f40b52361": "2026-12-31T21:08:28.938891+05:30",
@@ -1545,6 +1564,7 @@
   "t:9c4aeeab5ab1fcdb": "2026-12-25T21:02:27.588881+05:30",
   "t:9f6186530b4cf37e": "2026-12-24T13:02:20.988205+05:30",
   "t:a1c76d7da3461227": "2027-01-01T15:02:35.844901+05:30",
+  "t:a2837a2423024c15": "2027-01-01T22:35:44.117765+05:30",
   "t:a403ff192efe275a": "2026-12-24T18:33:16.044093+05:30",
   "t:a6d55e63658fffd1": "2026-12-31T21:05:32.516258+05:30",
   "t:a6ebc506ef5e6c25": "2026-12-23T09:34:48.470991+05:30",
@@ -1566,6 +1586,7 @@
   "t:db0032744703d9f3": "2026-12-28T17:32:09.040496+05:30",
   "t:e331003ec78a589b": "2026-12-26T22:01:17.729629+05:30",
   "t:ea0ce97d51ef4510": "2026-12-31T21:05:32.516326+05:30",
+  "t:eae7af82e327ef27": "2027-01-01T22:31:55.534494+05:30",
   "t:eba2a7bac916da01": "2026-12-22T17:34:17.493600+05:30",
   "t:efd481d413480821": "2026-12-30T18:36:57.093860+05:30",
   "t:eff80c9f54c4a027": "2026-12-23T12:35:05.872533+05:30",
@@ -1596,6 +1617,7 @@
   "u:46dc739debafc462": "2026-12-24T16:05:59.299937+05:30",
   "u:4881b4529be49bc3": "2026-12-28T16:39:15.463061+05:30",
   "u:498dbc4c6fefaca2": "2026-12-22T12:01:48.946489+05:30",
+  "u:4adbf813d84f5339": "2027-01-01T22:34:49.608325+05:30",
   "u:4d4af6a438dd64e2": "2027-01-01T15:01:35.706318+05:30",
   "u:4fb8420d92d564a8": "2026-12-21T22:02:36.730700+05:30",
   "u:4fe92e6368c5cf41": "2026-12-21T19:04:05.255483+05:30",
@@ -1614,6 +1636,7 @@
   "u:6c09d955bc21d94a": "2026-12-28T16:39:31.101414+05:30",
   "u:6e2ffdb9a6ae2016": "2026-12-31T09:02:42.626376+05:30",
   "u:6ece24ba78ad7f1a": "2026-12-26T22:03:55.562599+05:30",
+  "u:744661d2cd240915": "2027-01-01T22:31:55.534494+05:30",
   "u:7c2b40ead5c15218": "2026-12-23T15:26:10.834378+05:30",
   "u:7d1ff6ad007413a5": "2026-12-26T13:02:11.240140+05:30",
   "u:7fa03dfe2e5f7c45": "2026-12-23T12:35:05.872533+05:30",
@@ -1653,6 +1676,7 @@
   "u:d397e7cca027ad09": "2026-12-28T16:35:36.022292+05:30",
   "u:d3b8d4a6346e34ee": "2026-12-26T16:02:06.464929+05:30",
   "u:dbfbdf640a8007c6": "2026-12-31T21:08:28.938891+05:30",
+  "u:dd8c492c86c9fb4f": "2027-01-01T22:35:44.117765+05:30",
   "u:dedcfbcb6272a851": "2026-12-27T13:02:40.377966+05:30",
   "u:e0641c2f4bcfb13a": "2026-12-28T16:42:17.889358+05:30",
   "u:e4879219224ff285": "2026-12-26T09:33:15.187632+05:30",

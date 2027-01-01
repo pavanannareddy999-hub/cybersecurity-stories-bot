@@ -1370,5 +1370,19 @@
   "emoji": "🔓",
   "url": "https://the420.in/singapore-pick-network-cyberattack-data-breach/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2027-01-01T22:31:43.437030+05:30",
+  "headline": "Coinbase fixes deposit bug used by attackers to steal cash",
+  "simple": "Attackers exploited a deposit processing bug to steal corporate cash from Coinbase. Coinbase fixed the flaw and stated that customer funds were not affected.",
+  "how": "Attackers exploited a deposit processing bug on December 25 to withdraw corporate cash.",
+  "resolution": "Coinbase fixed the deposit bug and confirmed customer funds were safe.",
+  "status": "Patched",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://thecyberexpress.com/weekly-roundup-coinbase-woolworths-cyberattack/",
+  "source": "The Cyber Express"
  }
 ]
