@@ -1391,8 +1391,8 @@
    },
    {
     "at": "2027-01-01T13:25:46.851386+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "alert"
    },
    {
