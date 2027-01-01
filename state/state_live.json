@@ -1430,72 +1430,66 @@
   }
  },
  "plan": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "slots": [
    {
-    "at": "2027-01-01T07:30:00+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2027-01-02T07:30:00+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "tip"
    },
    {
-    "at": "2027-01-01T09:51:27.776358+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2027-01-02T10:27:01.819231+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "news"
    },
    {
-    "at": "2027-01-01T10:30:00+05:30",
-    "status": "done",
-    "tries": 1,
-    "type": "monthly"
+    "at": "2027-01-02T11:00:00+05:30",
+    "status": "pending",
+    "tries": 0,
+    "type": "scam"
    },
    {
-    "at": "2027-01-01T12:57:00.931165+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2027-01-02T11:23:20.218026+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "news"
    },
    {
-    "at": "2027-01-01T13:25:46.851386+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2027-01-02T12:51:06.628999+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "alert"
    },
    {
-    "at": "2027-01-01T14:34:25.934403+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2027-01-02T14:14:26.916120+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "news"
    },
    {
-    "at": "2027-01-01T18:22:39.596036+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2027-01-02T17:12:49.617817+05:30",
+    "status": "pending",
+    "tries": 0,
+    "type": "news"
+   },
+   {
+    "at": "2027-01-02T18:31:29.132319+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "alert"
    },
    {
-    "at": "2027-01-01T18:30:00+05:30",
-    "status": "done",
-    "tries": 1,
-    "type": "quiz"
-   },
-   {
-    "at": "2027-01-01T19:00:00+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2027-01-02T19:00:00+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "history"
    },
    {
-    "at": "2027-01-01T19:04:15.051535+05:30",
-    "status": "done",
-    "tries": 1,
-    "type": "news"
-   },
-   {
-    "at": "2027-01-01T22:08:23.991535+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2027-01-02T21:56:28.027856+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "news"
    }
   ]
