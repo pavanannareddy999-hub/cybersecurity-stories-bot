@@ -1256,5 +1256,19 @@
   "emoji": "🔓",
   "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
   "source": "BleepingComputer"
+ },
+ {
+  "type": "news",
+  "date": "2027-01-01T13:00:58.254296+05:30",
+  "headline": "Police arrest 20-year-old behind fake traffic challan mobile app scam",
+  "simple": "Police arrested a 20-year-old man for running a fake traffic challan scam targeting nearly 30,000 people across India. The scam used malicious Android apps sent via WhatsApp to hack phones and steal money. Authorities launched an investigation after a victim reported losing ₹1.5 lakh.",
+  "how": "Scammers sent fake traffic fine app files (APKs) over WhatsApp. Downloading the malicious apps gave fraudsters access to victims' smartphones and banking systems to carry out financial fraud.",
+  "resolution": "Police analyzed the malicious app, digital evidence, and network traffic to trace the infrastructure to the suspect in Jharkhand and arrest him.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Arrest",
+  "emoji": "🚔",
+  "url": "https://the420.in/school-topper-fake-traffic-challan-scam/",
+  "source": "The420.in"
  }
 ]
