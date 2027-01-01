@@ -1270,5 +1270,19 @@
   "emoji": "🚔",
   "url": "https://the420.in/school-topper-fake-traffic-challan-scam/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2027-01-01T15:01:02.210036+05:30",
+  "headline": "Luxury brand Brunello Cucinelli suffers data theft and ransom demand",
+  "simple": "Italian fashion brand Brunello Cucinelli confirmed hackers stole corporate files and personal data from its systems. The hackers demanded a ransom to not publish the stolen information. The company said its sales, production, and website operations are still working normally.",
+  "how": "Hackers breached company systems and an investor relations server, stealing corporate data, customer details, and job applicant information while attempting further intrusions.",
+  "resolution": "The company is investigating the attack, working to contain further intrusions, and noted that normal operations continue.",
+  "status": "Ongoing",
+  "status_label": null,
+  "category": "Ransomware",
+  "emoji": "🔒",
+  "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+  "source": "The Record"
  }
 ]

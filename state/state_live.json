@@ -994,6 +994,24 @@
    "status": "Contained",
    "type": "news",
    "url": "https://the420.in/school-topper-fake-traffic-challan-scam/"
+  },
+  {
+   "advice": [
+    "Watch out for fake emails or messages claiming to be from the brand",
+    "Monitor your online accounts for any unusual activity"
+   ],
+   "category": "Ransomware",
+   "date": "2027-01-01T15:01:02.210036+05:30",
+   "emoji": "🔒",
+   "headline": "Luxury brand Brunello Cucinelli suffers data theft and ransom demand",
+   "personal_data_exposed": false,
+   "resolution": "The company is investigating the attack, working to contain further intrusions, and noted that normal operations continue.",
+   "score": 11.21,
+   "simple": "Italian fashion brand Brunello Cucinelli confirmed hackers stole corporate files and personal data from its systems. The hackers demanded a ransom to not publish the stolen information. The company said its sales, production, and website operations are still working normally.",
+   "source": "The Record",
+   "status": "Ongoing",
+   "type": "news",
+   "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom"
   }
  ],
  "incidents": {
@@ -1059,6 +1077,13 @@
    "message_id": 51,
    "posted_at": "2026-12-27T09:01:20.124789+05:30",
    "status": "Contained"
+  },
+  "brunello-cucinelli|ransomware": {
+   "has_resolution": true,
+   "headline": "Luxury brand Brunello Cucinelli suffers data theft and ransom demand",
+   "message_id": 98,
+   "posted_at": "2027-01-01T15:01:02.210036+05:30",
+   "status": "Ongoing"
   },
   "central-bank-of-india|breach": {
    "has_resolution": true,
@@ -1397,8 +1422,8 @@
    },
    {
     "at": "2027-01-01T14:34:25.934403+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -1435,8 +1460,10 @@
  },
  "seen": {
   "t:00bf3715798f3b81": "2026-12-23T12:35:05.872586+05:30",
+  "t:01d3a88dc14d7d02": "2027-01-01T15:01:35.706318+05:30",
   "t:0b364f6343e733b1": "2026-12-25T21:01:43.835414+05:30",
   "t:0f8c2e1e6a43fd2d": "2026-12-29T21:34:01.591542+05:30",
+  "t:101059c784939a8d": "2027-01-01T15:01:54.717265+05:30",
   "t:117c97ce85e50336": "2026-12-28T10:35:19.810335+05:30",
   "t:12383b16a63495ae": "2026-12-25T21:01:23.388318+05:30",
   "t:146a40310bbf2dd6": "2026-12-31T19:33:42.547064+05:30",
@@ -1492,10 +1519,12 @@
   "t:9ada49f9c367f204": "2026-12-28T16:42:17.889358+05:30",
   "t:9c4aeeab5ab1fcdb": "2026-12-25T21:02:27.588881+05:30",
   "t:9f6186530b4cf37e": "2026-12-24T13:02:20.988205+05:30",
+  "t:a1c76d7da3461227": "2027-01-01T15:02:35.844901+05:30",
   "t:a403ff192efe275a": "2026-12-24T18:33:16.044093+05:30",
   "t:a6d55e63658fffd1": "2026-12-31T21:05:32.516258+05:30",
   "t:a6ebc506ef5e6c25": "2026-12-23T09:34:48.470991+05:30",
   "t:ad1d4603fe49e624": "2026-12-27T22:03:22.063784+05:30",
+  "t:ad5391d75b67f55e": "2027-01-01T15:01:35.519485+05:30",
   "t:b0a8a64d4c01b085": "2026-12-30T10:33:05.440635+05:30",
   "t:b0f741cffb3a6fda": "2026-12-28T16:35:36.022292+05:30",
   "t:b5d5f34c3cd77112": "2026-12-23T18:32:49.595155+05:30",
@@ -1506,6 +1535,7 @@
   "t:c9b86b96d71b80fa": "2026-12-27T19:33:39.522524+05:30",
   "t:cdcc0f92eac9042d": "2026-12-24T16:05:59.299937+05:30",
   "t:ce23428e47be3ca8": "2026-12-23T22:33:34.606595+05:30",
+  "t:d408c5cc7d735de9": "2027-01-01T15:01:54.632624+05:30",
   "t:d4502eed50b5672e": "2026-12-28T16:39:15.463061+05:30",
   "t:d8675808d1ad0865": "2026-12-22T12:35:13.338219+05:30",
   "t:db0032744703d9f3": "2026-12-28T17:32:09.040496+05:30",
@@ -1534,12 +1564,14 @@
   "u:292db58bfe496470": "2026-12-27T22:02:08.094053+05:30",
   "u:29957b06a03ef750": "2026-12-27T09:05:28.980014+05:30",
   "u:3230af116a7ad80d": "2026-12-25T21:01:23.388318+05:30",
+  "u:3295d426734b9e88": "2027-01-01T15:01:54.632624+05:30",
   "u:3605c255e1b92c38": "2026-12-28T16:41:27.092856+05:30",
   "u:3b0a167c69a92c51": "2026-12-28T17:34:24.224528+05:30",
   "u:3e387395b4bde4af": "2026-12-23T13:31:22.493093+05:30",
   "u:46dc739debafc462": "2026-12-24T16:05:59.299937+05:30",
   "u:4881b4529be49bc3": "2026-12-28T16:39:15.463061+05:30",
   "u:498dbc4c6fefaca2": "2026-12-22T12:01:48.946489+05:30",
+  "u:4d4af6a438dd64e2": "2027-01-01T15:01:35.706318+05:30",
   "u:4fb8420d92d564a8": "2026-12-21T22:02:36.730700+05:30",
   "u:4fe92e6368c5cf41": "2026-12-21T19:04:05.255483+05:30",
   "u:51e3ddd09490e3b3": "2026-12-26T20:02:02.794588+05:30",
@@ -1568,11 +1600,13 @@
   "u:8ca3b88bceb08f25": "2026-12-30T20:32:02.777585+05:30",
   "u:8eebb84131886928": "2026-12-21T18:38:36.979061+05:30",
   "u:8f8396e16e298333": "2026-12-28T17:32:09.040496+05:30",
+  "u:907f243133d7a8a2": "2027-01-01T15:01:54.717265+05:30",
   "u:914d816afe52f4d8": "2026-12-25T16:33:06.478523+05:30",
   "u:9236449bc2553f72": "2026-12-30T18:36:57.093860+05:30",
   "u:93b180fd5bcfcafc": "2026-12-25T17:31:57.660156+05:30",
   "u:9d859e75e8e9c49d": "2027-01-01T10:05:28.225923+05:30",
   "u:a040a378fbcbfaad": "2026-12-28T12:05:30.725960+05:30",
+  "u:a3776f0309d7ee1a": "2027-01-01T15:02:35.844901+05:30",
   "u:a57fa4efc83b51a0": "2026-12-24T22:02:06.869015+05:30",
   "u:a6c43603ba6c6b2d": "2026-12-25T10:33:16.550130+05:30",
   "u:ab2b9e6581da91d6": "2026-12-30T20:33:52.684908+05:30",
@@ -1605,6 +1639,7 @@
   "u:f173900c8186e94a": "2027-01-01T13:01:44.830855+05:30",
   "u:f3a78e5d02155393": "2026-12-25T21:01:43.835414+05:30",
   "u:f592348a225ae1f2": "2026-12-25T21:01:23.544343+05:30",
+  "u:f73ae69db514e01f": "2027-01-01T15:01:35.519485+05:30",
   "u:fe1f35f32af31c5b": "2026-12-31T19:33:42.547064+05:30"
  },
  "used": {
