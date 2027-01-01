@@ -1012,6 +1012,23 @@
    "status": "Ongoing",
    "type": "news",
    "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom"
+  },
+  {
+   "advice": [
+    "Stay alert for suspicious text messages and phone calls."
+   ],
+   "category": "Breach",
+   "date": "2027-01-01T20:00:59.194453+05:30",
+   "emoji": "🔓",
+   "headline": "Singapore's Pick Network cyber breach exposes parcel and driver records",
+   "personal_data_exposed": true,
+   "resolution": "Pick Network disabled the affected portal, strengthened access controls, and reported the incident to Singapore's data protection commission.",
+   "score": 12.68,
+   "simple": "Singapore's Pick Network suffered a cyber breach exposing parcel and driver records. Attackers accessed mobile numbers and email addresses through the company's integration system. No payment details were stolen, and the affected portal was disabled.",
+   "source": "The420.in",
+   "status": "Unknown",
+   "type": "news",
+   "url": "https://the420.in/singapore-pick-network-cyberattack-data-breach/"
   }
  ],
  "incidents": {
@@ -1274,6 +1291,13 @@
    "posted_at": "2026-12-29T14:31:14.379278+05:30",
    "status": "Contained"
   },
+  "pick-network|breach": {
+   "has_resolution": true,
+   "headline": "Singapore's Pick Network cyber breach exposes parcel and driver records",
+   "message_id": 102,
+   "posted_at": "2027-01-01T20:00:59.194453+05:30",
+   "status": "Unknown"
+  },
   "pune-woman-ed|scam": {
    "has_resolution": true,
    "headline": "Pune Woman Scammed Out of ₹15 Lakh by Fake Officials",
@@ -1446,8 +1470,8 @@
    },
    {
     "at": "2027-01-01T19:04:15.051535+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -1516,6 +1540,7 @@
   "t:95ab19be1c8f54fc": "2026-12-28T16:43:03.288123+05:30",
   "t:9956ac49f7d590f4": "2026-12-22T09:05:31.505724+05:30",
   "t:997826469366f8b9": "2026-12-31T12:05:53.332231+05:30",
+  "t:9a99dce1ae847450": "2027-01-01T20:03:56.504900+05:30",
   "t:9ada49f9c367f204": "2026-12-28T16:42:17.889358+05:30",
   "t:9c4aeeab5ab1fcdb": "2026-12-25T21:02:27.588881+05:30",
   "t:9f6186530b4cf37e": "2026-12-24T13:02:20.988205+05:30",
@@ -1632,6 +1657,7 @@
   "u:e0641c2f4bcfb13a": "2026-12-28T16:42:17.889358+05:30",
   "u:e4879219224ff285": "2026-12-26T09:33:15.187632+05:30",
   "u:e7b1be9c76fc328f": "2026-12-30T10:33:05.440635+05:30",
+  "u:e7b6da686ecd4d92": "2027-01-01T20:03:56.504900+05:30",
   "u:e7c324ba0d35ef90": "2026-12-29T13:02:52.312279+05:30",
   "u:e98c89b15da4c6b1": "2026-12-31T12:05:53.332231+05:30",
   "u:ebe397d0e74181c0": "2026-12-22T09:05:31.505724+05:30",
@@ -1688,7 +1714,8 @@
   "date": "2027-01-01",
   "sent": [
    0,
-   1
+   1,
+   2
   ]
  }
 }

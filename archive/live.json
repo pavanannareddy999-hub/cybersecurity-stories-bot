@@ -1356,5 +1356,19 @@
     ]
    ]
   ]
+ },
+ {
+  "type": "news",
+  "date": "2027-01-01T20:00:59.194453+05:30",
+  "headline": "Singapore's Pick Network cyber breach exposes parcel and driver records",
+  "simple": "Singapore's Pick Network suffered a cyber breach exposing parcel and driver records. Attackers accessed mobile numbers and email addresses through the company's integration system. No payment details were stolen, and the affected portal was disabled.",
+  "how": "Unauthorized access occurred within Pick Network's integration system.",
+  "resolution": "Pick Network disabled the affected portal, strengthened access controls, and reported the incident to Singapore's data protection commission.",
+  "status": "Unknown",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://the420.in/singapore-pick-network-cyberattack-data-breach/",
+  "source": "The420.in"
  }
 ]
