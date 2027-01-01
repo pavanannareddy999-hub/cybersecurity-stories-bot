@@ -1284,5 +1284,77 @@
   "emoji": "🔒",
   "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
   "source": "The Record"
+ },
+ {
+  "type": "history",
+  "date": "2027-01-01T19:01:02.921566+05:30",
+  "headline": "The famous hacker who became a fugitive and later ran security firms",
+  "simple": "Kevin Mitnick spent two-and-a-half years as a fugitive, using cloned cellular phones to hide his location while breaking into computer networks.",
+  "how": "Mitnick gained unauthorized access to dozens of computer networks while he was a fugitive. He used cloned cellular phones to hide his location and copied valuable proprietary software from major cellular telephone and computer companies. He also intercepted and stole computer passwords, altered computer networks, and broke into and read private emails.",
+  "resolution": "The Federal Bureau of Investigation arrested Mitnick on February 15, 1995, in Raleigh, North Carolina. He was sentenced to prison and served five years, including time pre-trial and in solitary confinement. Following his release in January 2000, he later worked as a security consultant and ran his own security firms.",
+  "status": "Unknown",
+  "status_label": "Historical",
+  "category": "Arrest",
+  "emoji": "🚔",
+  "url": "https://en.wikipedia.org/wiki/Kevin_Mitnick",
+  "source": "Wikipedia",
+  "when": "1979 to 1995",
+  "sections": [
+   [
+    "🎬 The background",
+    [
+     "Kevin David Mitnick grew up in Los Angeles, California, and gained unauthorized access to a computer network for the first time in 1979 at age 16. Later, near the end of a period of supervised release, he hacked into Pacific Bell voicemail computers."
+    ]
+   ],
+   [
+    "⏱ What happened",
+    [
+     "In 1979 at age 16, Mitnick gained unauthorized access to the Ark, a computer system used by Digital Equipment Corporation.",
+     "In 1988, Mitnick was charged and convicted for breaking into DEC's computer network and copying company software.",
+     "After hacking Pacific Bell voicemail computers, a warrant was issued and Mitnick fled, becoming a fugitive for two-and-a-half years.",
+     "On February 15, 1995, the Federal Bureau of Investigation arrested Mitnick at his apartment in Raleigh, North Carolina.",
+     "In 1999, Mitnick pleaded guilty to four counts of wire fraud, two counts of computer fraud, and one count of illegally intercepting a wire communication.",
+     "On January 21, 2000, Mitnick was released from federal prison."
+    ]
+   ],
+   [
+    "🛠 How it worked",
+    [
+     "Mitnick gained unauthorized access to dozens of computer networks while he was a fugitive. He used cloned cellular phones to hide his location and copied valuable proprietary software from major cellular telephone and computer companies. He also intercepted and stole computer passwords, altered computer networks, and broke into and read private emails."
+    ]
+   ],
+   [
+    "💥 The damage",
+    [
+     "Valuable proprietary software was copied from some of the country's largest cellular telephone and computer companies. Passwords were stolen, private emails were read, and computer networks were altered during the years of unauthorized access."
+    ]
+   ],
+   [
+    "🔍 How it ended",
+    [
+     "The Federal Bureau of Investigation arrested Mitnick on February 15, 1995, in Raleigh, North Carolina. He was sentenced to prison and served five years, including time pre-trial and in solitary confinement. Following his release in January 2000, he later worked as a security consultant and ran his own security firms."
+    ]
+   ],
+   [
+    "👤 Who was behind it",
+    [
+     "The United States Department of Justice and federal authorities stated that Kevin Mitnick carried out these computer crimes."
+    ]
+   ],
+   [
+    "📌 Why it made history",
+    [
+     "The case against Mitnick tested new laws enacted for dealing with computer crime and raised public awareness of security involving networked computers. The story is often cited today as an example of the influence of news media on law enforcement personnel."
+    ]
+   ],
+   [
+    "✅ What we can learn",
+    [
+     "Never share your computer passwords with anyone else.",
+     "Report suspicious phone calls asking for network access.",
+     "Keep personal devices updated and securely locked."
+    ]
+   ]
+  ]
  }
 ]
