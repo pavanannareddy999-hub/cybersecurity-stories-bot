@@ -1242,5 +1242,19 @@
   "emoji": "🛡️",
   "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
   "source": "SecurityWeek"
+ },
+ {
+  "type": "news",
+  "date": "2027-01-01T10:01:01.608751+05:30",
+  "headline": "Vail Resorts breach exposes 8.9 million unique email addresses",
+  "simple": "Hackers breached ski resort operator Vail Resorts and published stolen company data. Security researchers found 8.9 million unique email addresses along with names, dates of birth, and partial credit card details. Vail Resorts contained the attack and alerted federal police.",
+  "how": "Attackers used phishing campaigns impersonating major brands to steal single sign-on (SSO) login details and access a portion of the company's network.",
+  "resolution": "Vail Resorts security teams detected the unauthorized access, contained the incident, and notified federal law enforcement.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+  "source": "BleepingComputer"
  }
 ]

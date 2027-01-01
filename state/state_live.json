@@ -957,6 +957,24 @@
    "status": "Contained",
    "type": "news",
    "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/"
+  },
+  {
+   "advice": [
+    "Watch out for phishing emails and fake password resets",
+    "Use strong, unique passwords for your online accounts"
+   ],
+   "category": "Breach",
+   "date": "2027-01-01T10:01:01.608751+05:30",
+   "emoji": "🔓",
+   "headline": "Vail Resorts breach exposes 8.9 million unique email addresses",
+   "personal_data_exposed": true,
+   "resolution": "Vail Resorts security teams detected the unauthorized access, contained the incident, and notified federal law enforcement.",
+   "score": 19.47,
+   "simple": "Hackers breached ski resort operator Vail Resorts and published stolen company data. Security researchers found 8.9 million unique email addresses along with names, dates of birth, and partial credit card details. Vail Resorts contained the attack and alerted federal police.",
+   "source": "BleepingComputer",
+   "status": "Contained",
+   "type": "news",
+   "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
   }
  ],
  "incidents": {
@@ -1282,6 +1300,13 @@
    "posted_at": "2026-12-22T22:01:27.077971+05:30",
    "status": "Contained"
   },
+  "vail-resorts|breach": {
+   "has_resolution": true,
+   "headline": "Vail Resorts breach exposes 8.9 million unique email addresses",
+   "message_id": 95,
+   "posted_at": "2027-01-01T10:01:01.608751+05:30",
+   "status": "Contained"
+  },
   "wordpress-plugins|breach": {
    "has_resolution": false,
    "headline": "Cyberattack scans over 351,000 WordPress sites to exploit plugin flaws",
@@ -1322,8 +1347,8 @@
    },
    {
     "at": "2027-01-01T09:51:27.776358+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -1396,6 +1421,7 @@
   "t:1b271a15cffccbe4": "2026-12-28T12:05:30.725960+05:30",
   "t:1e7a4aa8e248c14d": "2026-12-25T10:33:16.550130+05:30",
   "t:2157ef1d41222077": "2026-12-22T22:05:35.695131+05:30",
+  "t:22d6f4cce21212dd": "2027-01-01T10:05:28.225923+05:30",
   "t:2570854c877a51ec": "2026-12-21T19:04:05.255483+05:30",
   "t:2770e1795eaff009": "2026-12-29T14:33:01.177632+05:30",
   "t:335176f27a0c40ca": "2026-12-26T13:02:11.240140+05:30",
@@ -1517,6 +1543,7 @@
   "u:914d816afe52f4d8": "2026-12-25T16:33:06.478523+05:30",
   "u:9236449bc2553f72": "2026-12-30T18:36:57.093860+05:30",
   "u:93b180fd5bcfcafc": "2026-12-25T17:31:57.660156+05:30",
+  "u:9d859e75e8e9c49d": "2027-01-01T10:05:28.225923+05:30",
   "u:a040a378fbcbfaad": "2026-12-28T12:05:30.725960+05:30",
   "u:a57fa4efc83b51a0": "2026-12-24T22:02:06.869015+05:30",
   "u:a6c43603ba6c6b2d": "2026-12-25T10:33:16.550130+05:30",
@@ -1592,11 +1619,9 @@
   ]
  },
  "whatsapp": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "sent": [
-   0,
-   1,
-   2
+   0
   ]
  }
 }
