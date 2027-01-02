@@ -1426,5 +1426,19 @@
   "emoji": "🐞",
   "url": "https://the420.in/ios-27-safari-exploit-kit-attacks/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2027-01-02T17:31:14.927325+05:30",
+  "headline": "Air India files police complaint over ₹7.72 crore payroll fraud",
+  "simple": "Air India filed a police complaint after discovering a payroll fraud worth ₹7.72 crore. Two former employees and their spouses allegedly manipulated records to redirect salaries and settlements to their own bank accounts.",
+  "how": "Two former employees with payroll system access altered bank account details and inserted fake payment entries to divert funds into accounts linked to themselves and their spouses.",
+  "resolution": null,
+  "status": "Ongoing",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://the420.in/air-india-payroll-fraud-investigation/",
+  "source": "The420.in"
  }
 ]

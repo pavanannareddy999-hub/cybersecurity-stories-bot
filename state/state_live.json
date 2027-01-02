@@ -1102,6 +1102,24 @@
    "status": "Patched",
    "type": "news",
    "url": "https://the420.in/ios-27-safari-exploit-kit-attacks/"
+  },
+  {
+   "advice": [
+    "Monitor payroll systems for unauthorized record changes",
+    "Implement strict multi-person approval for financial files"
+   ],
+   "category": "Breach",
+   "date": "2027-01-02T17:31:14.927325+05:30",
+   "emoji": "🔓",
+   "headline": "Air India files police complaint over ₹7.72 crore payroll fraud",
+   "personal_data_exposed": true,
+   "resolution": null,
+   "score": 8.58,
+   "simple": "Air India filed a police complaint after discovering a payroll fraud worth ₹7.72 crore. Two former employees and their spouses allegedly manipulated records to redirect salaries and settlements to their own bank accounts.",
+   "source": "The420.in",
+   "status": "Ongoing",
+   "type": "news",
+   "url": "https://the420.in/air-india-payroll-fraud-investigation/"
   }
  ],
  "incidents": {
@@ -1111,6 +1129,13 @@
    "message_id": 92,
    "posted_at": "2026-12-31T19:31:21.919299+05:30",
    "status": "Unknown"
+  },
+  "air-india|breach": {
+   "has_resolution": false,
+   "headline": "Air India files police complaint over ₹7.72 crore payroll fraud",
+   "message_id": 109,
+   "posted_at": "2027-01-02T17:31:14.927325+05:30",
+   "status": "Ongoing"
   },
   "airline-job-scam|scam": {
    "has_resolution": true,
@@ -1546,8 +1571,8 @@
    },
    {
     "at": "2027-01-02T17:12:49.617817+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    },
    {
@@ -1609,6 +1634,7 @@
   "t:556102b2aed7a665": "2026-12-21T22:02:36.730700+05:30",
   "t:55cf5e85afc1784d": "2027-01-02T10:32:58.813153+05:30",
   "t:58aaec349b9cf6db": "2026-12-29T11:02:18.343043+05:30",
+  "t:5a2ff396ff4f88b3": "2027-01-02T17:32:11.048220+05:30",
   "t:5bc78f6980803b0e": "2026-12-30T13:02:16.746977+05:30",
   "t:5e3aa6d1469de1e8": "2026-12-30T18:37:32.460567+05:30",
   "t:62a7e2de3499ab20": "2026-12-26T22:03:55.562599+05:30",
@@ -1625,6 +1651,7 @@
   "t:849a9458c1e3811e": "2027-01-01T22:34:49.608325+05:30",
   "t:84b1e2e3c535b31a": "2026-12-28T16:39:31.101414+05:30",
   "t:84db80bb3c976484": "2026-12-27T09:05:28.980014+05:30",
+  "t:8b8ee68e89e6d207": "2027-01-02T17:33:17.535177+05:30",
   "t:8d87825f40b52361": "2026-12-31T21:08:28.938891+05:30",
   "t:9081af2a783248d0": "2026-12-30T20:33:52.684908+05:30",
   "t:9275cf4bc73b2083": "2026-12-21T18:13:32.400572+05:30",
@@ -1643,6 +1670,7 @@
   "t:a6ebc506ef5e6c25": "2026-12-23T09:34:48.470991+05:30",
   "t:ad1d4603fe49e624": "2026-12-27T22:03:22.063784+05:30",
   "t:ad5391d75b67f55e": "2027-01-01T15:01:35.519485+05:30",
+  "t:afb65679bbc66d31": "2027-01-02T17:34:21.893366+05:30",
   "t:b0a8a64d4c01b085": "2026-12-30T10:33:05.440635+05:30",
   "t:b0f741cffb3a6fda": "2026-12-28T16:35:36.022292+05:30",
   "t:b5d5f34c3cd77112": "2026-12-23T18:32:49.595155+05:30",
@@ -1684,6 +1712,7 @@
   "u:27c573c5e7698b5e": "2026-12-24T18:33:16.044093+05:30",
   "u:292db58bfe496470": "2026-12-27T22:02:08.094053+05:30",
   "u:29957b06a03ef750": "2026-12-27T09:05:28.980014+05:30",
+  "u:2c572c7107f575dd": "2027-01-02T17:34:21.893366+05:30",
   "u:3230af116a7ad80d": "2026-12-25T21:01:23.388318+05:30",
   "u:3295d426734b9e88": "2027-01-01T15:01:54.632624+05:30",
   "u:3605c255e1b92c38": "2026-12-28T16:41:27.092856+05:30",
@@ -1737,6 +1766,7 @@
   "u:a6c43603ba6c6b2d": "2026-12-25T10:33:16.550130+05:30",
   "u:ab2b9e6581da91d6": "2026-12-30T20:33:52.684908+05:30",
   "u:ac11d2e0bffb956d": "2026-12-23T12:33:05.093208+05:30",
+  "u:ade747e457c1812e": "2027-01-02T17:32:11.048220+05:30",
   "u:b07f38d15a41cb64": "2027-01-01T13:02:25.171480+05:30",
   "u:b4965a26e3408e67": "2026-12-23T18:32:49.595155+05:30",
   "u:b74501d50f0c9afc": "2026-12-29T14:33:01.177632+05:30",
@@ -1756,6 +1786,7 @@
   "u:d3b8d4a6346e34ee": "2026-12-26T16:02:06.464929+05:30",
   "u:dbfbdf640a8007c6": "2026-12-31T21:08:28.938891+05:30",
   "u:dd8c492c86c9fb4f": "2027-01-01T22:35:44.117765+05:30",
+  "u:decc017af5ea5af8": "2027-01-02T17:33:17.535177+05:30",
   "u:dedcfbcb6272a851": "2026-12-27T13:02:40.377966+05:30",
   "u:e0641c2f4bcfb13a": "2026-12-28T16:42:17.889358+05:30",
   "u:e4879219224ff285": "2026-12-26T09:33:15.187632+05:30",
