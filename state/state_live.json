@@ -1508,8 +1508,8 @@
    },
    {
     "at": "2027-01-02T12:51:06.628999+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "alert"
    },
    {
