@@ -1412,5 +1412,19 @@
   "emoji": "🔓",
   "url": "https://the420.in/italian-utility-a2a-ai-cyberattack/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2027-01-02T15:00:57.610049+05:30",
+  "headline": "Hackers exploit Apple iOS WebKit flaws via compromised websites",
+  "simple": "Hackers are using malicious scripts on compromised websites to target Apple iOS devices. By exploiting flaws in the WebKit browser engine, attackers can run code without user interaction just by visiting a site.",
+  "how": "Users visit compromised websites that secretly run exploit kits, leveraging WebKit memory corruption and sandbox escape flaws to run code and target device data.",
+  "resolution": "Apple addressed the vulnerabilities in iOS 27.3 and iPadOS 27.3 updates.",
+  "status": "Patched",
+  "status_label": null,
+  "category": "Vulnerability",
+  "emoji": "🐞",
+  "url": "https://the420.in/ios-27-safari-exploit-kit-attacks/",
+  "source": "The420.in"
  }
 ]
