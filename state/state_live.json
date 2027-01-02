@@ -1583,8 +1583,8 @@
    },
    {
     "at": "2027-01-02T19:00:00+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "history"
    },
    {
@@ -1821,7 +1821,8 @@
    "https://en.wikipedia.org/wiki/WannaCry_ransomware_attack",
    "https://en.wikipedia.org/wiki/Morris_worm",
    "https://en.wikipedia.org/wiki/2014_Sony_Pictures_hack",
-   "https://en.wikipedia.org/wiki/Kevin_Mitnick"
+   "https://en.wikipedia.org/wiki/Kevin_Mitnick",
+   "https://en.wikipedia.org/wiki/Mirai_(malware)"
   ],
   "history_failed": [],
   "scams": [

@@ -1440,5 +1440,77 @@
   "emoji": "🔓",
   "url": "https://the420.in/air-india-payroll-fraud-investigation/",
   "source": "The420.in"
+ },
+ {
+  "type": "history",
+  "date": "2027-01-02T19:01:01.612907+05:30",
+  "headline": "How Mirai malware hijacked household gadgets to knock major websites offline",
+  "simple": "In 2016, a new computer virus named Mirai secretly infected home routers and webcams across the world. It used these everyday gadgets to launch massive cyberattacks that took major websites offline.",
+  "how": "Mirai continuously scans the internet for devices like cameras and routers. It tests a list of more than 60 standard factory usernames and passwords to log into them. Once inside, it turns the device into a remotely controlled bot that takes commands from a central server. The infected device keeps working normally, except for some sluggishness and higher internet data use. Mirai also deletes competing malware from the device memory to keep control.",
+  "resolution": "In December 2017, three creators named Paras Jha, Josiah White, and Dalton Norman pleaded guilty and received probation and community service. Paras Jha was later ordered to pay 8.6 million dollars in restitution and serve six months of home confinement. Devices can be cleaned of Mirai simply by turning them off and back on, but they must have their passwords changed immediately.",
+  "status": "Unknown",
+  "status_label": "Historical",
+  "category": "Malware",
+  "emoji": "🦠",
+  "url": "https://en.wikipedia.org/wiki/Mirai_(malware)",
+  "source": "Wikipedia",
+  "when": "August 2016 to 2025",
+  "sections": [
+   [
+    "🎬 The background",
+    [
+     "Before the attacks, millions of everyday consumer devices like security cameras and home internet routers were connected to the internet. Many of these devices still used the simple usernames and passwords set by their factories. Their owners did not know these gadgets were running computer systems that could be reached from anywhere in the world."
+    ]
+   ],
+   [
+    "⏱ What happened",
+    [
+     "In August 2016, malware research group MalwareMustDie first discovered the Mirai malware.",
+     "On 20 September 2016, attackers used Mirai to hit security journalist Brian Krebs' website with a massive attack.",
+     "On 21 October 2016, Mirai targeted DNS service provider Dyn, making websites like Twitter, Netflix, and Reddit inaccessible.",
+     "At the end of November 2016, a Mirai variant crashed about 900,000 Deutsche Telekom routers.",
+     "On 13 December 2017, creators Paras Jha, Josiah White, and Dalton Norman pleaded guilty to crimes related to the botnet.",
+     "In August 2024, researchers discovered the Aisuru variant, which later launched record-breaking cyberattacks."
+    ]
+   ],
+   [
+    "🛠 How it worked",
+    [
+     "Mirai continuously scans the internet for devices like cameras and routers. It tests a list of more than 60 standard factory usernames and passwords to log into them. Once inside, it turns the device into a remotely controlled bot that takes commands from a central server. The infected device keeps working normally, except for some sluggishness and higher internet data use. Mirai also deletes competing malware from the device memory to keep control."
+    ]
+   ],
+   [
+    "💥 The damage",
+    [
+     "The attacks took popular websites like Twitter, Netflix, Reddit, GitHub, and Airbnb offline for many users. Rutgers University lost internet access for days and spent over 1 million dollars on cybersecurity, which led to higher tuition fees. In Germany, about 900,000 internet routers crashed, leaving many people without internet service."
+    ]
+   ],
+   [
+    "🔍 How it ended",
+    [
+     "In December 2017, three creators named Paras Jha, Josiah White, and Dalton Norman pleaded guilty and received probation and community service. Paras Jha was later ordered to pay 8.6 million dollars in restitution and serve six months of home confinement. Devices can be cleaned of Mirai simply by turning them off and back on, but they must have their passwords changed immediately."
+    ]
+   ],
+   [
+    "👤 Who was behind it",
+    [
+     "US officials revealed that Paras Jha, Josiah White, and Dalton Norman created Mirai. Other individuals like Daniel Kaye and Kenneth Currin Schuchman were also arrested or indicted for creating variants."
+    ]
+   ],
+   [
+    "📌 Why it made history",
+    [
+     "Mirai showed how vulnerable ordinary internet-connected home devices are when left with default passwords. Because its creators published the source code online for anyone to see, copy, and modify, new dangerous versions of Mirai continue to launch huge attacks today."
+    ]
+   ],
+   [
+    "✅ What we can learn",
+    [
+     "Change the default factory username and password on all new home routers and smart devices immediately.",
+     "Reboot your internet router and smart gadgets regularly to clear out any hidden malware running in memory.",
+     "Keep device software updated so attackers cannot use known security flaws to take control of them."
+    ]
+   ]
+  ]
  }
 ]
