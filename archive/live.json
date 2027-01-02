@@ -1398,5 +1398,19 @@
   "emoji": "🔓",
   "url": "https://the420.in/lithuania-government-portal-ai-data-breach/",
   "source": "The420.in"
+ },
+ {
+  "type": "news",
+  "date": "2027-01-02T11:31:12.258936+05:30",
+  "headline": "Italian Utility A2A Hit by AI-Assisted Cyberattack, Customer Data Stolen",
+  "simple": "Hackers used artificial intelligence to break into servers belonging to Italian utility company A2A. The attack compromised customer personal details and forced the company to take several online services offline.",
+  "how": "Hackers used artificial intelligence to target servers supporting the company's official website, customer portal, and mobile application.",
+  "resolution": "The company suspended affected online services, began contacting impacted customers individually, and worked to resume digital platforms.",
+  "status": "Ongoing",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://the420.in/italian-utility-a2a-ai-cyberattack/",
+  "source": "The420.in"
  }
 ]
