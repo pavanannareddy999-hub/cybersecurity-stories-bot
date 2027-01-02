@@ -1556,66 +1556,78 @@
   }
  },
  "plan": {
-  "date": "2027-01-02",
+  "date": "2027-01-03",
   "slots": [
    {
-    "at": "2027-01-02T07:30:00+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2027-01-03T07:30:00+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "tip"
    },
    {
-    "at": "2027-01-02T10:27:01.819231+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2027-01-03T09:48:21.685167+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "news"
    },
    {
-    "at": "2027-01-02T11:00:00+05:30",
-    "status": "done",
-    "tries": 1,
-    "type": "scam"
-   },
-   {
-    "at": "2027-01-02T11:23:20.218026+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2027-01-03T12:01:38.855223+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "news"
    },
    {
-    "at": "2027-01-02T12:51:06.628999+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2027-01-03T13:18:24.913016+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "alert"
    },
    {
-    "at": "2027-01-02T14:14:26.916120+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2027-01-03T15:11:18.679518+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "news"
    },
    {
-    "at": "2027-01-02T17:12:49.617817+05:30",
-    "status": "done",
-    "tries": 1,
-    "type": "news"
-   },
-   {
-    "at": "2027-01-02T18:31:29.132319+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2027-01-03T17:39:35.538558+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "alert"
    },
    {
-    "at": "2027-01-02T19:00:00+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2027-01-03T18:54:28.840301+05:30",
+    "status": "pending",
+    "tries": 0,
+    "type": "news"
+   },
+   {
+    "at": "2027-01-03T19:00:00+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "history"
    },
    {
-    "at": "2027-01-02T21:56:28.027856+05:30",
-    "status": "done",
-    "tries": 1,
+    "at": "2027-01-03T19:00:00+05:30",
+    "status": "pending",
+    "tries": 0,
+    "type": "video"
+   },
+   {
+    "at": "2027-01-03T20:00:00+05:30",
+    "status": "pending",
+    "tries": 0,
+    "type": "stats"
+   },
+   {
+    "at": "2027-01-03T20:30:00+05:30",
+    "status": "pending",
+    "tries": 0,
+    "type": "roundup"
+   },
+   {
+    "at": "2027-01-03T22:11:57.515051+05:30",
+    "status": "pending",
+    "tries": 0,
     "type": "news"
    }
   ]
