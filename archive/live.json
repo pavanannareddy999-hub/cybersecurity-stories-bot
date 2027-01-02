@@ -1384,5 +1384,19 @@
   "emoji": "🔓",
   "url": "https://thecyberexpress.com/weekly-roundup-coinbase-woolworths-cyberattack/",
   "source": "The Cyber Express"
+ },
+ {
+  "type": "news",
+  "date": "2027-01-02T10:31:11.050714+05:30",
+  "headline": "Lithuania Government Portal Hacked, Data of 2.9 Million Users Stolen",
+  "simple": "Hackers breached Lithuania's Electronic Government Portal, stealing personal and corporate data of 2.9 million users in a fast cyberattack lasting about 30 minutes. The attackers first broke into the Lithuanian Geological Survey network to reach the government platform.",
+  "how": "Attackers compromised the Lithuanian Geological Survey network, then used its communication channels with the government platform to gain unauthorized access.",
+  "resolution": "Authorities cut off the unauthorized connection, added extra security measures, and are continuing the investigation with the cyber security center.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://the420.in/lithuania-government-portal-ai-data-breach/",
+  "source": "The420.in"
  }
 ]
