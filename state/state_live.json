@@ -1434,8 +1434,8 @@
   "slots": [
    {
     "at": "2027-01-02T07:30:00+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "tip"
    },
    {
@@ -1725,7 +1725,8 @@
    "Never install an APK file sent to you in a chat, even from a friend. Their account may be hacked.",
    "If someone creates urgency (\"do it in 10 minutes or your account is blocked\"), slow down. Urgency is a scammer's tool.",
    "A UPI request that says 'collect' takes money OUT of your account. You never need to enter your PIN to receive money.",
-   "Look at the web address, not the page design. Fake sites copy the look perfectly but cannot copy the address."
+   "Look at the web address, not the page design. Fake sites copy the look perfectly but cannot copy the address.",
+   "Turn on automatic screen lock with a PIN or biometric. A lost unlocked phone is an open door to everything."
   ]
  },
  "whatsapp": {
