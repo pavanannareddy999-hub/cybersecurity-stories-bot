@@ -1512,5 +1512,19 @@
     ]
    ]
   ]
+ },
+ {
+  "type": "news",
+  "date": "2027-01-02T22:01:02.000145+05:30",
+  "headline": "AlmaLinux takes systems offline after hackers breach bug tracker",
+  "simple": "Linux distribution AlmaLinux took four public systems offline after hackers breached its bug tracker server. AI company Anthropic alerted AlmaLinux to the attack, which used an unknown software flaw. AlmaLinux reset passwords for bug tracker users as a precaution.",
+  "how": "Attackers exploited a previously unknown flaw (zero-day vulnerability) in MantisBT bug tracking software to breach the server.",
+  "resolution": "AlmaLinux took four systems offline, reset user passwords, reported the flaw privately to developers, and is rebuilding the bug tracker.",
+  "status": "Contained",
+  "status_label": null,
+  "category": "Breach",
+  "emoji": "🔓",
+  "url": "https://the420.in/anthropic-detects-cyberattack-on-almalinux-server-four-public-systems-taken-offline/",
+  "source": "The420.in"
  }
 ]

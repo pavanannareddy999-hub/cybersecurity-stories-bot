@@ -1120,6 +1120,24 @@
    "status": "Ongoing",
    "type": "news",
    "url": "https://the420.in/air-india-payroll-fraud-investigation/"
+  },
+  {
+   "advice": [
+    "Reset your password if you used the AlmaLinux bug tracker",
+    "Use unique passwords for different online accounts"
+   ],
+   "category": "Breach",
+   "date": "2027-01-02T22:01:02.000145+05:30",
+   "emoji": "🔓",
+   "headline": "AlmaLinux takes systems offline after hackers breach bug tracker",
+   "personal_data_exposed": false,
+   "resolution": "AlmaLinux took four systems offline, reset user passwords, reported the flaw privately to developers, and is rebuilding the bug tracker.",
+   "score": 15.19,
+   "simple": "Linux distribution AlmaLinux took four public systems offline after hackers breached its bug tracker server. AI company Anthropic alerted AlmaLinux to the attack, which used an unknown software flaw. AlmaLinux reset passwords for bug tracker users as a precaution.",
+   "source": "The420.in",
+   "status": "Contained",
+   "type": "news",
+   "url": "https://the420.in/anthropic-detects-cyberattack-on-almalinux-server-four-public-systems-taken-offline/"
   }
  ],
  "incidents": {
@@ -1142,6 +1160,13 @@
    "headline": "Police arrest mastermind in nationwide airline job scam worth ₹41 crore",
    "message_id": 78,
    "posted_at": "2026-12-30T10:31:21.864551+05:30",
+   "status": "Contained"
+  },
+  "almalinux|breach": {
+   "has_resolution": true,
+   "headline": "AlmaLinux takes systems offline after hackers breach bug tracker",
+   "message_id": 112,
+   "posted_at": "2027-01-02T22:01:02.000145+05:30",
    "status": "Contained"
   },
   "anthropic|other": {
@@ -1589,8 +1614,8 @@
    },
    {
     "at": "2027-01-02T21:56:28.027856+05:30",
-    "status": "pending",
-    "tries": 0,
+    "status": "done",
+    "tries": 1,
     "type": "news"
    }
   ]
@@ -1686,6 +1711,7 @@
   "t:d4502eed50b5672e": "2026-12-28T16:39:15.463061+05:30",
   "t:d8675808d1ad0865": "2026-12-22T12:35:13.338219+05:30",
   "t:db0032744703d9f3": "2026-12-28T17:32:09.040496+05:30",
+  "t:dbb488bd3dccf6b0": "2027-01-02T22:02:04.020273+05:30",
   "t:e331003ec78a589b": "2026-12-26T22:01:17.729629+05:30",
   "t:e4defe8fc5e92e4f": "2027-01-02T15:02:55.278814+05:30",
   "t:ea0ce97d51ef4510": "2026-12-31T21:05:32.516326+05:30",
@@ -1724,6 +1750,7 @@
   "u:4956e74aa0f00145": "2027-01-02T11:36:15.321271+05:30",
   "u:498dbc4c6fefaca2": "2026-12-22T12:01:48.946489+05:30",
   "u:4adbf813d84f5339": "2027-01-01T22:34:49.608325+05:30",
+  "u:4b03f143b3ef76b7": "2027-01-02T22:02:04.020273+05:30",
   "u:4d4af6a438dd64e2": "2027-01-01T15:01:35.706318+05:30",
   "u:4fb8420d92d564a8": "2026-12-21T22:02:36.730700+05:30",
   "u:4fe92e6368c5cf41": "2026-12-21T19:04:05.255483+05:30",
@@ -1852,7 +1879,8 @@
   "date": "2027-01-02",
   "sent": [
    0,
-   1
+   1,
+   2
   ]
  }
 }
